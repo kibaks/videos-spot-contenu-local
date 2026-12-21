@@ -4,6 +4,16 @@ Sources de production des spots audiovisuels de sensibilisation à la **Loi n° 
 
 > Projet soumis à la validation juridique, technique et communicationnelle de l'ARMP avant diffusion (TDR § XII). Les personnages de l'histoire « L'atelier de Grâce » sont fictifs et générés par IA.
 
+## Vidéos finales
+
+Le spot « L'atelier de Grâce » (86 s, voix féminine, musique traditionnelle) est prêt à diffuser dans `livrables/videos_histoire/` :
+
+| Format | Fichier |
+|---|---|
+| 16:9 (TV, YouTube) | `ARMP_ContenuLocal_histoire_Grace_16x9.mp4` |
+| 9:16 (Stories, TikTok, WhatsApp) | `ARMP_ContenuLocal_histoire_Grace_9x16.mp4` |
+| 1:1 (Facebook, Instagram) | `ARMP_ContenuLocal_histoire_Grace_1x1.mp4` |
+
 ## Contenu du dépôt
 
 | Dossier | Contenu |

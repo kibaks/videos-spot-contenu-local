@@ -12,7 +12,8 @@ build/tts/voices/
 *.zip
 build/story/frames/
 livrables/audio/
-livrables/videos*/
+livrables/videos*/*
+!livrables/videos_histoire/*.mp4
 livrables/langues/*/videos/
 # Secrets
 .env
