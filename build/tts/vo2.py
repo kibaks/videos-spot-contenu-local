@@ -52,7 +52,7 @@ def speakable(t):
     for a, b in [('n° 26/018 du 30 juin 2026', 'numéro vingt-six barre zéro dix-huit, du trente juin deux mille vingt-six'),
                  ('n° 26/018', 'numéro vingt-six barre zéro dix-huit'),
                  ('1er janvier 2027', 'premier janvier deux mille vingt-sept'), (' — ', ', '), ('’', "'"), (' ;', ','),
-                 ("L'ARMP", "l'Ah R M P"), ("l'ARMP", "l'Ah R M P"), ("L'ARSP", "l'Ah R S P"), ("l'ARSP", "l'Ah R S P"),  # « l'A-R-M-P », A appuyé (validé à l'écoute)
+                 ("L'ARMP", "l'Ah, R M P"), ("l'ARMP", "l'Ah, R M P"), ("L'ARSP", "l'Ah, R S P"), ("l'ARSP", "l'Ah, R S P"),  # « la… R-M-P » : A détaché par une courte pause (validé à l'écoute)
                  ('ARMP', 'A R M P'), ('ARSP', 'A R S P'), ('RDC', 'R D C'),
                  ('Kinshasa', 'Kinnchassa')]:  # prononciations vérifiées sur la transcription phonétique
         t = t.replace(a, b)
