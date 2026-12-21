@@ -1,0 +1,13 @@
+SPOT DE SENSIBILISATION SUR LE CONTENU LOCAL — ARMP
+====================================================
+livrables/videos/           Vidéos finales (image + musique), 25 i/s, H.264/AAC
+   ARMP_ContenuLocal_main90_*   Spot institutionnel principal 90 s (16x9, 9x16, 1x1)
+   ARMP_ContenuLocal_tv30_*     Spot télévision 30 s
+   ARMP_ContenuLocal_caps15_*   Capsule réseaux sociaux 15 s « Entrepreneurs »
+livrables/videos_sans_son/  Mêmes vidéos sans audio (pour le mixage avec la voix off)
+livrables/sous-titres/      Sous-titres .srt + textes de voix off par montage
+livrables/Dossier_production_spot_contenu_local_ARMP.pdf  Concept, storyboard, scripts (dont radio 45 s), specs, points à valider
+build/                      Fichiers sources (spot.html = animation ; render.js = rendu ; music.py = musique témoin)
+
+Relancer un rendu :  cd build && npm i && python3 -m http.server 8765 --directory .. &
+                     node render.js main90 16x9 sortie.mp4   (cut : main90|tv30|caps15 ; format : 16x9|9x16|1x1)

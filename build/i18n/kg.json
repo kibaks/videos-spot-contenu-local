@@ -1,0 +1,204 @@
+{
+ "lang": "kg",
+ "name": "Kikongo",
+ "ui": {
+  "tag": "Contenu local · Nsiku N° 26/018",
+  "badges": [
+   "Bamine",
+   "Bilanga",
+   "Ngolo",
+   "Mfinda",
+   "Mayele"
+  ],
+  "doc": [
+   "REPUBILIKA DEMOKRATIKI",
+   "YA KONGO",
+   "NSIKU N° 26/018",
+   "ya 30 ngonda ya sambanu 2026",
+   "sambu na contenu local"
+  ],
+  "pil": [
+   "Bakompani ya Kongo",
+   "Mayele ya bana ya nsi",
+   "Kusala bima awa",
+   "Bisalu",
+   "Kupesa mayele ya teknoloji"
+  ],
+  "aut": {
+   "h1": "Kusumba ya Leta",
+   "h2": "Bamarché ya Leta · PPP",
+   "req": "MAMBU YA CONTENU LOCAL",
+   "items": [
+    "Bakompani ya Kongo",
+    "Bisalu mpi mayele ya awa",
+    "Bima mpi bisalu ya awa"
+   ]
+  },
+  "part": {
+   "a": [
+    "Bakompani",
+    "ya nsi"
+   ],
+   "b": [
+    "Bakompani",
+    "ya bansi ya nkaka"
+   ],
+   "label": "Kimvwama ke salama na RDC"
+  },
+  "cal": {
+   "month": "NGONDA YA NTETE",
+   "ord": ""
+  },
+  "reg": {
+   "pub": "Kitini ya Leta",
+   "pubScope": "Bamarché ya Leta · Kuwakana Leta ti bakompani (PPP)",
+   "pubFull": "Autorité de Régulation<br>des Marchés Publics",
+   "priv": "Kitini ya bakompani ya bantu",
+   "privScope": "Sous-traitance na kitini ya bakompani ya bantu",
+   "privFull": "Autorité de Régulation de la<br>Sous-traitance dans le secteur Privé"
+  },
+  "fin": {
+   "s1": "Contenu local",
+   "s2": "<span class=\"r\">mayele</span> na beto, <span class=\"r\">bakompani</span> na beto, <span class=\"r\">bilumbu ke kwiza</span> na beto.",
+   "msg": "Nsangu ya Autorité de Régulation des Marchés Publics"
+  },
+  "draft": "Version de travail — traduction à valider"
+ },
+ "tx": {
+  "potentiel": {
+   "kicker": "Repubilika Demokratiki ya Kongo",
+   "title": "Nsi mosi ya <span class=\"hl\">kimvwama</span>, ya <span class=\"hl\">mayele</span> mpi ya bakompani."
+  },
+  "potentiel2": {
+   "kicker": "Lukanu na beto",
+   "title": "Kukumisa kimvwama yai <span class=\"hl\">bisalu</span>, <span class=\"hl\">mabaku</span> mpi <span class=\"hl\">luzingu ya mbote</span>."
+  },
+  "loi": {
+   "kicker": "Nsoba ya nene",
+   "title": "Nsiku N° 26/018 ya 30 ngonda ya sambanu 2026 sambu na <span class=\"hl\">contenu local</span>",
+   "lead": "Kusala bima awa, kupesa bisalu awa mpi kuyikisa kimvwama na RDC."
+  },
+  "piliers": {
+   "kicker": "Contenu local kele…",
+   "title": "Kutombula, kupesa ntalu, kukumisa ngolo, kusala, kupesa mayele."
+  },
+  "commande": {
+   "kicker": "Kusumba ya Leta",
+   "title": "<span class=\"hl\">Ngolo</span> ya kieleka sambu na kukula ya nsi",
+   "lead": "Kusumba ya Leta fwete sadisa mpi kukula ya mambu ya mbongo ya nsi."
+  },
+  "entrepreneurs": {
+   "kicker": "Ba-entrepreneurs ya Kongo",
+   "title": "<span class=\"hl\">Mabaku</span> ya mpa me kangukila beno",
+   "steps": [
+    "Beno kotisa bisalu na nsiku",
+    "Beno yikisa mayele na beno",
+    "Beno kumisa ngolo na beno na zandu"
+   ]
+  },
+  "autorites": {
+   "kicker": "Bamfumu yina ke sumbaka sambu na Leta",
+   "title": "Beno kotisa mambu ya <span class=\"hl\">contenu local</span> na kusumba ya Leta"
+  },
+  "partenariats": {
+   "kicker": "Bakompani ya nsi mpi ya bansi ya nkaka",
+   "title": "Beno lemfuka na mikumba na beno, beno sala <span class=\"hl\">kuwakana ya ntangu mingi</span>",
+   "lead": "Beno sadisa na kusala kimvwama na Repubilika Demokratiki ya Kongo."
+  },
+  "investisseurs": {
+   "kicker": "Bantu ke tulaka mbongo",
+   "title": "Kutula mbongo na Kongo, kele mpi <span class=\"hl\">kukula ti Kongo</span>."
+  },
+  "date": {
+   "kicker": "Nsiku ke yantika kusala",
+   "title": "Banda <span class=\"hl\">1 ngonda ya ntete 2027</span>",
+   "lead": "Beto kudibongisa sambu nsoba yai kukuma kieleka."
+  },
+  "ensemble": {
+   "kicker": "Kintwadi",
+   "title": "Beto tunga mambu ya mbongo ya Kongo",
+   "chips": [
+    [
+     "Ya ngolo mingi",
+     ""
+    ],
+    [
+     "Sambu na bantu yonso",
+     "gold"
+    ],
+    [
+     "Ya kununga na zandu",
+     "red"
+    ]
+   ]
+  },
+  "tv1": {
+   "kicker": "Contenu local",
+   "title": "Kusala awa, <span class=\"hl\">kupesa bisalu awa</span>, kusala kimvwama na RDC."
+  },
+  "tv_ent": {
+   "kicker": "Ba-entrepreneurs ya Kongo",
+   "title": "Beno baka <span class=\"hl\">mabaku</span> ya mpa",
+   "steps": [
+    "Nsiku",
+    "Mayele",
+    "Ngolo"
+   ]
+  },
+  "tv_aut": {
+   "kicker": "Bamfumu yina ke sumbaka sambu na Leta",
+   "title": "Beno kotisa <span class=\"hl\">contenu local</span> na kusumba ya Leta"
+  },
+  "tv_date": {
+   "kicker": "Nsiku ke yantika kusala",
+   "title": "Banda <span class=\"hl\">1 ngonda ya ntete 2027</span>",
+   "lead": "Beno zaba mambu na ARMP (kitini ya Leta) mpi na ARSP (kitini ya bakompani ya bantu)."
+  },
+  "cap_ent": {
+   "kicker": "Kusala bakompani ya Kongo, kutunga Kongo",
+   "title": "<span class=\"hl\">Mabaku</span> ya mpa me kangukila beno",
+   "steps": [
+    "Beno kotisa bisalu na nsiku",
+    "Beno yikisa mayele na beno",
+    "Beno kumisa ngolo na beno na zandu"
+   ]
+  },
+  "cap_date": {
+   "kicker": "Nsiku N° 26/018 sambu na contenu local",
+   "title": "Ke yantika kusala <span class=\"hl\">1 ngonda ya ntete 2027</span>",
+   "lead": "Beno zaba mambu mpi beno kudibongisa sambu na kulemfuka na mikumba na beno."
+  }
+ },
+ "subs": {
+  "main90": [
+   "Kongo kele nsi ya kimvwama: bima ya ntoto, mayele, ngolo ya bana na yandi mpi bakompani na yandi.",
+   "Kansi kimvwama yai fwete kukuma mingi bisalu, mabaku mpi luzingu ya mbote sambu na nsi na beto.",
+   "Sambu na yina, Repubilika Demokratiki ya Kongo me baka Nsiku N° 26/018 ya 30 ngonda ya sambanu 2026 sambu na contenu local.",
+   "Contenu local kele kutombula bakompani ya Kongo, kupesa ntalu na mayele ya bana ya nsi, kukumisa ngolo bima yina ke salama awa, kusala bisalu mpi kusadisa kupesa mayele ya teknoloji.",
+   "Kele mpi kukumisa kusumba ya Leta ngolo ya kieleka sambu na kukula ya mambu ya mbongo.",
+   "Ba-entrepreneurs ya Kongo, mabaku ya mpa me kangukila beno. Beno kotisa bisalu na beno na nsiku, beno yikisa mayele na beno mpi beno kumisa ngolo na beno na zandu.",
+   "Bamfumu yina ke sumbaka sambu na Leta, beno kotisa mambu ya contenu local na kusumba ya Leta.",
+   "Bakompani ya nsi mpi ya bansi ya nkaka, beno lemfuka na mikumba na beno mpi beno sala kuwakana ya ntangu mingi.",
+   "Bantu ke tulaka mbongo, contenu local kele lubokelo ya kutula mbongo sambu na ntangu mingi mpi kukula ti Kongo.",
+   "Banda 1 ngonda ya ntete 2027, beto kudibongisa sambu nsoba yai kukuma kieleka.",
+   "Na kitini ya Leta, ARMP ke tambusa contenu local; na kitini ya bakompani ya bantu, kele ARSP.",
+   "Kintwadi, beto tunga mambu ya mbongo ya Kongo ya ngolo mingi, sambu na bantu yonso mpi ya kununga na zandu.",
+   "Contenu local: mayele na beto, bakompani na beto, bilumbu ke kwiza na beto.",
+   "Nsangu ya Autorité de Régulation des Marchés Publics — ARMP."
+  ],
+  "tv30": [
+   "Contenu local kele kusala bima awa, kupesa bisalu awa mpi kuyikisa kimvwama na RDC.",
+   "Yina kele lukanu ya Nsiku N° 26/018 ya 30 ngonda ya sambanu 2026.",
+   "Ba-entrepreneurs ya Kongo, beno kudibongisa sambu na kubaka mabaku ya mpa.",
+   "Bamfumu yina ke sumbaka sambu na Leta, beno kotisa contenu local na kusumba ya Leta.",
+   "Bantu ke tulaka mbongo, beno kula ti Kongo.",
+   "Banda 1 ngonda ya ntete 2027, beno zaba mambu na ARMP mpi na ARSP.",
+   "Contenu local: mayele na beto, bakompani na beto, bilumbu ke kwiza na beto. Nsangu ya ARMP."
+  ],
+  "caps15": [
+   "Ba-entrepreneurs ya Kongo, mabaku ya mpa me kangukila beno: beno kotisa bisalu na nsiku, beno yikisa mayele, beno kumisa ngolo na beno.",
+   "Nsiku sambu na contenu local: ke yantika kusala 1 ngonda ya ntete 2027.",
+   "Contenu local: mayele na beto, bakompani na beto, bilumbu ke kwiza na beto."
+  ]
+ }
+}

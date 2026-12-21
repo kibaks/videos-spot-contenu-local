@@ -1,0 +1,57 @@
+Lingala — PROJET DE TRADUCTION À FAIRE VALIDER PAR UN TRADUCTEUR NATIF
+
+[00:00:00,500 → 00:00:06,200]
+FR : Le Congo est riche de ses ressources, de ses talents, de ses compétences et du potentiel de ses entreprises.
+LN : Kongo etondi na bozwi: biloko ya mabele, mayele, makoki ya bana na yango mpe bakompanyi na yango.
+
+[00:00:06,400 → 00:00:12,600]
+FR : Mais cette richesse doit davantage se traduire en emplois, en opportunités et en prospérité pour notre nation.
+LN : Kasi bozwi oyo esengeli kobongwana mingi na misala, na makoki mpe na bolamu mpo na ekolo na biso.
+
+[00:00:12,800 → 00:00:19,600]
+FR : C’est dans cette vision que la République démocratique du Congo s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.
+LN : Ezali na makanisi wana nde Republiki Demokratiki ya Kongo ezwi Mobeko n° 26/018 ya 30 sánzá ya motóbá 2026 na ntina na contenu local.
+
+[00:00:19,800 → 00:00:28,600]
+FR : Le contenu local, c’est promouvoir les entreprises congolaises, valoriser les compétences nationales, encourager la production locale, créer des emplois et favoriser le transfert de technologies.
+LN : Contenu local ezali kotombola bakompanyi ya Kongo, kopesa motuya na mayele ya bana mboka, kolendisa biloko basalaka awa, kokela misala mpe kosalisa boyekoli ya tekinoloji ya sika.
+
+[00:00:28,800 → 00:00:33,400]
+FR : C’est aussi faire de la commande publique un véritable moteur de développement économique.
+LN : Ezali mpe kokómisa bosombi ya Leta motuka ya solo ya bokoli ya nkita.
+
+[00:00:33,600 → 00:00:42,000]
+FR : Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous. Formalisez vos activités, développez vos compétences et renforcez votre compétitivité.
+LN : Bato ya mombongo ya Kongo, makoki ya sika ezali kofungwama mpo na bino. Bosala mombongo na mibeko, bobakisa mayele na bino mpe bolendisa bokasi na bino na zando.
+
+[00:00:42,200 → 00:00:47,200]
+FR : Autorités contractantes, intégrez les exigences du contenu local dans la commande publique.
+LN : Bakonzi oyo basombaka mpo na Leta, bokotisa masengi ya contenu local na bosombi ya Leta.
+
+[00:00:47,400 → 00:00:52,600]
+FR : Entreprises nationales et étrangères, respectez vos obligations et développez des partenariats durables.
+LN : Bakompanyi ya mboka mpe ya mikili mosusu, botosa mikumba na bino mpe bosala boyokani ya ntango molai.
+
+[00:00:52,800 → 00:00:59,400]
+FR : Investisseurs, le contenu local est une invitation à investir durablement et à grandir avec le Congo.
+LN : Bato oyo batiaka mbongo, contenu local ezali libyangi ya kotia mbongo mpo na ntango molai mpe kokola elongo na Kongo.
+
+[00:00:59,600 → 00:01:05,200]
+FR : À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.
+LN : Kobanda 1 sánzá ya yambo 2027, tomibongisa mpo ete bobongisi oyo ekoma solo.
+
+[00:01:05,400 → 00:01:12,400]
+FR : Dans le secteur public, l’ARMP assure la régulation du contenu local ; dans le secteur privé, c’est l’ARSP.
+LN : Na eteni ya Leta, ARMP nde ekotambwisa contenu local; na eteni ya bakompanyi ya bato, ezali ARSP.
+
+[00:01:12,600 → 00:01:17,800]
+FR : Ensemble, construisons une économie congolaise plus forte, plus inclusive et plus compétitive.
+LN : Elongo, totonga nkita ya Kongo oyo ezali makasi koleka, oyo ezwi bato nyonso mpe oyo ezali na bokasi na zando.
+
+[00:01:18,000 → 00:01:22,400]
+FR : Le contenu local : nos talents, nos entreprises, notre avenir.
+LN : Contenu local: mayele na biso, bakompanyi na biso, mikolo ekoya na biso.
+
+[00:01:22,600 → 00:01:26,800]
+FR : Un message de l’Autorité de Régulation des Marchés Publics — ARMP.
+LN : Liteya ya Autorité de Régulation des Marchés Publics — ARMP.

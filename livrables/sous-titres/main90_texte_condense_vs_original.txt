@@ -1,0 +1,59 @@
+TEXTE DE VOIX OFF CONDENSÉ — SPOT PRINCIPAL 90 s (voix posée, environ 130 mots/min)
+À faire valider par l’ARMP : version raccourcie du texte de l’annexe 1 du TDR (172 mots au lieu de 222).
+
+[00:00:00,750]
+CONDENSÉ : Le Congo est riche de ses ressources, de ses talents et de ses entreprises.
+ORIGINAL : Le Congo est riche de ses ressources, de ses talents, de ses compétences et du potentiel de ses entreprises.
+
+[00:00:05,960]
+CONDENSÉ : Cette richesse doit devenir emplois, opportunités et prospérité pour notre nation.
+ORIGINAL : Mais cette richesse doit davantage se traduire en emplois, en opportunités et en prospérité pour notre nation.
+
+[00:00:11,530]
+CONDENSÉ : C’est pourquoi la RDC s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.
+ORIGINAL : C’est dans cette vision que la République démocratique du Congo s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.
+
+[00:00:20,530]
+CONDENSÉ : Le contenu local, c’est promouvoir nos entreprises, valoriser nos compétences, produire localement, créer des emplois et transférer les technologies.
+ORIGINAL : Le contenu local, c’est promouvoir les entreprises congolaises, valoriser les compétences nationales, encourager la production locale, créer des emplois et favoriser le transfert de technologies.
+
+[00:00:30,510]
+CONDENSÉ : C’est aussi faire de la commande publique un moteur de développement.
+ORIGINAL : C’est aussi faire de la commande publique un véritable moteur de développement économique.
+
+[00:00:34,600]
+CONDENSÉ : Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous : formalisez-vous et renforcez votre compétitivité.
+ORIGINAL : Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous. Formalisez vos activités, développez vos compétences et renforcez votre compétitivité.
+
+[00:00:42,890]
+CONDENSÉ : Autorités contractantes, intégrez le contenu local dans la commande publique.
+ORIGINAL : Autorités contractantes, intégrez les exigences du contenu local dans la commande publique.
+
+[00:00:48,350]
+CONDENSÉ : Entreprises nationales et étrangères, respectez vos obligations et bâtissez des partenariats durables.
+ORIGINAL : Entreprises nationales et étrangères, respectez vos obligations et développez des partenariats durables.
+
+[00:00:55,060]
+CONDENSÉ : Investisseurs, investissez durablement et grandissez avec le Congo.
+ORIGINAL : Investisseurs, le contenu local est une invitation à investir durablement et à grandir avec le Congo.
+
+[00:00:59,870]
+CONDENSÉ : À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.
+ORIGINAL : À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.
+
+[00:01:06,570]
+CONDENSÉ : L’ARMP régule le contenu local dans le secteur public ; l’ARSP, dans le secteur privé.
+ORIGINAL : Dans le secteur public, l’ARMP assure la régulation du contenu local ; dans le secteur privé, c’est l’ARSP.
+
+[00:01:12,950]
+CONDENSÉ : Ensemble, construisons une économie plus forte, plus inclusive et plus compétitive.
+ORIGINAL : Ensemble, construisons une économie congolaise plus forte, plus inclusive et plus compétitive.
+
+[00:01:19,250]
+CONDENSÉ : Le contenu local : nos talents, nos entreprises, notre avenir.
+ORIGINAL : Le contenu local : nos talents, nos entreprises, notre avenir.
+
+[00:01:24,190]
+CONDENSÉ : Un message de l’ARMP.
+ORIGINAL : Un message de l’Autorité de Régulation des Marchés Publics — ARMP.
+

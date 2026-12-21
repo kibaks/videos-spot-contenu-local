@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Spot Contenu local — ARMP</title>
+<style>
+@font-face{font-family:Poppins;font-weight:300;src:url(node_modules/@fontsource/poppins/files/poppins-latin-300-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:400;src:url(node_modules/@fontsource/poppins/files/poppins-latin-400-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url(node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:700;src:url(node_modules/@fontsource/poppins/files/poppins-latin-700-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:800;src:url(node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2)}
+@font-face{font-family:Cinzel;font-weight:400;src:url(node_modules/@fontsource/cinzel/files/cinzel-latin-400-normal.woff2)}
+@font-face{font-family:Cinzel;font-weight:700;src:url(node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2)}
+@font-face{font-family:Cinzel;font-weight:900;src:url(node_modules/@fontsource/cinzel/files/cinzel-latin-900-normal.woff2)}
+:root{--blue:#1d4d93;--navy:#0f2c5c;--red:#e1000d;--gold:#b37e10;--gold2:#eac653;--gold3:#f4a72c;--gray:#5a5a5a;--light:#f3f5f9}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#000;overflow:hidden}
+#stage{position:relative;overflow:hidden;font-family:Poppins,sans-serif;color:var(--navy);background:#fff}
+.scene{position:absolute;inset:0;overflow:hidden;visibility:hidden}
+.bg-white{background:linear-gradient(160deg,#ffffff 0%,#eef2f8 100%)}
+.bg-blue{background:radial-gradient(120% 90% at 30% 20%,#2a63b5 0%,var(--blue) 45%,var(--navy) 100%);color:#fff}
+.wm{position:absolute;opacity:.07;pointer-events:none}
+.band{position:absolute;left:0;top:0;bottom:0;width:70px;background:var(--blue)}
+.band:after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(var(--gold),var(--gold2))}
+.f916 .band{width:100%;height:28px;bottom:auto}
+.f916 .band:after{left:auto;top:0;width:25%;height:100%}
+.f11 .band{width:100%;height:22px;bottom:auto}
+.f11 .band:after{left:auto;top:0;width:25%;height:100%}
+.row{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.f169 .row{flex-direction:row;padding:120px 150px 150px 190px;gap:90px}
+.f916 .row{flex-direction:column;padding:210px 70px 400px;gap:36px}
+.f11 .row{flex-direction:column;padding:90px 70px 190px;gap:18px}
+.vis{position:relative;flex:none}
+.f169 .vis{width:720px;height:720px}
+.f916 .vis{width:620px;height:620px}
+.f11 .vis{width:360px;height:360px}
+.vis svg{width:100%;height:100%;overflow:visible}
+.txt{flex:none}
+.f169 .txt{width:860px}
+.f916 .txt{width:920px;text-align:center}
+.f11 .txt{width:940px;text-align:center}
+.kicker{font-family:Cinzel;font-weight:700;letter-spacing:.16em;color:var(--gold);text-transform:uppercase}
+.bg-blue .kicker{color:var(--gold2)}
+.f169 .kicker{font-size:30px;margin-bottom:22px}
+.f916 .kicker{font-size:32px;margin-bottom:22px}
+.f11 .kicker{font-size:24px;margin-bottom:12px}
+.title{font-weight:700;line-height:1.14;letter-spacing:-.01em}
+.f169 .title{font-size:66px}
+.f916 .title{font-size:66px}
+.f11 .title{font-size:46px}
+.title .hl{color:var(--red)}
+.bg-blue .title .hl{color:var(--gold2)}
+.lead{font-weight:400;line-height:1.4;color:#33476b}
+.bg-blue .lead{color:#dfe8f7}
+.f169 .lead{font-size:34px;margin-top:26px}
+.f916 .lead{font-size:38px;margin-top:26px}
+.f11 .lead{font-size:26px;margin-top:10px}
+.rule{height:6px;width:150px;background:linear-gradient(90deg,var(--gold),var(--gold2));margin-top:30px;transform-origin:left}
+.f916 .rule,.f11 .rule{margin-left:auto;margin-right:auto;transform-origin:center}
+.f11 .rule{margin-top:16px;height:5px}
+.w{display:inline-block;will-change:transform,opacity}
+/* chips / cards */
+.chips{display:flex;flex-wrap:wrap;gap:16px;margin-top:30px}
+.f916 .chips,.f11 .chips{justify-content:center}
+.f11 .chips{margin-top:16px;gap:10px}
+.chip{font-weight:600;border-radius:60px;padding:14px 30px;background:var(--blue);color:#fff;font-size:30px}
+.chip.gold{background:linear-gradient(90deg,var(--gold),var(--gold3))}
+.chip.red{background:var(--red)}
+.f11 .chip{font-size:24px;padding:10px 22px}
+.steps{margin-top:34px;display:flex;flex-direction:column;gap:18px}
+.f11 .steps{margin-top:12px;gap:8px;align-items:center}
+.f916 .steps{align-items:center}
+.step{display:flex;align-items:center;gap:22px;background:#fff;border-radius:18px;padding:18px 30px 18px 18px;box-shadow:0 10px 30px rgba(15,44,92,.12);font-weight:600;font-size:34px;width:fit-content}
+.f11 .step{font-size:23px;padding:6px 18px 6px 6px;gap:12px;border-radius:12px}
+.step .n{flex:none;width:64px;height:64px;border-radius:14px;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:28px}
+.f11 .step .n{width:40px;height:40px;font-size:18px;border-radius:10px}
+.step .ck{width:40px;height:40px;flex:none}
+.f11 .step .ck{width:30px;height:30px}
+/* pillars */
+.pillars{position:absolute;display:flex;justify-content:center}
+.f169 .pillars{left:190px;right:110px;top:450px;gap:26px}
+.f916 .pillars{left:70px;right:70px;top:600px;flex-direction:column;gap:20px;align-items:center}
+.f11 .pillars{left:40px;right:40px;top:380px;flex-wrap:wrap;gap:16px}
+.pil{background:#fff;border-radius:26px;box-shadow:0 16px 40px rgba(15,44,92,.14);display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;overflow:hidden}
+.pil:before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:var(--blue)}
+.pil:nth-child(2):before{background:var(--gold3)}.pil:nth-child(3):before{background:var(--red)}.pil:nth-child(4):before{background:var(--gold)}
+.f169 .pil{width:300px;height:330px;padding:46px 20px 20px}
+.f916 .pil{width:860px;height:140px;flex-direction:row;text-align:left;padding:16px 36px;gap:30px}
+.f11 .pil{width:300px;height:200px;padding:26px 14px 10px}
+.pil svg{flex:none}
+.f169 .pil svg{width:130px;height:130px}
+.f916 .pil svg{width:90px;height:90px}
+.f11 .pil svg{width:80px;height:80px}
+.pil b{font-weight:700;line-height:1.2;display:block}
+.f169 .pil b{font-size:32px;margin-top:26px}
+.f916 .pil b{font-size:40px}
+.f11 .pil b{font-size:25px;margin-top:12px}
+.ptitle{position:absolute;text-align:center;left:0;right:0}
+.f169 .ptitle{top:180px}
+.f916 .ptitle{top:300px;padding:0 60px}
+.f11 .ptitle{top:120px;padding:0 40px}
+/* split regulators */
+.split{position:absolute;inset:0;display:flex}
+.f916 .split,.f11 .split{flex-direction:column}
+.half{flex:1;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+.half.l{background:#fff}
+.half.r{background:radial-gradient(120% 90% at 70% 30%,#2a63b5,var(--blue) 50%,var(--navy));color:#fff}
+.f169 .half{padding:0 90px 120px}
+.f916 .half{padding:60px 80px}
+.f916 .half.r{padding-bottom:260px}
+.f11 .half{padding:20px 60px}
+.f11 .half.r{padding-bottom:150px}
+.sector{font-family:Cinzel;font-weight:700;letter-spacing:.14em;color:var(--gold)}
+.half.r .sector{color:var(--gold2)}
+.f169 .sector{font-size:34px}.f916 .sector{font-size:36px}.f11 .sector{font-size:24px}
+.scope{font-weight:400;opacity:.85}
+.f169 .scope{font-size:28px;margin-top:10px}.f916 .scope{font-size:30px;margin-top:8px}.f11 .scope{font-size:20px;margin-top:4px}
+.f169 .half img{width:620px;margin:40px 0 20px}
+.f916 .half img{width:620px;margin:30px 0 14px}
+.f11 .half img{width:400px;margin:14px 0 8px}
+.acr{font-weight:800;letter-spacing:.02em;line-height:1}
+.f169 .acr{font-size:170px;margin:40px 0 20px}.f916 .acr{font-size:170px;margin:26px 0 10px}.f11 .acr{font-size:96px;margin:12px 0 6px}
+.full{font-weight:600;line-height:1.25}
+.f169 .full{font-size:30px}.f916 .full{font-size:32px}.f11 .full{font-size:21px}
+/* calendar */
+.cal{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+/* end card */
+.end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.slogan1{font-family:Cinzel;font-weight:900;color:var(--blue);letter-spacing:.06em}
+.f169 .slogan1{font-size:96px}.f916 .slogan1{font-size:84px}.f11 .slogan1{font-size:66px}
+.slogan2{font-weight:600;color:var(--navy)}
+.f169 .slogan2{font-size:52px;margin-top:20px}.f916 .slogan2{font-size:52px;margin-top:20px;padding:0 60px}.f11 .slogan2{font-size:38px;margin-top:12px;padding:0 40px}
+.slogan2 .r{color:var(--red)}
+.ribbon{height:10px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold));border-radius:6px;transform-origin:center}
+.f169 .ribbon{width:620px;margin:34px 0}.f916 .ribbon{width:560px;margin:30px 0}.f11 .ribbon{width:420px;margin:20px 0}
+.endlogo{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center}
+.f169 .endlogo img{width:1000px}.f916 .endlogo img{width:900px}.f11 .endlogo img{width:820px}
+.msg{font-weight:400;color:#33476b}
+.f169 .msg{font-size:34px;margin-top:40px}.f916 .msg{font-size:36px;margin-top:40px;padding:0 80px}.f11 .msg{font-size:27px;margin-top:20px;padding:0 60px}
+.url{font-weight:700;color:var(--blue);letter-spacing:.04em}
+.f169 .url{font-size:36px;margin-top:16px}.f916 .url{font-size:38px;margin-top:16px}.f11 .url{font-size:28px;margin-top:10px}
+/* overlays */
+#bug{position:absolute;z-index:50;background:#fff;border-radius:16px;box-shadow:0 6px 20px rgba(0,0,0,.15);display:flex;align-items:center}
+.f169 #bug{top:44px;right:56px;padding:10px 18px}.f169 #bug img{height:66px}
+.f916 #bug{top:90px;left:50%;padding:10px 18px}.f916 #bug img{height:70px}
+.f11 #bug{top:36px;right:36px;padding:8px 12px}.f11 #bug img{height:48px}
+#tag{position:absolute;z-index:50;font-weight:600;letter-spacing:.12em;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+#tag i{display:block;width:0;height:0;border-left:13px solid transparent;border-right:13px solid transparent;border-bottom:22px solid var(--red)}
+.f169 #tag{top:62px;left:120px;font-size:22px}
+.f916 #tag{display:none}
+.f11 #tag{top:52px;left:50px;font-size:17px}
+#subs{position:absolute;z-index:60;left:50%;transform:translateX(-50%);text-align:center;width:max-content}
+#subs span{display:inline;background:rgba(10,30,64,.86);color:#fff;font-weight:500;line-height:1.55;box-decoration-break:clone;-webkit-box-decoration-break:clone;border-radius:8px}
+.f169 #subs{bottom:46px;max-width:1500px;font-size:38px}.f169 #subs span{padding:4px 18px}
+.f916 #subs{bottom:150px;max-width:960px;font-size:40px}.f916 #subs span{padding:5px 18px}
+.f11 #subs{bottom:34px;max-width:990px;font-size:28px}.f11 #subs span{padding:3px 14px}
+#wipe{position:absolute;inset:0;z-index:40;pointer-events:none}
+.photo{position:absolute;inset:-3%;background-size:cover;background-repeat:no-repeat;will-change:transform}
+.pshade{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,30,64,.88) 0%,rgba(10,30,64,.45) 32%,rgba(10,30,64,0) 58%)}
+.f916 .pshade,.f11 .pshade{background:linear-gradient(to top,rgba(10,30,64,.9) 0%,rgba(10,30,64,.5) 38%,rgba(10,30,64,0) 62%)}
+.pcap{position:absolute;color:#fff}
+.f169 .pcap{left:120px;bottom:190px;width:1150px;border-left:8px solid var(--gold2);padding-left:34px}
+.f916 .pcap{left:70px;right:70px;bottom:400px;text-align:center}
+.f11 .pcap{left:60px;right:60px;bottom:160px;text-align:center}
+.pcap .kicker{color:var(--gold2)}
+.pcap .title{color:#fff;text-shadow:0 3px 18px rgba(0,0,0,.35)}
+.pcap .title .hl{color:var(--gold2)}
+.f169 .pcap .title{font-size:58px}.f916 .pcap .title{font-size:60px}.f11 .pcap .title{font-size:42px}
+.pcap .rule{display:none}
+
+#draft{position:absolute;z-index:70;left:50%;transform:translateX(-50%);background:rgba(225,0,13,.9);color:#fff;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border-radius:0 0 10px 10px;top:0;font-size:18px;padding:5px 18px;white-space:nowrap}
+.f11 #draft{font-size:14px}
+.nosubs #subs{display:none}
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+const Q = new URLSearchParams(location.search);
+const FMT = Q.get('fmt') || '16x9';
+const CUT = Q.get('cut') || 'main90';
+const LANG = Q.get('lang') || 'fr';
+let L=null;
+const SIZES = {'16x9':[1920,1080],'9x16':[1080,1920],'1x1':[1080,1080]};
+const [W,H] = SIZES[FMT];
+const st = document.getElementById('stage');
+st.style.width=W+'px'; st.style.height=H+'px';
+document.body.classList.add({'16x9':'f169','9x16':'f916','1x1':'f11'}[FMT]);
+if (Q.get('subs')==='0') document.body.classList.add('nosubs');
+const SQ = FMT==='1x1', VT = FMT==='9x16';
+
+/* ---------- maths ---------- */
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const pr=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const eback=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const lerp=(a,b,p)=>a+(b-a)*p;
+
+/* ---------- icons (stroke, 100x100) ---------- */
+const IC = {
+ factory:'<path d="M10 88V48l20 12V48l20 12V48l20 12V20h14v68z"/><path d="M10 88h80"/><path d="M26 74h8M46 74h8M66 74h8"/>',
+ mine:'<path d="M20 82 62 40"/><path d="M40 22c18-6 38 2 46 20-14-8-30-10-46-4z"/><path d="M14 88h70"/>',
+ leaf:'<path d="M20 82C20 40 48 18 84 16c0 40-24 66-64 66z"/><path d="M20 82 60 40"/>',
+ bolt:'<path d="M56 10 24 56h24l-6 34 34-48H52z"/>',
+ tree:'<path d="M50 88V60"/><path d="M50 14 22 54h56z"/><path d="M50 32 30 64h40z"/>',
+ people:'<circle cx="36" cy="34" r="12"/><circle cx="68" cy="38" r="10"/><path d="M14 84c0-16 10-26 22-26s22 10 22 26"/><path d="M58 84c0-12 4-22 12-22 10 0 18 8 18 22"/>',
+ cap:'<path d="M8 40 50 22l42 18-42 18z"/><path d="M26 48v20c14 10 34 10 48 0V48"/><path d="M88 42v24"/>',
+ gear:'<circle cx="50" cy="50" r="14"/><path d="M50 12v12M50 76v12M12 50h12M76 50h12M23 23l9 9M68 68l9 9M23 77l9-9M68 32l9-9"/>',
+ box:'<path d="M14 32 50 16l36 16v38L50 86 14 70z"/><path d="M14 32l36 16 36-16M50 48v38"/>',
+ build:'<path d="M14 88h72"/><path d="M22 88V44h56v44"/><path d="M14 44 50 18l36 26"/><path d="M34 88V58M50 88V58M66 88V58"/>',
+ chart:'<path d="M12 88h78"/><path d="M20 78 42 56l16 12 28-34"/><path d="M70 32h16v16"/>',
+ doc:'<path d="M24 10h38l16 16v64H24z"/><path d="M62 10v16h16"/><path d="M34 44h34M34 58h34M34 72h22"/>',
+ shake:'<path d="M8 46 26 30l16 6 12-6 18 4 20 14"/><path d="M26 30 40 60c6 8 14 12 22 6l18-14"/><path d="M8 46l16 18M92 48 78 64"/>',
+ globe:'<circle cx="50" cy="50" r="38"/><ellipse cx="50" cy="50" rx="16" ry="38"/><path d="M16 36h68M16 64h68"/>',
+ seed:'<path d="M50 88V46"/><path d="M50 58C50 40 36 30 18 30c0 18 14 28 32 28z"/><path d="M50 48c0-18 14-30 32-30 0 18-14 30-32 30z"/>',
+ tech:'<rect x="14" y="20" width="72" height="48" rx="6"/><path d="M36 84h28M50 68v16"/><path d="M38 44l8 8 16-16"/>',
+ check:'<path d="M18 52l20 20 44-44"/>'
+};
+function icon(name, color='#1d4d93', sw=6, extra=''){
+  return `<svg viewBox="0 0 100 100" fill="none" stroke="${color}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" ${extra}>${IC[name]}</svg>`;
+}
+/* watermark "A" (brand motif) */
+function wmA(color){
+  return `<svg viewBox="0 0 400 300" fill="${color}"><polygon points="170,0 240,0 400,300 330,300"/><polygon points="95,90 165,90 60,300 -10,300"/><polygon points="195,165 235,240 155,240" fill="#e1000d"/></svg>`;
+}
+
+/* ---------- DOM builders ---------- */
+function el(html){const d=document.createElement('div');d.innerHTML=html.trim();return d.firstElementChild}
+function splitWords(node){
+  // wrap words of text nodes into spans .w (keeps inline tags like .hl)
+  const walk=n=>{
+    [...n.childNodes].forEach(c=>{
+      if(c.nodeType===3){
+        const parts=c.textContent.split(/(\s+)/);
+        const frag=document.createDocumentFragment();
+        parts.forEach(p=>{ if(/^\s+$/.test(p)||p==='') frag.appendChild(document.createTextNode(p)); else {const s=document.createElement('span');s.className='w';s.textContent=p;frag.appendChild(s);} });
+        c.replaceWith(frag);
+      } else if(c.nodeType===1 && !c.classList.contains('w')) walk(c);
+    });
+  };
+  walk(node);
+  return [...node.querySelectorAll('.w')];
+}
+function wordsIn(ws, lt, t0, per=0.06, dur=0.5, dy=26){
+  ws.forEach((w,i)=>{const p=eo(pr(lt,t0+i*per,t0+i*per+dur));w.style.opacity=p;w.style.transform=`translateY(${(1-p)*dy}px)`});
+}
+function fadeUp(e, lt, t0, dur=0.6, dy=30){const p=eo(pr(lt,t0,t0+dur));e.style.opacity=p;e.style.transform=`translateY(${(1-p)*dy}px)`;return p}
+function popIn(e, lt, t0, dur=0.55){const p=pr(lt,t0,t0+dur);const s=p<=0?0:eback(p);e.style.opacity=cl(p*2.5);e.style.transform=`scale(${s})`;return p}
+function draw(path, lt, t0, dur){const L=path.__len||(path.__len=path.getTotalLength());const p=eio(pr(lt,t0,t0+dur));path.style.strokeDasharray=L;path.style.strokeDashoffset=L*(1-p);return p}
+
+const ASSET='../assets/';
+let MAP=null;
+
+/* ---------- scene factories ---------- */
+// each returns {node, update(lt,dur,T)} ; T = text overrides
+const SCENES = {};
+
+function textBlock(T, cls=''){
+  return `<div class="txt ${cls}">${T.kicker?`<div class="kicker">${T.kicker}</div>`:''}<div class="title">${T.title||''}</div>${T.lead?`<div class="lead">${T.lead}</div>`:''}<div class="rule"></div>${T.chips?`<div class="chips">${T.chips.map(c=>`<span class="chip ${c[1]||''}">${c[0]}</span>`).join('')}</div>`:''}${T.steps?`<div class="steps">${T.steps.map((s,i)=>`<div class="step"><span class="n">0${i+1}</span><span>${s}</span><span class="ck">${icon('check','#e1000d',12)}</span></div>`).join('')}</div>`:''}</div>`;
+}
+function bindText(node){
+  const o={};
+  o.kicker=node.querySelector('.kicker'); o.title=node.querySelector('.title'); o.lead=node.querySelector('.lead');
+  o.rule=node.querySelector('.rule'); o.chips=[...node.querySelectorAll('.chip')]; o.steps=[...node.querySelectorAll('.step')];
+  o.tw=o.title?splitWords(o.title):[]; o.lw=o.lead?splitWords(o.lead):[];
+  return o;
+}
+function animText(o, lt, t0=0.35, opts={}){
+  if(o.kicker) fadeUp(o.kicker, lt, t0, .6, 20);
+  wordsIn(o.tw, lt, t0+.2, opts.per||0.055);
+  const tEnd=t0+.2+o.tw.length*(opts.per||0.055)+.3;
+  if(o.rule){const p=eo(pr(lt,tEnd-.2,tEnd+.5));o.rule.style.transform=`scaleX(${p})`}
+  if(o.lw.length) wordsIn(o.lw, lt, tEnd, .035, .45, 16);
+  const t2=(opts.chipsAt!==undefined?opts.chipsAt:tEnd+.3);
+  o.chips.forEach((c,i)=>popIn(c, lt, t2+i*(opts.chipGap||.18)));
+  o.steps.forEach((s,i)=>{
+    const ts=(opts.stepsAt||[])[i]!==undefined?opts.stepsAt[i]:t2+i*.5;
+    const p=eo(pr(lt,ts,ts+.55));s.style.opacity=p;s.style.transform=`translateX(${(1-p)*(VT||SQ?0:-60)}px) translateY(${VT||SQ?(1-p)*30:0}px)`;
+    const ck=s.querySelector('.ck');popIn(ck, lt, ts+.45,.45);
+  });
+  return tEnd;
+}
+function bgWM(node, color, opts={}){
+  const w=el(`<div class="wm">${wmA(color)}</div>`);
+  const s = VT? 1500 : SQ? 1100 : 1500;
+  w.style.width=s+'px'; w.style.left=(opts.left!==undefined?opts.left:(VT?-200:W-s*0.75))+'px'; w.style.top=(opts.top!==undefined?opts.top:(VT?H-s*0.62:H-s*0.66))+'px';
+  node.prepend(w); return w;
+}
+
+/* 1. Potentiel national : carte RDC */
+SCENES.potentiel = (T)=>{
+  const n=el(`<section class="scene bg-blue"><div class="row"><div class="vis"></div>${textBlock(T)}</div></section>`);
+  const wm=bgWM(n,'#ffffff');
+  const vis=n.querySelector('.vis');
+  const cities=Object.entries(MAP.cities);
+  const badges=['mine','leaf','bolt','tree','people'].map((k,i)=>[k,L.ui.badges[i]]);
+  const pos=[[60,120],[700,70],[770,420],[650,760],[40,620]];
+  vis.innerHTML=`<svg viewBox="-60 -60 920 920">
+   <defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b78cf"/><stop offset="1" stop-color="#16407e"/></linearGradient></defs>
+   <path class="mfill" d="${MAP.d}" fill="url(#mg)" stroke="none"/>
+   <path class="mline" d="${MAP.d}" fill="none" stroke="#eac653" stroke-width="4" stroke-linejoin="round"/>
+   <g class="links"></g>
+   ${cities.map(([k,[x,y]])=>`<g class="city" transform="translate(${x},${y})"><circle class="ring" r="10" fill="none" stroke="#eac653" stroke-width="3"/><circle class="dot" r="9" fill="#fff"/></g>`).join('')}
+   ${badges.map((b,i)=>`<g class="badge" transform="translate(${pos[i][0]},${pos[i][1]})"><g class="bi"><circle r="62" fill="#fff"/><g transform="translate(-34,-40) scale(.68)">${IC[b[0]].replace(/<(path|circle|rect)/g,'<$1 fill="none" stroke="#1d4d93" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"')}</g><text y="40" text-anchor="middle" font-size="17" font-weight="700" fill="#b37e10" font-family="Poppins" class="fit" data-w="118">${b[1]}</text></g></g>`).join('')}
+  </svg>`;
+  const o=bindText(n);
+  const mline=vis.querySelector('.mline'), mfill=vis.querySelector('.mfill');
+  const cs=[...vis.querySelectorAll('.city')], bs=[...vis.querySelectorAll('.bi')];
+  return {node:n, update(lt,dur){
+    draw(mline, lt, 0.1, 2.4);
+    mfill.style.opacity=eo(pr(lt,1.4,2.6));
+    cs.forEach((c,i)=>{const t0=1.6+i*.12;const p=pr(lt,t0,t0+.5);c.querySelector('.dot').setAttribute('r',9*eback(p)||0);
+      const rp=((lt-t0)%2.2)/2.2; const ring=c.querySelector('.ring'); ring.setAttribute('r',lt>t0?10+rp*34:0); ring.style.opacity=lt>t0?(1-rp)*.9:0;});
+    bs.forEach((b,i)=>{const p=pr(lt,2.2+i*.22,2.8+i*.22);const s=p<=0?0.001:eback(p);const fl=Math.sin((lt+i)*1.3)*6;b.setAttribute('transform',`translate(0,${fl}) scale(${s})`);b.style.opacity=cl(p*3)});
+    const z=1+lt*0.008; vis.style.transform=`scale(${z})`;
+    wm.style.transform=`translateX(${-lt*6}px)`;
+    animText(o, lt, .5);
+  }};
+};
+
+/* 2. Loi : document */
+SCENES.loi = (T)=>{
+  const n=el(`<section class="scene bg-white"><div class="band"></div><div class="row"><div class="vis"></div>${textBlock(T)}</div></section>`);
+  const wm=bgWM(n,'#1d4d93');
+  const vis=n.querySelector('.vis');
+  vis.innerHTML=`<svg viewBox="0 0 720 720">
+   <g class="doc"><rect x="130" y="40" width="460" height="620" rx="22" fill="#fff" stroke="#d9e1ee" stroke-width="3" filter="drop-shadow(0 24px 30px rgba(15,44,92,.18))"/>
+   <rect x="130" y="40" width="460" height="120" rx="22" fill="#1d4d93"/><rect x="130" y="130" width="460" height="30" fill="#1d4d93"/>
+   <text x="360" y="92" text-anchor="middle" fill="#eac653" font-family="Cinzel" font-weight="700" font-size="22" letter-spacing="3" class="fit" data-w="420">${L.ui.doc[0]}</text>
+   <text x="360" y="124" text-anchor="middle" fill="#eac653" font-family="Cinzel" font-weight="700" font-size="22" letter-spacing="3" class="fit" data-w="420">${L.ui.doc[1]}</text>
+   <text x="360" y="225" text-anchor="middle" fill="#0f2c5c" font-family="Cinzel" font-weight="900" font-size="46" class="fit" data-w="420">${L.ui.doc[2]}</text>
+   <text x="360" y="268" text-anchor="middle" fill="#5a5a5a" font-family="Poppins" font-size="22" class="fit" data-w="420">${L.ui.doc[3]}</text>
+   <text x="360" y="304" text-anchor="middle" fill="#e1000d" font-family="Poppins" font-weight="700" font-size="24" class="fit" data-w="420">${L.ui.doc[4]}</text>
+   ${[0,1,2,3,4,5].map(i=>`<path class="ln" d="M180 ${360+i*38}H${i%3==2?450:540}" stroke="#c9d3e3" stroke-width="10" stroke-linecap="round"/>`).join('')}
+   </g>
+   <g class="seal" transform="translate(520,560)"><image href="${ASSET}embleme.png" x="-110" y="-110" width="220" height="220"/></g>
+  </svg>`;
+  const o=bindText(n);
+  const doc=vis.querySelector('.doc'), lns=[...vis.querySelectorAll('.ln')], seal=vis.querySelector('.seal');
+  return {node:n, update(lt){
+    const p=eo(pr(lt,0.1,1.0)); doc.style.opacity=p; doc.style.transform=`translateY(${(1-p)*80}px)`; doc.style.transformOrigin='360px 360px';
+    lns.forEach((l,i)=>draw(l, lt, .8+i*.12, .5));
+    const sp=pr(lt,1.6,2.1); const s=sp<=0?0.001:lerp(2.2,1,eo(sp)); seal.setAttribute('transform',`translate(520,560) scale(${s}) rotate(${(1-eo(sp))*-30})`); seal.style.opacity=cl(sp*3);
+    vis.style.transform=`scale(${1+lt*0.006})`;
+    wm.style.transform=`translateX(${lt*5}px)`;
+    animText(o, lt, .4);
+  }};
+};
+
+/* 3. Piliers du contenu local */
+SCENES.piliers = (T)=>{
+  const items=['factory','cap','box','people','tech'].map((k,i)=>[k,L.ui.pil[i]]);
+  const n=el(`<section class="scene bg-white"><div class="band"></div><div class="ptitle txt" style="width:auto"><div class="kicker">${T.kicker||''}</div><div class="title">${T.title}</div></div><div class="pillars">${items.map(it=>`<div class="pil">${icon(it[0],'#1d4d93',6)}<b>${it[1]}</b></div>`).join('')}</div></section>`);
+  const wm=bgWM(n,'#1d4d93');
+  const o=bindText(n); const ps=[...n.querySelectorAll('.pil')];
+  ps.forEach(p=>p.querySelectorAll('svg path,svg circle,svg rect').forEach(e=>e.classList.add('ip')));
+  return {node:n, update(lt,dur){
+    animText(o, lt, .3);
+    const gap=(T.gap||1.25);
+    ps.forEach((p,i)=>{const t0=(T.first||1.2)+i*gap;const k=eo(pr(lt,t0,t0+.6));p.style.opacity=k;p.style.transform=`translateY(${(1-k)*60}px) scale(${lerp(.9,1,k)})`;
+      p.querySelectorAll('.ip').forEach(e=>draw(e, lt, t0+.15, .9));
+      const act=lt>=t0 && (i===ps.length-1 || lt<(T.first||1.2)+(i+1)*gap);
+      p.style.boxShadow= act?'0 22px 50px rgba(225,0,13,.22)':'0 16px 40px rgba(15,44,92,.14)';
+    });
+    wm.style.transform=`translateX(${-lt*5}px)`;
+  }};
+};
+
+/* 4. Commande publique : infrastructures */
+SCENES.commande = (T)=>{
+  const n=el(`<section class="scene bg-blue"><div class="row"><div class="vis"></div>${textBlock(T)}</div></section>`);
+  const wm=bgWM(n,'#ffffff');
+  const vis=n.querySelector('.vis');
+  vis.innerHTML=`<svg viewBox="0 0 720 720" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="360" cy="360" r="320" fill="rgba(255,255,255,.06)"/>
+    <path class="d" d="M40 560H680" stroke="#eac653" stroke-width="6"/>
+    <path class="d" d="M70 560V330H190V560M90 360h30M140 360h30M90 400h30M140 400h30M90 440h30M140 440h30M90 480h30M140 480h30" stroke="#fff" stroke-width="6"/>
+    <path class="d" d="M220 560V250H330V560M240 280h70M240 320h70M240 360h70M240 400h70M240 440h70M240 480h70" stroke="#fff" stroke-width="6"/>
+    <path class="d" d="M360 560V420L430 380L500 420V560M410 560V490H450V560" stroke="#fff" stroke-width="6"/>
+    <path class="d" d="M530 560V140M530 140H690M530 180L570 140M560 140V180M690 140V200M690 200v40" stroke="#f4a72c" stroke-width="6"/>
+    <rect class="load" x="670" y="240" width="40" height="34" fill="#e1000d" stroke="none"/>
+    <path class="d" d="M20 640 Q 200 580 360 640 T 700 640" stroke="#eac653" stroke-width="6"/>
+    <path class="d" d="M100 612V650M200 594V650M300 612V650M420 628V650M520 612V650M620 600V650" stroke="#fff" stroke-width="4"/>
+  </svg>`;
+  const o=bindText(n); const ds=[...vis.querySelectorAll('.d')]; const load=vis.querySelector('.load');
+  return {node:n, update(lt){
+    ds.forEach((d,i)=>draw(d, lt, .05+i*.2, 1.0));
+    const lp=pr(lt,1.6,3.6); load.setAttribute('y',240+Math.sin(lp*Math.PI)*40); load.style.opacity=cl(pr(lt,1.4,1.8));
+    vis.style.transform=`scale(${1+lt*0.008})`;
+    wm.style.transform=`translateX(${-lt*6}px)`;
+    animText(o, lt, .35);
+  }};
+};
+
+/* 5. Entrepreneurs : croissance */
+SCENES.entrepreneurs = (T)=>{
+  const n=el(`<section class="scene bg-white"><div class="band"></div><div class="row"><div class="vis"></div>${textBlock(T)}</div></section>`);
+  const wm=bgWM(n,'#1d4d93');
+  const vis=n.querySelector('.vis');
+  const hs=[150,230,320,430,540];
+  vis.innerHTML=`<svg viewBox="0 0 720 720">
+   <circle cx="360" cy="380" r="320" fill="#eef2f8"/>
+   <path d="M90 640H640" stroke="#0f2c5c" stroke-width="6" stroke-linecap="round"/>
+   ${hs.map((h,i)=>`<rect class="bar" x="${110+i*104}" y="${640-h}" width="74" height="${h}" rx="10" fill="${i===4?'#e1000d':i%2?'#f4a72c':'#1d4d93'}"/>`).join('')}
+   <path class="arr" d="M110 470 L250 390 L360 420 L520 250 L640 150" fill="none" stroke="#b37e10" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+   <path class="head" d="M590 140 L650 140 L650 200" fill="none" stroke="#b37e10" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+   <g class="who" transform="translate(140,170)"><circle r="78" fill="#fff" stroke="#1d4d93" stroke-width="6"/><g transform="translate(-46,-48) scale(.92)">${IC.people.replace(/<(path|circle)/g,'<$1 fill="none" stroke="#1d4d93" stroke-width="7" stroke-linecap="round"')}</g></g>
+  </svg>`;
+  const o=bindText(n); const bars=[...vis.querySelectorAll('.bar')]; const arr=vis.querySelector('.arr'), head=vis.querySelector('.head'), who=vis.querySelector('.who');
+  return {node:n, update(lt){
+    bars.forEach((b,i)=>{const p=eback(cl(pr(lt,.3+i*.18,.9+i*.18)));b.style.transform=`scaleY(${Math.max(p,0)})`;b.style.transformOrigin=`0 640px`;b.style.transformBox='view-box'});
+    draw(arr, lt, 1.2, 1.2); head.style.opacity=pr(lt,2.3,2.5);
+    {const wp=pr(lt,.6,1.15); who.setAttribute('transform',`translate(140,170) scale(${wp<=0?0.001:eback(wp)})`); who.style.opacity=cl(wp*3);}
+    wm.style.transform=`translateX(${lt*5}px)`;
+    animText(o, lt, .35, {stepsAt:T.stepsAt});
+  }};
+};
+
+/* 6. Autorités contractantes : dossier avec exigences */
+SCENES.autorites = (T)=>{
+  const n=el(`<section class="scene bg-blue"><div class="row"><div class="vis"></div>${textBlock(T)}</div></section>`);
+  const wm=bgWM(n,'#ffffff');
+  const vis=n.querySelector('.vis');
+  const items=L.ui.aut.items;
+  vis.innerHTML=`<svg viewBox="0 0 720 720">
+   <g class="doc"><rect x="110" y="60" width="500" height="600" rx="24" fill="#fff"/>
+   <rect x="110" y="60" width="500" height="20" rx="10" fill="#eac653"/>
+   <g transform="translate(150,110) scale(.9)">${IC.build.replace(/<path/g,'<path fill="none" stroke="#1d4d93" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"')}</g>
+   <text x="260" y="150" fill="#0f2c5c" font-family="Poppins" font-weight="700" font-size="30" class="fit" data-w="320">${L.ui.aut.h1}</text>
+   <text x="260" y="186" fill="#5a5a5a" font-family="Poppins" font-size="22" class="fit" data-w="320">${L.ui.aut.h2}</text>
+   <path d="M150 240H570" stroke="#e5eaf2" stroke-width="4"/>
+   <text x="150" y="290" fill="#b37e10" font-family="Cinzel" font-weight="700" font-size="22" letter-spacing="2" class="fit" data-w="420">${L.ui.aut.req}</text>
+   ${items.map((it,i)=>`<g class="it" transform="translate(150,${340+i*100})"><rect width="420" height="76" rx="14" fill="#f3f5f9"/><rect class="cb" x="18" y="16" width="44" height="44" rx="10" fill="#fff" stroke="#1d4d93" stroke-width="4"/><path class="ck" d="M28 38l10 10 18-20" fill="none" stroke="#e1000d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><text x="82" y="47" fill="#0f2c5c" font-family="Poppins" font-weight="600" font-size="23" class="fit" data-w="325">${it}</text></g>`).join('')}
+   </g></svg>`;
+  const o=bindText(n); const doc=vis.querySelector('.doc'); const its=[...vis.querySelectorAll('.it')];
+  return {node:n, update(lt){
+    const p=eo(pr(lt,.05,.8)); doc.style.opacity=p; doc.style.transform=`translateY(${(1-p)*70}px) rotate(${(1-p)*-4}deg)`; doc.style.transformOrigin='360px 360px';
+    its.forEach((g,i)=>{const t0=(T.first||.9)+i*(T.gap||.55);const q=eo(pr(lt,t0,t0+.45));g.style.opacity=q;draw(g.querySelector('.ck'), lt, t0+.3, .35)});
+    vis.style.transform=`scale(${1+lt*0.008})`;
+    wm.style.transform=`translateX(${-lt*6}px)`;
+    animText(o, lt, .35);
+  }};
+};
+
+/* 7. Partenariats : entreprises nationales & étrangères */
+SCENES.partenariats = (T)=>{
+  const n=el(`<section class="scene bg-white"><div class="band"></div><div class="row"><div class="vis"></div>${textBlock(T)}</div></section>`);
+  const wm=bgWM(n,'#1d4d93');
+  const vis=n.querySelector('.vis');
+  vis.innerHTML=`<svg viewBox="0 0 720 720">
+   <defs><clipPath id="cpA"><circle class="cA2" cx="250" cy="330" r="200"/></clipPath></defs>
+   <circle class="cA" cx="250" cy="330" r="200" fill="rgba(29,77,147,.88)"/>
+   <circle class="cB" cx="470" cy="330" r="200" fill="rgba(244,167,44,.85)"/>
+   <circle class="cX" cx="470" cy="330" r="200" fill="#e1000d" clip-path="url(#cpA)"/>
+   <text class="tA" x="190" y="320" text-anchor="middle" fill="#fff" font-family="Poppins" font-weight="700" font-size="28"><tspan x="190">${L.ui.part.a[0]}</tspan><tspan x="190" dy="36" class="fitt">${L.ui.part.a[1]}</tspan></text>
+   <text class="tB" x="530" y="320" text-anchor="middle" fill="#0f2c5c" font-family="Poppins" font-weight="700" font-size="28"><tspan x="530">${L.ui.part.b[0]}</tspan><tspan x="530" dy="36" class="fitt">${L.ui.part.b[1]}</tspan></text>
+   <g class="mid" transform="translate(360,330)"><g transform="translate(-42,-46) scale(.84)">${IC.shake.replace(/<path/g,'<path fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"')}</g></g>
+   <g class="lab"><rect x="170" y="580" width="380" height="64" rx="32" fill="#0f2c5c"/><text x="360" y="622" text-anchor="middle" fill="#eac653" font-family="Poppins" font-weight="700" font-size="26" class="fit" data-w="350">${L.ui.part.label}</text></g>
+  </svg>`;
+  const o=bindText(n); const q=s=>vis.querySelector(s);
+  return {node:n, update(lt){
+    const p=eio(pr(lt,.2,1.8)); const d=lerp(170,110,p);
+    const xa=360-d, xb=360+d, r=lerp(150,200,eo(pr(lt,0,.8)));
+    ['.cA','.cA2'].forEach(s=>{q(s).setAttribute('cx',xa);q(s).setAttribute('r',r)});
+    ['.cB','.cX'].forEach(s=>{q(s).setAttribute('cx',xb);q(s).setAttribute('r',r)});
+    q('.cA').style.opacity=q('.cB').style.opacity=cl(pr(lt,0,.4));
+    q('.cX').style.opacity=cl(pr(lt,1.0,1.8));
+    q('.tA').setAttribute('transform',`translate(${xa-250-40},0)`); q('.tB').setAttribute('transform',`translate(${xb-470+40},0)`);
+    q('.tA').style.opacity=q('.tB').style.opacity=cl(pr(lt,.3,.9));
+    const m=pr(lt,1.5,2.1); q('.mid').setAttribute('transform',`translate(360,330) scale(${m<=0?0.001:eback(m)})`);
+    const lb=eo(pr(lt,2.0,2.6)); q('.lab').style.opacity=lb; q('.lab').setAttribute('transform',`translate(0,${(1-lb)*30})`);
+    wm.style.transform=`translateX(${lt*5}px)`;
+    animText(o, lt, .35);
+  }};
+};
+
+/* 8. Investisseurs : croissance durable */
+SCENES.investisseurs = (T)=>{
+  const n=el(`<section class="scene bg-blue"><div class="row"><div class="vis"></div>${textBlock(T)}</div></section>`);
+  const wm=bgWM(n,'#ffffff');
+  const vis=n.querySelector('.vis');
+  vis.innerHTML=`<svg viewBox="0 0 720 720">
+   <defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eac653" stop-opacity=".55"/><stop offset="1" stop-color="#eac653" stop-opacity="0"/></linearGradient>
+   <clipPath id="rev"><rect class="rv" x="60" y="0" width="0" height="720"/></clipPath></defs>
+   ${[0,1,2,3].map(i=>`<path d="M60 ${180+i*120}H660" stroke="rgba(255,255,255,.15)" stroke-width="2"/>`).join('')}
+   <path d="M60 620H660" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+   <path clip-path="url(#rev)" d="M60 560 C160 540 200 500 270 470 S 400 420 450 330 S 580 200 660 130 V620 H60 Z" fill="url(#ag)"/>
+   <path class="ln" d="M60 560 C160 540 200 500 270 470 S 400 420 450 330 S 580 200 660 130" fill="none" stroke="#eac653" stroke-width="10" stroke-linecap="round"/>
+   <circle class="pt" cx="660" cy="130" r="18" fill="#e1000d" stroke="#fff" stroke-width="6"/>
+   <g class="gl" transform="translate(170,230)"><circle r="92" fill="#fff"/><g transform="translate(-56,-56) scale(1.12)">${IC.globe.replace(/<(path|circle|ellipse)/g,'<$1 fill="none" stroke="#1d4d93" stroke-width="6" stroke-linecap="round"')}</g></g>
+   <g class="sd" transform="translate(470,600)"><g transform="translate(-50,-100)">${IC.seed.replace(/<path/g,'<path fill="none" stroke="#f4a72c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"')}</g></g>
+  </svg>`;
+  const o=bindText(n); const q=s=>vis.querySelector(s);
+  return {node:n, update(lt){
+    const p=draw(q('.ln'), lt, .3, 2.0); q('.rv').setAttribute('width',600*p);
+    const pp=pr(lt,2.1,2.6); q('.pt').setAttribute('r',pp<=0?0:18*eback(pp));
+    const g=pr(lt,.1,.7); q('.gl').setAttribute('transform',`translate(170,230) scale(${g<=0?0.001:eback(g)}) rotate(${lt*8})`);
+    const s=pr(lt,1.0,1.8); q('.sd').setAttribute('transform',`translate(470,600) scale(${s<=0?0.001:eback(s)})`);
+    vis.style.transform=`scale(${1+lt*0.007})`;
+    wm.style.transform=`translateX(${-lt*6}px)`;
+    animText(o, lt, .35);
+  }};
+};
+
+/* 9. Date : 1er janvier 2027 */
+SCENES.date = (T)=>{
+  const n=el(`<section class="scene bg-blue"><div class="row"><div class="vis"></div>${textBlock(T)}</div></section>`);
+  const wm=bgWM(n,'#ffffff');
+  const vis=n.querySelector('.vis');
+  vis.innerHTML=`<svg viewBox="0 0 720 720">
+   <g class="rays">${Array.from({length:24},(_,i)=>`<path d="M360 360 L${360+Math.cos(i/24*Math.PI*2)*420} ${360+Math.sin(i/24*Math.PI*2)*420}" stroke="rgba(234,198,83,.16)" stroke-width="10"/>`).join('')}</g>
+   <g class="cal"><rect x="150" y="120" width="420" height="480" rx="34" fill="#fff"/>
+   <path d="M150 154a34 34 0 0 1 34-34h352a34 34 0 0 1 34 34v96H150z" fill="#e1000d"/>
+   <rect x="230" y="90" width="22" height="70" rx="11" fill="#0f2c5c"/><rect x="468" y="90" width="22" height="70" rx="11" fill="#0f2c5c"/>
+   <text x="360" y="222" text-anchor="middle" fill="#fff" font-family="Cinzel" font-weight="700" font-size="44" letter-spacing="4" class="fit" data-w="380">${L.ui.cal.month}</text>
+   <text class="num" x="360" y="470" text-anchor="middle" fill="#0f2c5c" font-family="Poppins" font-weight="800" font-size="210">1${L.ui.cal.ord?`<tspan font-size="90" dy="-90">${L.ui.cal.ord}</tspan>`:''}</text>
+   <text class="yr" x="360" y="560" text-anchor="middle" fill="#b37e10" font-family="Poppins" font-weight="700" font-size="56" letter-spacing="10">2027</text></g>
+  </svg>`;
+  const o=bindText(n); const cal=vis.querySelector('.cal'), rays=vis.querySelector('.rays');
+  return {node:n, update(lt){
+    const p=pr(lt,.05,.75); cal.style.transformOrigin='360px 360px'; cal.style.transformBox='view-box';
+    cal.style.transform=`perspective(900px) rotateX(${(1-eo(p))*70}deg) scale(${p<=0?0.001:lerp(.7,1,eback(p))})`; cal.style.opacity=cl(p*3);
+    rays.style.transformOrigin='360px 360px'; rays.style.transformBox='view-box'; rays.style.transform=`rotate(${lt*6}deg)`; rays.style.opacity=cl(pr(lt,.4,1.2));
+    wm.style.transform=`translateX(${lt*6}px)`;
+    animText(o, lt, .4);
+  }};
+};
+
+/* 10. Régulateurs : ARMP / ARSP */
+SCENES.regulateurs = (T)=>{
+  const n=el(`<section class="scene"><div class="split">
+    <div class="half l"><div class="sector">${L.ui.reg.pub}</div><div class="scope">${L.ui.reg.pubScope}</div><img src="${ASSET}logo_armp_color.png"><div class="full" style="color:#0f2c5c">${L.ui.reg.pubFull}</div></div>
+    <div class="half r"><div class="sector">${L.ui.reg.priv}</div><div class="scope">${L.ui.reg.privScope}</div><div class="acr">ARSP</div><div class="full">${L.ui.reg.privFull}</div></div>
+  </div></section>`);
+  const HL=n.querySelector('.half.l'), HR=n.querySelector('.half.r');
+  const parts=h=>[...h.children];
+  return {node:n, update(lt){
+    const a=eio(pr(lt,0,.7)), b=eio(pr(lt,.25,.95));
+    if(VT||SQ){HL.style.transform=`translateX(${(1-a)*-100}%)`;HR.style.transform=`translateX(${(1-b)*100}%)`;}
+    else {HL.style.transform=`translateY(${(1-a)*-100}%)`;HR.style.transform=`translateY(${(1-b)*100}%)`;}
+    parts(HL).forEach((e,i)=>fadeUp(e, lt, .6+i*.18, .6, 24));
+    parts(HR).forEach((e,i)=>fadeUp(e, lt, (T.rAt||2.6)+i*.18, .6, 24));
+    const img=HL.querySelector('img'); const s=1+Math.max(0,lt-1.2)*0.006; img.style.transform+=` scale(${s})`;
+  }};
+};
+
+/* 11. Ensemble : réseau sur la carte */
+SCENES.ensemble = (T)=>{
+  const n=el(`<section class="scene bg-blue"><div class="row"><div class="vis"></div>${textBlock(T)}</div></section>`);
+  const wm=bgWM(n,'#ffffff');
+  const vis=n.querySelector('.vis');
+  const C=MAP.cities; const hub=C.Kinshasa;
+  const pairs=[['Kinshasa','Matadi'],['Kinshasa','Kikwit'],['Kikwit','Kananga'],['Kananga','Mbuji-Mayi'],['Mbuji-Mayi','Kolwezi'],['Kolwezi','Lubumbashi'],['Mbuji-Mayi','Kalemie'],['Kalemie','Bukavu'],['Bukavu','Goma'],['Goma','Bunia'],['Bunia','Kisangani'],['Kisangani','Mbandaka'],['Mbandaka','Kinshasa'],['Kisangani','Gbadolite'],['Gbadolite','Mbandaka'],['Kisangani','Kananga'],['Lubumbashi','Kalemie']];
+  vis.innerHTML=`<svg viewBox="-60 -60 920 920">
+   <path d="${MAP.d}" fill="rgba(255,255,255,.1)" stroke="#eac653" stroke-width="3"/>
+   ${pairs.map(([a,b])=>{const [x1,y1]=C[a],[x2,y2]=C[b];const mx=(x1+x2)/2+(y2-y1)*.15,my=(y1+y2)/2-(x2-x1)*.15;return `<path class="lk" d="M${x1} ${y1}Q${mx} ${my} ${x2} ${y2}" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".85"/>`}).join('')}
+   ${Object.values(C).map(([x,y])=>`<circle class="nd" cx="${x}" cy="${y}" r="0" fill="#e1000d" stroke="#fff" stroke-width="4"/>`).join('')}
+  </svg>`;
+  const o=bindText(n); const lks=[...vis.querySelectorAll('.lk')], nds=[...vis.querySelectorAll('.nd')];
+  return {node:n, update(lt){
+    nds.forEach((c,i)=>{const p=pr(lt,.1+i*.06,.5+i*.06);c.setAttribute('r',p<=0?0:13*eback(p))});
+    lks.forEach((l,i)=>draw(l, lt, .5+i*.09, .8));
+    vis.style.transform=`scale(${1+lt*0.01})`;
+    wm.style.transform=`translateX(${-lt*6}px)`;
+    animText(o, lt, .35, {chipGap:.45});
+  }};
+};
+
+/* 13. Photo (histoire) : image animée + légende */
+SCENES.photo = (T)=>{
+  const media = T.clipOk ? `<img class="photo" src="${T.clip}/0001.jpg" style="object-fit:cover;object-position:${T.fx||50}% ${T.fy||50}%;width:106%;height:106%">`
+                         : `<div class="photo" style="background-image:url('${T.img}');background-position:${T.fx||50}% ${T.fy||50}%"></div>`;
+  const n=el(`<section class="scene">${media}<div class="pshade"></div><div class="pcap">${T.kicker?`<div class="kicker">${T.kicker}</div>`:''}<div class="title">${T.title||''}</div><div class="rule"></div></div></section>`);
+  const ph=n.querySelector('.photo'); const o=bindText(n);
+  const kb=T.clipOk ? [1.0,1.05,0,0,0,0] : (T.kb||[1.06,1.16,0,-2,0,-1]); // [s0,s1,x0,x1,y0,y1] en %
+  return {node:n, fade:!!T.fade, video: T.clipOk?ph:null, update(lt,dur){
+    const q=cl(lt/Math.max(dur,0.1));
+    if(T.clipOk){ const n=T.clipN, cd=n/25, rate=Math.min(1, cd/Math.max(dur*ANIM,0.1)); const f=Math.max(1,Math.min(n, 1+Math.floor(lt*ANIM*rate*25))); const src=`${T.clip}/${String(f).padStart(4,'0')}.jpg`; if(!ph.src.endsWith(src)){ ph.src=src; PENDING.push(ph.decode().catch(()=>{})); } }
+    const sc=lerp(kb[0],kb[1],q), x=lerp(kb[2],kb[3],q), y=lerp(kb[4],kb[5],q);
+    ph.style.transform=`translate(${x}%,${y}%) scale(${sc})`;
+    animText(o, lt, .55, {per:.07});
+  }};
+};
+
+/* 12. Fin : slogan + logo */
+SCENES.fin = (T)=>{
+  const n=el(`<section class="scene bg-white"><div class="end">
+     <div class="sl"><div class="slogan1">${T.s1||L.ui.fin.s1}</div><div class="ribbon"></div><div class="slogan2">${T.s2||L.ui.fin.s2}</div></div>
+   </div>
+   <div class="endlogo"><img src="${ASSET}logo_armp_color.png"><div class="msg">${T.msg||L.ui.fin.msg}</div><div class="url">www.armp.cd</div></div>
+  </section>`);
+  const wm=bgWM(n,'#1d4d93');
+  const sl=n.querySelector('.sl'), s1=n.querySelector('.slogan1'), rb=n.querySelector('.ribbon'), s2=n.querySelector('.slogan2'), lg=n.querySelector('.endlogo');
+  const w2=splitWords(s2); const ls=[...s1.textContent].map(c=>c);
+  s1.innerHTML=ls.map(c=>`<span class="w">${c===' '?'&nbsp;':c}</span>`).join(''); const w1=[...s1.querySelectorAll('.w')];
+  return {node:n, update(lt,dur){
+    const tl=T.logoAt!==undefined?T.logoAt:dur-7.4;
+    wordsIn(w1, lt, .2, .035, .5, 30);
+    rb.style.transform=`scaleX(${eo(pr(lt,.8,1.5))})`;
+    wordsIn(w2, lt, 1.1, .12, .5, 20);
+    // slogan moves up and fades when logo comes
+    const m=eio(pr(lt,tl,tl+.8));
+    sl.style.opacity=1-m; sl.style.transform=`translateY(${-m*120}px) scale(${1-m*.1})`;
+    const lp=pr(lt,tl+.3,tl+1.1); lg.style.top='50%'; lg.style.opacity=cl(lp*2);
+    lg.style.transform=`translateY(-50%) scale(${lp<=0?0.001:lerp(.85,1,eback(lp))})`;
+    [...lg.children].slice(1).forEach((e,i)=>fadeUp(e, lt, tl+1.0+i*.25, .6, 16));
+    wm.style.transform=`translateX(${lt*4}px)`;
+  }};
+};
+
+/* ---------- textes & montages ---------- */
+let TX = {};
+
+// Montages : [scene, start, textKey, extra]
+const CUTS = {
+ main90:{dur:90, scenes:[
+  ['potentiel',0,'potentiel'],
+  ['potentiel',6.3,'potentiel2'],
+  ['loi',12.7,'loi'],
+  ['piliers',19.7,'piliers',{first:1.0,gap:1.45}],
+  ['commande',28.7,'commande'],
+  ['entrepreneurs',33.5,'entrepreneurs',{stepsAt:[4.1,5.4,6.6]}],
+  ['autorites',42.1,'autorites',{first:1.4,gap:.8}],
+  ['partenariats',47.3,'partenariats'],
+  ['investisseurs',52.7,'investisseurs'],
+  ['date',59.5,'date'],
+  ['regulateurs',65.3,'regulateurs',{rAt:3.3}],
+  ['ensemble',72.5,'ensemble'],
+  ['fin',77.9,'fin',{logoAt:4.6}]
+ ], subs:[
+  [0.5,6.2,'Le Congo est riche de ses ressources, de ses talents, de ses compétences et du potentiel de ses entreprises.'],
+  [6.4,12.6,'Mais cette richesse doit davantage se traduire en emplois, en opportunités et en prospérité pour notre nation.'],
+  [12.8,19.6,'C’est dans cette vision que la République démocratique du Congo s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.'],
+  [19.8,28.6,'Le contenu local, c’est promouvoir les entreprises congolaises, valoriser les compétences nationales, encourager la production locale, créer des emplois et favoriser le transfert de technologies.'],
+  [28.8,33.4,'C’est aussi faire de la commande publique un véritable moteur de développement économique.'],
+  [33.6,42.0,'Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous. Formalisez vos activités, développez vos compétences et renforcez votre compétitivité.'],
+  [42.2,47.2,'Autorités contractantes, intégrez les exigences du contenu local dans la commande publique.'],
+  [47.4,52.6,'Entreprises nationales et étrangères, respectez vos obligations et développez des partenariats durables.'],
+  [52.8,59.4,'Investisseurs, le contenu local est une invitation à investir durablement et à grandir avec le Congo.'],
+  [59.6,65.2,'À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.'],
+  [65.4,72.4,'Dans le secteur public, l’ARMP assure la régulation du contenu local ; dans le secteur privé, c’est l’ARSP.'],
+  [72.6,77.8,'Ensemble, construisons une économie congolaise plus forte, plus inclusive et plus compétitive.'],
+  [78.0,82.4,'Le contenu local : nos talents, nos entreprises, notre avenir.'],
+  [82.6,86.8,'Un message de l’Autorité de Régulation des Marchés Publics — ARMP.']
+ ]},
+ tv30:{dur:30, scenes:[
+  ['potentiel',0,'tv1'],
+  ['loi',6.5,'loi'],
+  ['entrepreneurs',10.5,'tv_ent',{stepsAt:[1.4,1.9,2.4]}],
+  ['autorites',14.5,'tv_aut',{first:.8,gap:.4}],
+  ['investisseurs',18.7,'investisseurs'],
+  ['date',21.9,'tv_date'],
+  ['fin',25.7,'fin',{logoAt:2.0}]
+ ], subs:[
+  [0.4,6.3,'Le contenu local, c’est produire localement, employer localement et créer davantage de valeur en RDC.'],
+  [6.6,10.3,'C’est l’ambition de la Loi n° 26/018 du 30 juin 2026.'],
+  [10.6,14.4,'Entrepreneurs congolais, préparez-vous à saisir les nouvelles opportunités.'],
+  [14.6,18.6,'Autorités contractantes, intégrez le contenu local dans la commande publique.'],
+  [18.8,21.8,'Investisseurs, grandissez avec le Congo.'],
+  [22.0,25.6,'Dès le 1er janvier 2027, informez-vous auprès de l’ARMP et de l’ARSP.'],
+  [25.8,29.6,'Le contenu local : nos talents, nos entreprises, notre avenir. Un message de l’ARMP.']
+ ]},
+ story90:{dur:90, scenes:[['photo',0,'st1']], subs:[[0,1,'']]},
+ caps15:{dur:15, scenes:[
+  ['entrepreneurs',0,'cap_ent',{stepsAt:[2.4,3.4,4.4]}],
+  ['date',7.0,'cap_date'],
+  ['fin',10.9,'fin',{logoAt:1.9}]
+ ], subs:[
+  [0.3,6.8,'Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous : formalisez vos activités, développez vos compétences, renforcez votre compétitivité.'],
+  [7.1,10.7,'Loi sur le contenu local : entrée en vigueur le 1er janvier 2027.'],
+  [11.0,14.7,'Le contenu local : nos talents, nos entreprises, notre avenir.']
+ ]}
+};
+
+/* ---------- build ---------- */
+let PENDING=[];
+let ANIM=1, LIST=[], SUBS=[], DUR=0, subsEl, bug, tag;
+async function init(){
+  MAP = await (await fetch(ASSET+'rdc.json')).json();
+  L = await (await fetch('i18n/'+LANG+'.json')).json();
+  TX = L.tx; document.documentElement.lang=LANG;
+  const C=JSON.parse(JSON.stringify(CUTS[CUT])); DUR=C.dur;
+  const VOT=(Q.get('vo')!=='0') && L.subtimes && L.subtimes[CUT];
+  if(VOT){
+    if(L.durs && L.durs[CUT]) {DUR=C.dur=L.durs[CUT];}
+    if(L.scenelist && L.scenelist[CUT]) C.scenes=JSON.parse(JSON.stringify(L.scenelist[CUT]));
+    if(L.anim) ANIM=L.anim;
+    const tx=(L.subs_vo&&L.subs_vo[CUT])||L.subs[CUT];
+    SUBS=L.subtimes[CUT].map((t,i)=>[t[0],t[1],tx[i]]);
+  } else SUBS=C.subs.map((x,i)=>[x[0],x[1],L.subs[CUT][i]]);
+  if(VOT && L.scenetimes && L.scenetimes[CUT]) C.scenes.forEach((sc,i)=>{sc[1]=L.scenetimes[CUT][i];});
+  if(VOT && L.sceneextra && L.sceneextra[CUT] && L.sceneextra[CUT].logoAt!==undefined){const f=C.scenes[C.scenes.length-1];f[3]=Object.assign({},f[3]||{},{logoAt:L.sceneextra[CUT].logoAt/ANIM});}
+  for(const sc of C.scenes){ const ex=sc[3]; if(ex && ex.clip){ try{ const r=await fetch(ex.clip+'/count.txt'); ex.clipOk=r.ok; if(r.ok) ex.clipN=parseInt(await r.text()); }catch(e){ ex.clipOk=false; } } }
+  C.scenes.forEach(([k,start,tk,extra],i)=>{
+    const T=Object.assign({},TX[tk]||{},extra||{});
+    const s=SCENES[k](T); s.start=start; s.end=(C.scenes[i+1]?C.scenes[i+1][1]:DUR); s.node.style.zIndex=10+i;
+    st.appendChild(s.node); LIST.push(s);
+  });
+  subsEl=el('<div id="subs"><span></span></div>'); st.appendChild(subsEl);
+  bug=el(`<div id="bug"><img src="${ASSET}logo_armp_color.png"></div>`); st.appendChild(bug);
+  tag=el(`<div id="tag"><i></i><span>${L.ui.tag}</span></div>`); st.appendChild(tag);
+  await document.fonts.ready;
+  fitAll();
+  if(L.ui.draft && Q.get('draft')!=='0'){ st.appendChild(el(`<div id="draft">${L.name} · ${L.ui.draft}</div>`)); }
+  await Promise.all([...document.images].map(im=>im.complete?1:new Promise(r=>{im.onload=im.onerror=r})));
+  // preload svg <image>
+  window.DURATION=DUR; window.READY=true;
+}
+function seek(t){
+  LIST.forEach((s,i)=>{
+    const vis = t>=s.start && t< s.end+0.75*ANIM;
+    s.node.style.visibility=vis?'visible':'hidden';
+    if(!vis) return;
+    const lt=t-s.start;
+    // entrance: brand triangle wipe (not for first scene)
+    if(i>0 && s.fade){
+      const p=eio(pr(lt,0,.9)); s.node.style.opacity=p; s.node.style.clipPath='none';
+    } else if(i>0){
+      const p=eio(pr(lt,0,.7*ANIM));
+      if(p<1){const k=p*260; s.node.style.clipPath=`polygon(50% ${100-k}%, ${50-k*0.9}% ${100+k*0.2}%, ${50+k*0.9}% ${100+k*0.2}%)`;}
+      else s.node.style.clipPath='none';
+    }
+    s.update(lt/ANIM, (s.end-s.start)/ANIM);
+  });
+  // subtitles
+  const sb=SUBS.find(x=>t>=x[0]&&t<x[1]);
+  const sp=subsEl.firstChild;
+  if(sb){ if(sp.textContent!==sb[2]) sp.textContent=sb[2]; const a=Math.min(pr(t,sb[0],sb[0]+.2),1-pr(t,sb[1]-.15,sb[1])); subsEl.style.opacity=a; }
+  else subsEl.style.opacity=0;
+  // overlays hidden on end card and regulator split
+  const cur=[...LIST].reverse().find(s=>t>=s.start);
+  const hideBug = cur && (cur.node.querySelector('.end')||cur.node.querySelector('.split'));
+  const showP=pr(t,1.0,1.6)*(hideBug?0:1);
+  bug.style.opacity=showP; tag.style.opacity=showP;
+  if(VT) bug.style.transform=`translateX(-50%) translateY(${(1-showP)*-20}px)`; else bug.style.transform=`translateY(${(1-showP)*-20}px)`;
+  const onBlue = cur && cur.node.classList.contains('bg-blue');
+  const onPhoto = cur && cur.node.querySelector('.photo');
+  tag.style.color = (onBlue||onPhoto)?'#ffffff':'#1d4d93'; tag.style.textShadow = onPhoto?'0 2px 8px rgba(0,0,0,.6)':'none';
+}
+function fitAll(){
+  LIST.forEach(s=>{s.node.style.visibility='visible'});
+  document.querySelectorAll('text.fit').forEach(t=>{const max=+t.dataset.w;let fs=parseFloat(t.getAttribute('font-size'));let i=0;
+    while(t.getComputedTextLength()>max && i++<40){fs*=0.94;t.setAttribute('font-size',fs.toFixed(1));}});
+  document.querySelectorAll('tspan.fitt').forEach(t=>{const max=190;const txt=t.parentNode;let fs=parseFloat(txt.getAttribute('font-size'));let i=0;
+    while(t.getComputedTextLength()>max && i++<40){fs*=0.94;txt.setAttribute('font-size',fs.toFixed(1));}});
+  LIST.forEach(s=>{s.node.style.visibility='hidden'});
+}
+const _seekCore=seek;
+window.seek=(t)=>{PENDING=[]; _seekCore(t); return Promise.all(PENDING);};
+init();
+</script>
+</body>
+</html>

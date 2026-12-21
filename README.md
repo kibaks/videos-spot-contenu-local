@@ -1,1 +1,49 @@
-# videos-spot-contenu-local
+# Spot de sensibilisation sur le contenu local — ARMP
+
+Sources de production des spots audiovisuels de sensibilisation à la **Loi n° 26/018 du 30 juin 2026 sur le contenu local** (RDC), réalisés pour l'Autorité de Régulation des Marchés Publics (ARMP) d'après le TDR et la charte graphique ARMP (bleu #1d4d93, rouge #e1000d, ors ; Poppins et Cinzel).
+
+> Projet soumis à la validation juridique, technique et communicationnelle de l'ARMP avant diffusion (TDR § XII). Les personnages de l'histoire « L'atelier de Grâce » sont fictifs et générés par IA.
+
+## Contenu du dépôt
+
+| Dossier | Contenu |
+|---|---|
+| `build/spot.html` | Moteur d'animation (HTML/SVG piloté image par image) : toutes les scènes, les montages et les trois formats |
+| `build/render.js` | Rendu image par image avec Chromium (Playwright) puis encodage ffmpeg |
+| `build/i18n/` | Textes par langue (`fr`, `ln`, `sw`, `lu`, `kg`), temps de voix et montages ; `xlsx_io.py` exporte/réimporte le tableau de validation des traductions |
+| `build/tts/` | Voix off de synthèse : `vo2.py` (spots 90/30/15 s), `vo_story.py` (histoire de Grâce), dictionnaire de prononciation dans `speakable()` |
+| `build/music*.py` | Musiques originales générées : institutionnelle, rythmée (rumba), traditionnelle (likembe, ngoma) |
+| `build/story/img/`, `build/story/clips/` | Photos IA de l'histoire (Canva) et clips animés (Wan2.2 TI2V-5B, Hugging Face Jobs) |
+| `build/dossier/` | Générateur du dossier de production PDF |
+| `assets/` | Logo ARMP détouré (depuis la charte) et carte vectorielle de la RDC |
+| `livrables/` | Dossier de production PDF, sous-titres `.srt`, textes de voix off, tableau de validation des traductions, kit d'animation Wan2.2 |
+
+Les vidéos rendues, les fichiers audio intermédiaires, les modèles de voix et les paquets npm ne sont pas versionnés (voir `.gitignore`) : ils se régénèrent.
+
+## Prononciation
+
+La voix off passe par une réécriture phonétique vérifiée sur la transcription du moteur (`build/tts/vo2.py`, fonction `speakable`) :
+Kinshasa → « Kin-cha-ssa », « Loi n° 26/018 » → « vingt-six barre zéro dix-huit », ARMP / ARSP / RDC épelés lettre par lettre.
+
+## Régénérer
+
+Prérequis : Node 22, Python 3, ffmpeg (avec rubberband), Chromium/Playwright.
+
+```bash
+cd build && npm install
+pip install kokoro-onnx soundfile piper-tts numpy
+# modèles de voix (non versionnés)
+curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+curl -LO https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+mv kokoro-v1.0.onnx voices-v1.0.bin tts/
+```
+
+Puis, depuis la racine du dépôt, servir le projet et lancer un rendu :
+
+```bash
+python3 -m http.server 8765 &
+cd build && node render.js story90 16x9 sortie.mp4
+```
+
+Montages : `main90`, `tv30`, `caps15`, `story90` ; formats : `16x9`, `9x16`, `1x1` ; langue : variable `SPOT_LANG` (`fr`, `ln`, `sw`, `lu`, `kg`).
+Pour l'histoire de Grâce : `python3 tts/vo_story.py` (voix + musique), puis `./final_story.sh` (ralentis des clips, rendu des trois formats, mixage).

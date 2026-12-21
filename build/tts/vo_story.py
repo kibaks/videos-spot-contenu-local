@@ -1,0 +1,88 @@
+# Version « histoire » (L'atelier de Grâce) : voix off, temps des scènes, légendes, musique traditionnelle.
+import json, os, subprocess, numpy as np, soundfile as sf
+import vo2
+from vo2 import tts, speakable, process, SR, HERE, B, FRP
+
+IMG = 'story/img/'
+TEXTS = [
+ 'À Kinshasa, comme partout au Congo, des talents se lèvent chaque matin.',
+ 'Voici Grâce. Avec ses apprentis, elle fabrique des pupitres dans son atelier.',
+ 'Son rêve : grandir, créer des emplois et équiper les écoles du pays.',
+ 'Avec la Loi n° 26/018 du 30 juin 2026 sur le contenu local, ce rêve devient possible.',
+ 'Grâce formalise son entreprise pour saisir les nouvelles opportunités.',
+ 'Car désormais, les autorités contractantes intègrent le contenu local dans la commande publique.',
+ 'Entreprises nationales et étrangères bâtissent des partenariats durables et partagent leur savoir-faire.',
+ 'Investir au Congo, c’est aussi grandir avec le Congo.',
+ 'À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.',
+ 'L’ARMP régule le contenu local dans le secteur public ; l’ARSP, dans le secteur privé.',
+ 'Comme Grâce, faisons grandir nos talents et nos entreprises.',
+ 'Le contenu local : nos talents, nos entreprises, notre avenir.',
+ 'Un message de l’ARMP.']
+# scènes : une par phrase (la dernière phrase = apparition du logo dans la scène finale)
+SCENES = [
+ ['photo', 0, 'st1', {'img': IMG + 's01_aube.png', 'clip': 'story/frames/s01_aube', 'kb': [1.04, 1.16, 0, -2, 0, -1]}],
+ ['photo', 0, 'st2', {'img': IMG + 's02_ouverture.png', 'clip': 'story/frames/s02_ouverture', 'fade': True, 'kb': [1.14, 1.04, 0, 0, -1, 0]}],
+ ['photo', 0, 'st3', {'img': IMG + 's03_atelier.png', 'clip': 'story/frames/s03_atelier', 'fade': True, 'kb': [1.05, 1.15, 1, -1, 0, 0]}],
+ ['photo', 0, 'st4', {'img': IMG + 's04_radio.png', 'clip': 'story/frames/s04_radio', 'fade': True, 'fx': 42, 'kb': [1.04, 1.18, 0, 1, 0, -1]}],
+ ['photo', 0, 'st5', {'img': IMG + 's05_formalisation.png', 'clip': 'story/frames/s05_formalisation', 'fade': True, 'fx': 55, 'kb': [1.15, 1.05, -1, 0, 0, 0]}],
+ ['commande', 0, 'st_cmd'],
+ ['partenariats', 0, 'st_part'],
+ ['investisseurs', 0, 'investisseurs'],
+ ['date', 0, 'date'],
+ ['regulateurs', 0, 'regulateurs', {'rAt': 2.6}],
+ ['photo', 0, 'st_fin', {'img': IMG + 's00_grace_portrait.png', 'clip': 'story/frames/s00_grace_portrait', 'fx': 50, 'kb': [1.02, 1.14, 0, 0, 0, -2]}],
+ ['fin', 0, 'fin', {}]]
+TX = {
+ 'st1': {'kicker': 'Kinshasa · République démocratique du Congo', 'title': 'Des talents qui se lèvent chaque matin'},
+ 'st2': {'kicker': 'Grâce, menuisière', 'title': 'Un atelier, des apprentis, des pupitres'},
+ 'st3': {'kicker': 'Son ambition', 'title': 'Créer des emplois et <span class="hl">équiper les écoles</span>'},
+ 'st4': {'kicker': 'Loi n° 26/018 du 30 juin 2026', 'title': 'Le <span class="hl">contenu local</span>, une chance pour nos entreprises'},
+ 'st5': {'kicker': 'Entrepreneurs congolais', 'title': 'Se formaliser pour <span class="hl">saisir les opportunités</span>'},
+ 'st_cmd': {'kicker': 'Commande publique', 'title': 'Les autorités contractantes intègrent le <span class="hl">contenu local</span>',
+            'lead': 'La commande publique au service de l’économie nationale.'},
+ 'st_part': {'kicker': 'Entreprises nationales et étrangères', 'title': 'Des <span class="hl">partenariats durables</span>',
+             'lead': 'Transfert de savoir-faire et création de valeur en RDC.'},
+ 'st_fin': {'kicker': 'Ensemble', 'title': 'Faisons grandir nos <span class="hl">talents</span> et nos <span class="hl">entreprises</span>'},
+}
+CFG = dict(lead=1.0, pause=1.05, tail=3.2, lens=[1.2, 1.15, 1.1, 1.05])
+DUR = 90
+
+if __name__ == '__main__':
+    vo2.VOICE = 'siwis'
+    for ls in CFG['lens']:
+        segs = [tts(speakable(t), ls) for t in TEXTS]
+        starts = []; t = CFG['lead']
+        for y in segs: starts.append(t); t += len(y) / SR + CFG['pause']
+        end = starts[-1] + len(segs[-1]) / SR
+        if end <= DUR - CFG['tail']: break
+    DUR = min(90, int(np.ceil(end + 5.5)))
+    N = int(DUR * SR); vo = np.zeros(N, np.float32)
+    for st, y in zip(starts, segs):
+        i = int(st * SR); y = y[:max(0, N - i)]; vo[i:i + len(y)] += y
+    vo /= np.abs(vo).max() + 1e-9
+    vpath = os.path.join(HERE, 'voix_story90.wav'); process(vo, vpath)
+    times = [[round(s - 0.05, 2), round(s + len(y) / SR + 0.35, 2)] for s, y in zip(starts, segs)]
+    for j in range(len(times) - 1): times[j][1] = min(times[j][1], times[j + 1][0] - 0.02)
+    times[-1][1] = min(times[-1][1], DUR - 0.2)
+    sc = [0.0] + [round(starts[j] - 0.45, 2) for j in range(1, len(SCENES))]
+    logoAt = round(starts[12] - sc[-1] - 0.6, 2)
+    fr = json.load(open(FRP, encoding='utf8'))
+    for k in ['subtimes', 'scenetimes', 'sceneextra', 'durs', 'subs_vo', 'scenelist']: fr.setdefault(k, {})
+    fr['subtimes']['story90'] = times; fr['scenetimes']['story90'] = sc
+    fr['sceneextra']['story90'] = {'logoAt': logoAt}; fr['durs']['story90'] = DUR
+    fr['subs_vo']['story90'] = TEXTS; fr['scenelist']['story90'] = SCENES
+    fr['tx'].update(TX)
+    json.dump(fr, open(FRP, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    # musique traditionnelle + mixage
+    logo_abs = sc[-1] + logoAt + 0.4
+    mp = os.path.join(HERE, 'trad_story90.wav')
+    subprocess.run(['python3', os.path.join(B, 'music_trad.py'), str(DUR), json.dumps(sc[1:]), str(round(logo_abs, 2)), mp], check=True)
+    m, _ = sf.read(mp, dtype='float32'); v, _ = sf.read(vpath, dtype='float32')
+    n = min(len(m), len(v)); m = m[:n]; v = v[:n]
+    act = np.zeros(n, np.float32)
+    for a, b in times: act[int(max(0, a - 0.25) * SR):int(min(n / SR, b + 0.1) * SR)] = 1
+    k = int(0.4 * SR); act = np.convolve(act, np.ones(k) / k, 'same'); g = 1 - act * (1 - 10 ** (-10 / 20))
+    sf.write(os.path.join(HERE, 'mix_story90.wav'), m * g[:, None] * 0.75 + v[:, None], SR)
+    words = sum(len(t.split()) for t in TEXTS); speech = sum(len(y) for y in segs) / SR
+    print(f'échelle {ls}, voix finit à {end:.1f}s, {words} mots, {words / speech * 60:.0f} mots/min')
+    print('scènes', sc, 'logoAt', logoAt)

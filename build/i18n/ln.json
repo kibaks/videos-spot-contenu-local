@@ -1,0 +1,204 @@
+{
+ "lang": "ln",
+ "name": "Lingala",
+ "ui": {
+  "tag": "Contenu local · Mobeko n° 26/018",
+  "badges": [
+   "Mabende",
+   "Bilanga",
+   "Mwinda",
+   "Zamba",
+   "Mayele"
+  ],
+  "doc": [
+   "REPUBLIKI DEMOKRATIKI",
+   "YA KONGO",
+   "MOBEKO N° 26/018",
+   "ya 30 sánzá ya motóbá 2026",
+   "na ntina na contenu local"
+  ],
+  "pil": [
+   "Bakompanyi ya Kongo",
+   "Mayele ya bana mboka",
+   "Kobimisa biloko awa",
+   "Misala",
+   "Kozwa mayele ya tekinoloji"
+  ],
+  "aut": {
+   "h1": "Bosombi ya Leta",
+   "h2": "Mombongo ya Leta · PPP",
+   "req": "MASÉNGI YA CONTENU LOCAL",
+   "items": [
+    "Bakompanyi ya Kongo",
+    "Misala mpe mayele ya awa",
+    "Biloko mpe misala ya awa"
+   ]
+  },
+  "part": {
+   "a": [
+    "Bakompanyi",
+    "ya mboka"
+   ],
+   "b": [
+    "Bakompanyi",
+    "ya mikili mosusu"
+   ],
+   "label": "Bozwi esalemi na RDC"
+  },
+  "cal": {
+   "month": "SÁNZÁ YA YAMBO",
+   "ord": ""
+  },
+  "reg": {
+   "pub": "Eteni ya Leta",
+   "pubScope": "Mombongo ya Leta · Boyokani Leta na bakompanyi (PPP)",
+   "pubFull": "Autorité de Régulation<br>des Marchés Publics",
+   "priv": "Eteni ya bakompanyi ya bato",
+   "privScope": "Sous-traitance na eteni ya bakompanyi ya bato",
+   "privFull": "Autorité de Régulation de la<br>Sous-traitance dans le secteur Privé"
+  },
+  "fin": {
+   "s1": "Contenu local",
+   "s2": "<span class=\"r\">mayele</span> na biso, <span class=\"r\">bakompanyi</span> na biso, <span class=\"r\">mikolo ekoya</span> na biso.",
+   "msg": "Liteya ya Autorité de Régulation des Marchés Publics"
+  },
+  "draft": "Version de travail — traduction à valider"
+ },
+ "tx": {
+  "potentiel": {
+   "kicker": "Republiki Demokratiki ya Kongo",
+   "title": "Mboka etondi na <span class=\"hl\">bozwi</span>, na <span class=\"hl\">mayele</span> mpe na bakompanyi."
+  },
+  "potentiel2": {
+   "kicker": "Mposa na biso",
+   "title": "Kobongola bozwi oyo na <span class=\"hl\">misala</span>, na <span class=\"hl\">makoki</span> mpe na <span class=\"hl\">bolamu</span>."
+  },
+  "loi": {
+   "kicker": "Bobongisi monene",
+   "title": "Mobeko n° 26/018 ya 30 sánzá ya motóbá 2026 na ntina na <span class=\"hl\">contenu local</span>",
+   "lead": "Kobimisa biloko awa, kopesa misala awa mpe kobakisa bozwi na RDC."
+  },
+  "piliers": {
+   "kicker": "Contenu local ezali…",
+   "title": "Kotombola, kopesa motuya, kolendisa, kokela, koteya."
+  },
+  "commande": {
+   "kicker": "Bosombi ya Leta",
+   "title": "Motuka ya solo ya <span class=\"hl\">bokoli</span> ya nkita",
+   "lead": "Bosombi ya Leta esengeli mpe kosalisa nkita ya mboka."
+  },
+  "entrepreneurs": {
+   "kicker": "Bato ya mombongo ya Kongo",
+   "title": "Makoki ya <span class=\"hl\">sika</span> ezali kofungwama mpo na bino",
+   "steps": [
+    "Bosala mombongo na mibeko",
+    "Bobakisa mayele na bino",
+    "Bolendisa bokasi na bino na zando"
+   ]
+  },
+  "autorites": {
+   "kicker": "Bakonzi oyo basombaka mpo na Leta",
+   "title": "Bokotisa masengi ya <span class=\"hl\">contenu local</span> na bosombi ya Leta"
+  },
+  "partenariats": {
+   "kicker": "Bakompanyi ya mboka mpe ya mikili mosusu",
+   "title": "Botosa mikumba na bino, bosala <span class=\"hl\">boyokani ya ntango molai</span>",
+   "lead": "Bosalisa na kokela bozwi na Republiki Demokratiki ya Kongo."
+  },
+  "investisseurs": {
+   "kicker": "Bato oyo batiaka mbongo",
+   "title": "Kotia mbongo na Kongo, ezali mpe <span class=\"hl\">kokola elongo na Kongo</span>."
+  },
+  "date": {
+   "kicker": "Ebandeli ya mobeko",
+   "title": "Kobanda <span class=\"hl\">1 sánzá ya yambo 2027</span>",
+   "lead": "Tomibongisa mpo ete bobongisi oyo ekoma solo."
+  },
+  "ensemble": {
+   "kicker": "Elongo",
+   "title": "Totonga nkita ya Kongo",
+   "chips": [
+    [
+     "Makasi koleka",
+     ""
+    ],
+    [
+     "Mpo na bato nyonso",
+     "gold"
+    ],
+    [
+     "Ya bokasi na zando",
+     "red"
+    ]
+   ]
+  },
+  "tv1": {
+   "kicker": "Contenu local",
+   "title": "Kobimisa awa, <span class=\"hl\">kopesa misala awa</span>, kokela bozwi na RDC."
+  },
+  "tv_ent": {
+   "kicker": "Bato ya mombongo ya Kongo",
+   "title": "Bozwa makoki ya <span class=\"hl\">sika</span>",
+   "steps": [
+    "Mibeko",
+    "Mayele",
+    "Bokasi"
+   ]
+  },
+  "tv_aut": {
+   "kicker": "Bakonzi oyo basombaka mpo na Leta",
+   "title": "Bokotisa <span class=\"hl\">contenu local</span> na bosombi ya Leta"
+  },
+  "tv_date": {
+   "kicker": "Ebandeli ya mobeko",
+   "title": "Kobanda <span class=\"hl\">1 sánzá ya yambo 2027</span>",
+   "lead": "Bosenga sango epai ya ARMP (eteni ya Leta) mpe ARSP (eteni ya bakompanyi ya bato)."
+  },
+  "cap_ent": {
+   "kicker": "Kosala mombongo na Kongo, kotonga Kongo",
+   "title": "Makoki ya <span class=\"hl\">sika</span> ezali kofungwama mpo na bino",
+   "steps": [
+    "Bosala mombongo na mibeko",
+    "Bobakisa mayele na bino",
+    "Bolendisa bokasi na bino na zando"
+   ]
+  },
+  "cap_date": {
+   "kicker": "Mobeko n° 26/018 na ntina na contenu local",
+   "title": "Ebandi kosala <span class=\"hl\">1 sánzá ya yambo 2027</span>",
+   "lead": "Boyeba mibeko mpe bomibongisa mpo na kotosa mikumba na bino."
+  }
+ },
+ "subs": {
+  "main90": [
+   "Kongo etondi na bozwi: biloko ya mabele, mayele, makoki ya bana na yango mpe bakompanyi na yango.",
+   "Kasi bozwi oyo esengeli kobongwana mingi na misala, na makoki mpe na bolamu mpo na ekolo na biso.",
+   "Ezali na makanisi wana nde Republiki Demokratiki ya Kongo ezwi Mobeko n° 26/018 ya 30 sánzá ya motóbá 2026 na ntina na contenu local.",
+   "Contenu local ezali kotombola bakompanyi ya Kongo, kopesa motuya na mayele ya bana mboka, kolendisa biloko basalaka awa, kokela misala mpe kosalisa boyekoli ya tekinoloji ya sika.",
+   "Ezali mpe kokómisa bosombi ya Leta motuka ya solo ya bokoli ya nkita.",
+   "Bato ya mombongo ya Kongo, makoki ya sika ezali kofungwama mpo na bino. Bosala mombongo na mibeko, bobakisa mayele na bino mpe bolendisa bokasi na bino na zando.",
+   "Bakonzi oyo basombaka mpo na Leta, bokotisa masengi ya contenu local na bosombi ya Leta.",
+   "Bakompanyi ya mboka mpe ya mikili mosusu, botosa mikumba na bino mpe bosala boyokani ya ntango molai.",
+   "Bato oyo batiaka mbongo, contenu local ezali libyangi ya kotia mbongo mpo na ntango molai mpe kokola elongo na Kongo.",
+   "Kobanda 1 sánzá ya yambo 2027, tomibongisa mpo ete bobongisi oyo ekoma solo.",
+   "Na eteni ya Leta, ARMP nde ekotambwisa contenu local; na eteni ya bakompanyi ya bato, ezali ARSP.",
+   "Elongo, totonga nkita ya Kongo oyo ezali makasi koleka, oyo ezwi bato nyonso mpe oyo ezali na bokasi na zando.",
+   "Contenu local: mayele na biso, bakompanyi na biso, mikolo ekoya na biso.",
+   "Liteya ya Autorité de Régulation des Marchés Publics — ARMP."
+  ],
+  "tv30": [
+   "Contenu local ezali kobimisa biloko awa, kopesa misala awa mpe kobakisa bozwi na RDC.",
+   "Yango nde mposa ya Mobeko n° 26/018 ya 30 sánzá ya motóbá 2026.",
+   "Bato ya mombongo ya Kongo, bomibongisa mpo na kozwa makoki ya sika.",
+   "Bakonzi oyo basombaka mpo na Leta, bokotisa contenu local na bosombi ya Leta.",
+   "Bato oyo batiaka mbongo, bokola elongo na Kongo.",
+   "Kobanda 1 sánzá ya yambo 2027, bosenga sango epai ya ARMP mpe ARSP.",
+   "Contenu local: mayele na biso, bakompanyi na biso, mikolo ekoya na biso. Liteya ya ARMP."
+  ],
+  "caps15": [
+   "Bato ya mombongo ya Kongo, makoki ya sika ezali kofungwama mpo na bino: bosala na mibeko, bobakisa mayele, bolendisa bokasi na bino.",
+   "Mobeko na ntina na contenu local: ekobanda kosala 1 sánzá ya yambo 2027.",
+   "Contenu local: mayele na biso, bakompanyi na biso, mikolo ekoya na biso."
+  ]
+ }
+}

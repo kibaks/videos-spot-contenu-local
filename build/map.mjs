@@ -1,0 +1,12 @@
+import fs from 'fs';
+import * as topo from 'topojson-client';
+import {geoMercator, geoPath} from 'd3-geo';
+const w = JSON.parse(fs.readFileSync('node_modules/world-atlas/countries-50m.json'));
+const fc = topo.feature(w, w.objects.countries);
+const cod = fc.features.find(f => f.properties.name.includes('Dem. Rep. Congo') || f.id==='180');
+const proj = geoMercator().fitSize([800, 800], cod);
+const path = geoPath(proj);
+const cities = {Kinshasa:[15.31,-4.32],Matadi:[13.45,-5.82],Mbandaka:[18.26,0.05],Kisangani:[25.19,0.52],Goma:[29.22,-1.68],Bukavu:[28.86,-2.5],Kananga:[22.42,-5.9],'Mbuji-Mayi':[23.6,-6.15],Kolwezi:[25.47,-10.71],Lubumbashi:[27.48,-11.66],Kalemie:[29.19,-5.93],Kikwit:[18.82,-5.04],Bunia:[30.25,1.56],Gbadolite:[21.0,4.28]};
+const pts = Object.fromEntries(Object.entries(cities).map(([k,v])=>[k,proj(v).map(x=>+x.toFixed(1))]));
+fs.writeFileSync('../assets/rdc.json', JSON.stringify({d: path(cod), cities: pts, name: cod.properties.name}));
+console.log(cod.properties.name, path(cod).length, pts);

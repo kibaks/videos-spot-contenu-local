@@ -1,0 +1,19 @@
+# Paquets installés et caches
+node_modules/
+__pycache__/
+# Modèles de synthèse vocale téléchargés (voir README)
+*.onnx
+*.bin
+build/tts/voices/
+# Sorties de rendu et fichiers intermédiaires (régénérables)
+*.wav
+*.mp4
+!build/story/clips/*.mp4
+*.zip
+build/story/frames/
+livrables/audio/
+livrables/videos*/
+livrables/langues/*/videos/
+# Secrets
+.env
+*.env

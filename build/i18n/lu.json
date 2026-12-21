@@ -1,0 +1,204 @@
+{
+ "lang": "lu",
+ "name": "Tshiluba",
+ "ui": {
+  "tag": "Contenu local · Mukenji N° 26/018",
+  "badges": [
+   "Mine",
+   "Budimi",
+   "Bukole",
+   "Mitshi",
+   "Meji"
+  ],
+  "doc": [
+   "REPUBLIKI DEMOKRATIKI",
+   "WA KONGO",
+   "MUKENJI N° 26/018",
+   "wa 30 ngondo wa isambombo 2026",
+   "bua contenu local"
+  ],
+  "pil": [
+   "Bakompanyi ba Kongo",
+   "Meji a bena ditunga",
+   "Kuenza bintu muaba eu",
+   "Midimu",
+   "Kupetesha meji a teknoloji"
+  ],
+  "aut": {
+   "h1": "Kusumba kua Mbulamatadi",
+   "h2": "Marchés publics · PPP",
+   "req": "BIDI CONTENU LOCAL ULOMBA",
+   "items": [
+    "Bakompanyi ba Kongo",
+    "Midimu ne meji a muaba eu",
+    "Bintu ne midimu ya muaba eu"
+   ]
+  },
+  "part": {
+   "a": [
+    "Bakompanyi",
+    "ba mu ditunga"
+   ],
+   "b": [
+    "Bakompanyi",
+    "ba ku matunga makuabu"
+   ],
+   "label": "Bupeta budi buenzeka mu RDC"
+  },
+  "cal": {
+   "month": "NGONDO WA KUMPALA",
+   "ord": ""
+  },
+  "reg": {
+   "pub": "Tshitupa tsha Mbulamatadi",
+   "pubScope": "Marchés publics · Partenariats public-privé (PPP)",
+   "pubFull": "Autorité de Régulation<br>des Marchés Publics",
+   "priv": "Tshitupa tsha bakompanyi ba bantu",
+   "privScope": "Sous-traitance mu tshitupa tsha bakompanyi ba bantu",
+   "privFull": "Autorité de Régulation de la<br>Sous-traitance dans le secteur Privé"
+  },
+  "fin": {
+   "s1": "Contenu local",
+   "s2": "<span class=\"r\">meji</span> etu, <span class=\"r\">bakompanyi</span> betu, <span class=\"r\">matuku atshilualua</span> etu.",
+   "msg": "Muyuki wa Autorité de Régulation des Marchés Publics"
+  },
+  "draft": "Version de travail — traduction à valider"
+ },
+ "tx": {
+  "potentiel": {
+   "kicker": "Republiki Demokratiki wa Kongo",
+   "title": "Ditunga didi ne <span class=\"hl\">bupeta</span>, ne <span class=\"hl\">meji</span> ne bakompanyi."
+  },
+  "potentiel2": {
+   "kicker": "Tshitudi tukeba",
+   "title": "Kukudimuna bupeta ebu mu <span class=\"hl\">midimu</span>, mu <span class=\"hl\">mpunga</span> ne mu <span class=\"hl\">diakalenga</span>."
+  },
+  "loi": {
+   "kicker": "Dishintuluka dinene",
+   "title": "Mukenji N° 26/018 wa 30 ngondo wa isambombo 2026 bua <span class=\"hl\">contenu local</span>",
+   "lead": "Kuenza bintu muaba eu, kupesha midimu muaba eu ne kuvudija bupeta mu RDC."
+  },
+  "piliers": {
+   "kicker": "Contenu local ndi…",
+   "title": "Kubandisha, kunemeka, kukankamija, kufuka, kupetesha."
+  },
+  "commande": {
+   "kicker": "Kusumba kua Mbulamatadi",
+   "title": "<span class=\"hl\">Bukole</span> bulelela bua kuya kumpala kua ditunga",
+   "lead": "Kusumba kua Mbulamatadi kudi kabidi ne bua kuambuluisha makuta a ditunga."
+  },
+  "entrepreneurs": {
+   "kicker": "Ba-entrepreneurs ba Kongo",
+   "title": "<span class=\"hl\">Mpunga</span> mipiamipia idi bua nuenu",
+   "steps": [
+    "Enzayi midimu yenu mu mikenji",
+    "Vudijayi meji enu",
+    "Koleshayi bukole buenu mu tshisalu"
+   ]
+  },
+  "autorites": {
+   "kicker": "Bakokeshi badi basumba bua Mbulamatadi",
+   "title": "Bueleshayi bidi <span class=\"hl\">contenu local</span> ulomba mu kusumba kua Mbulamatadi"
+  },
+  "partenariats": {
+   "kicker": "Bakompanyi ba mu ditunga ne ba ku matunga makuabu",
+   "title": "Nemekayi mikenji, enzayi <span class=\"hl\">diumvuangana dia matuku a bungi</span>",
+   "lead": "Ambuluishayi bua kuvudija bupeta mu Republiki Demokratiki wa Kongo."
+  },
+  "investisseurs": {
+   "kicker": "Bena kuteka makuta",
+   "title": "Kuteka makuta mu Kongo nkukola <span class=\"hl\">pamue ne Kongo</span>."
+  },
+  "date": {
+   "kicker": "Mukenji udi utuadija",
+   "title": "Kubangila ku <span class=\"hl\">1 ngondo wa kumpala 2027</span>",
+   "lead": "Tudilongolole bua dishintuluka edi dikale dia bulelela."
+  },
+  "ensemble": {
+   "kicker": "Pamue",
+   "title": "Tuibake makuta a Kongo",
+   "chips": [
+    [
+     "Bukole bupite",
+     ""
+    ],
+    [
+     "Bua bantu bonso",
+     "gold"
+    ],
+    [
+     "Bua kutshimuna mu tshisalu",
+     "red"
+    ]
+   ]
+  },
+  "tv1": {
+   "kicker": "Contenu local",
+   "title": "Kuenza muaba eu, <span class=\"hl\">kupesha midimu muaba eu</span>, kuvudija bupeta mu RDC."
+  },
+  "tv_ent": {
+   "kicker": "Ba-entrepreneurs ba Kongo",
+   "title": "Angatayi <span class=\"hl\">mpunga</span> mipiamipia",
+   "steps": [
+    "Mikenji",
+    "Meji",
+    "Bukole"
+   ]
+  },
+  "tv_aut": {
+   "kicker": "Bakokeshi badi basumba bua Mbulamatadi",
+   "title": "Bueleshayi <span class=\"hl\">contenu local</span> mu kusumba kua Mbulamatadi"
+  },
+  "tv_date": {
+   "kicker": "Mukenji udi utuadija",
+   "title": "Kubangila ku <span class=\"hl\">1 ngondo wa kumpala 2027</span>",
+   "lead": "Manyayi malu kudi ARMP (tshitupa tsha Mbulamatadi) ne ARSP (tshitupa tsha bakompanyi ba bantu)."
+  },
+  "cap_ent": {
+   "kicker": "Kuenza mudimu mu Kongo, kuibaka Kongo",
+   "title": "<span class=\"hl\">Mpunga</span> mipiamipia idi bua nuenu",
+   "steps": [
+    "Enzayi midimu yenu mu mikenji",
+    "Vudijayi meji enu",
+    "Koleshayi bukole buenu mu tshisalu"
+   ]
+  },
+  "cap_date": {
+   "kicker": "Mukenji N° 26/018 bua contenu local",
+   "title": "Udi utuadija ku <span class=\"hl\">1 ngondo wa kumpala 2027</span>",
+   "lead": "Manyayi malu ne dilongololayi bua kunemeka mikenji."
+  }
+ },
+ "subs": {
+  "main90": [
+   "Kongo udi ne bupeta bua bintu bia mu buloba, bua meji, bua bukole bua bana bende ne bua bakompanyi bende.",
+   "Kadi bupeta ebu budi ne bua kukudimuka bikole mu midimu, mu mpunga ne mu diakalenga bua ditunga dietu.",
+   "Bua bualu ebu, Republiki Demokratiki wa Kongo mmuangate Mukenji N° 26/018 wa 30 ngondo wa isambombo 2026 bua contenu local.",
+   "Contenu local ndi kubandisha bakompanyi ba Kongo, kunemeka meji a bena ditunga, kukankamija bintu bidi bienzeka muaba eu, kufuka midimu ne kuambuluisha bua kupetesha meji a teknoloji.",
+   "Ndi kabidi kuenza bua kusumba kua Mbulamatadi kulue bukole bulelela bua kuya kumpala kua makuta a ditunga.",
+   "Ba-entrepreneurs ba Kongo, mpunga mipiamipia idi bua nuenu. Enzayi midimu yenu mu mikenji, vudijayi meji enu ne koleshayi bukole buenu mu tshisalu.",
+   "Bakokeshi badi basumba bua Mbulamatadi, bueleshayi bidi contenu local ulomba mu kusumba kua Mbulamatadi.",
+   "Bakompanyi ba mu ditunga ne ba ku matunga makuabu, nemekayi mikenji ne enzayi diumvuangana dia matuku a bungi.",
+   "Bena kuteka makuta, contenu local ndibikila dia kuteka makuta bua matuku a bungi ne kukola pamue ne Kongo.",
+   "Kubangila ku 1 ngondo wa kumpala 2027, tudilongolole bua dishintuluka edi dikale dia bulelela.",
+   "Mu tshitupa tsha Mbulamatadi, ARMP ke udi ulombola contenu local; mu tshitupa tsha bakompanyi ba bantu, ndi ARSP.",
+   "Pamue, tuibake makuta a Kongo a bukole bupite, bua bantu bonso ne bua kutshimuna mu tshisalu.",
+   "Contenu local: meji etu, bakompanyi betu, matuku atshilualua etu.",
+   "Muyuki wa Autorité de Régulation des Marchés Publics — ARMP."
+  ],
+  "tv30": [
+   "Contenu local ndi kuenza bintu muaba eu, kupesha midimu muaba eu ne kuvudija bupeta mu RDC.",
+   "Ke tshidi Mukenji N° 26/018 wa 30 ngondo wa isambombo 2026 ukeba.",
+   "Ba-entrepreneurs ba Kongo, dilongololayi bua kuangata mpunga mipiamipia.",
+   "Bakokeshi badi basumba bua Mbulamatadi, bueleshayi contenu local mu kusumba kua Mbulamatadi.",
+   "Bena kuteka makuta, kolayi pamue ne Kongo.",
+   "Kubangila ku 1 ngondo wa kumpala 2027, manyayi malu kudi ARMP ne ARSP.",
+   "Contenu local: meji etu, bakompanyi betu, matuku atshilualua etu. Muyuki wa ARMP."
+  ],
+  "caps15": [
+   "Ba-entrepreneurs ba Kongo, mpunga mipiamipia idi bua nuenu: enzayi midimu mu mikenji, vudijayi meji, koleshayi bukole buenu.",
+   "Mukenji bua contenu local: udi utuadija ku 1 ngondo wa kumpala 2027.",
+   "Contenu local: meji etu, bakompanyi betu, matuku atshilualua etu."
+  ]
+ }
+}

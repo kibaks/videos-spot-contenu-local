@@ -1,0 +1,204 @@
+{
+ "lang": "sw",
+ "name": "Swahili",
+ "ui": {
+  "tag": "Contenu local · Sheria N° 26/018",
+  "badges": [
+   "Madini",
+   "Kilimo",
+   "Nishati",
+   "Misitu",
+   "Vipaji"
+  ],
+  "doc": [
+   "JAMHURI YA KIDEMOKRASIA",
+   "YA KONGO",
+   "SHERIA N° 26/018",
+   "ya tarehe 30 Juni 2026",
+   "kuhusu contenu local"
+  ],
+  "pil": [
+   "Makampuni ya Kikongomani",
+   "Ujuzi wa kitaifa",
+   "Uzalishaji wa ndani",
+   "Ajira",
+   "Uhamishaji wa teknolojia"
+  ],
+  "aut": {
+   "h1": "Ununuzi wa umma",
+   "h2": "Zabuni za umma · PPP",
+   "req": "MASHARTI YA CONTENU LOCAL",
+   "items": [
+    "Makampuni ya Kikongomani",
+    "Ajira na ujuzi wa ndani",
+    "Bidhaa na huduma za ndani"
+   ]
+  },
+  "part": {
+   "a": [
+    "Makampuni",
+    "ya kitaifa"
+   ],
+   "b": [
+    "Makampuni",
+    "ya kigeni"
+   ],
+   "label": "Thamani inayoundwa DRC"
+  },
+  "cal": {
+   "month": "JANUARI",
+   "ord": ""
+  },
+  "reg": {
+   "pub": "Sekta ya umma",
+   "pubScope": "Zabuni za umma · Ubia kati ya umma na binafsi",
+   "pubFull": "Autorité de Régulation<br>des Marchés Publics",
+   "priv": "Sekta binafsi",
+   "privScope": "Ukandarasi mdogo katika sekta binafsi",
+   "privFull": "Autorité de Régulation de la<br>Sous-traitance dans le secteur Privé"
+  },
+  "fin": {
+   "s1": "Contenu local",
+   "s2": "<span class=\"r\">vipaji</span> vyetu, <span class=\"r\">makampuni</span> yetu, <span class=\"r\">mustakabali</span> wetu.",
+   "msg": "Ujumbe kutoka kwa Autorité de Régulation des Marchés Publics"
+  },
+  "draft": "Version de travail — traduction à valider"
+ },
+ "tx": {
+  "potentiel": {
+   "kicker": "Jamhuri ya Kidemokrasia ya Kongo",
+   "title": "Nchi tajiri kwa <span class=\"hl\">rasilimali</span>, <span class=\"hl\">vipaji</span> na makampuni yake."
+  },
+  "potentiel2": {
+   "kicker": "Lengo letu",
+   "title": "Kugeuza utajiri huu kuwa <span class=\"hl\">ajira</span>, <span class=\"hl\">fursa</span> na <span class=\"hl\">ustawi</span>."
+  },
+  "loi": {
+   "kicker": "Mageuzi makubwa",
+   "title": "Sheria N° 26/018 ya tarehe 30 Juni 2026 kuhusu <span class=\"hl\">contenu local</span>",
+   "lead": "Kuzalisha ndani, kuajiri ndani na kuongeza thamani zaidi DRC."
+  },
+  "piliers": {
+   "kicker": "Contenu local ni…",
+   "title": "Kukuza, kuthamini, kuhimiza, kuunda, kuhamisha."
+  },
+  "commande": {
+   "kicker": "Ununuzi wa umma",
+   "title": "<span class=\"hl\">Injini</span> halisi ya maendeleo ya kiuchumi",
+   "lead": "Ununuzi wa umma lazima pia usaidie kukuza uchumi wa taifa."
+  },
+  "entrepreneurs": {
+   "kicker": "Wajasiriamali wa Kikongomani",
+   "title": "<span class=\"hl\">Fursa</span> mpya zinawasubiri",
+   "steps": [
+    "Rasimisheni shughuli zenu",
+    "Kuzeni ujuzi wenu",
+    "Imarisheni ushindani wenu"
+   ]
+  },
+  "autorites": {
+   "kicker": "Mamlaka za ununuzi",
+   "title": "Jumuisheni masharti ya <span class=\"hl\">contenu local</span> katika ununuzi wa umma"
+  },
+  "partenariats": {
+   "kicker": "Makampuni ya kitaifa na ya kigeni",
+   "title": "Tekelezeni wajibu wenu, jengeni <span class=\"hl\">ushirikiano endelevu</span>",
+   "lead": "Shirikini katika kuunda thamani katika Jamhuri ya Kidemokrasia ya Kongo."
+  },
+  "investisseurs": {
+   "kicker": "Wawekezaji",
+   "title": "Kuwekeza Kongo ni pia <span class=\"hl\">kukua pamoja na Kongo</span>."
+  },
+  "date": {
+   "kicker": "Kuanza kutumika",
+   "title": "Kuanzia <span class=\"hl\">tarehe 1 Januari 2027</span>",
+   "lead": "Tujiandae kuyafanya mageuzi haya kuwa kweli."
+  },
+  "ensemble": {
+   "kicker": "Pamoja",
+   "title": "Tujenge uchumi wa Kongo",
+   "chips": [
+    [
+     "Wenye nguvu zaidi",
+     ""
+    ],
+    [
+     "Jumuishi zaidi",
+     "gold"
+    ],
+    [
+     "Wenye ushindani zaidi",
+     "red"
+    ]
+   ]
+  },
+  "tv1": {
+   "kicker": "Contenu local",
+   "title": "Kuzalisha ndani, <span class=\"hl\">kuajiri ndani</span>, kuunda thamani DRC."
+  },
+  "tv_ent": {
+   "kicker": "Wajasiriamali wa Kikongomani",
+   "title": "Changamkieni <span class=\"hl\">fursa</span> mpya",
+   "steps": [
+    "Rasimisheni",
+    "Kuzeni",
+    "Imarisheni"
+   ]
+  },
+  "tv_aut": {
+   "kicker": "Mamlaka za ununuzi",
+   "title": "Jumuisheni <span class=\"hl\">contenu local</span> katika ununuzi wa umma"
+  },
+  "tv_date": {
+   "kicker": "Kuanza kutumika",
+   "title": "Kuanzia <span class=\"hl\">tarehe 1 Januari 2027</span>",
+   "lead": "Pateni habari kwa ARMP (sekta ya umma) na ARSP (sekta binafsi)."
+  },
+  "cap_ent": {
+   "kicker": "Jasiriamali Kikongomani, jenga Kongo",
+   "title": "<span class=\"hl\">Fursa</span> mpya zinawasubiri",
+   "steps": [
+    "Rasimisheni shughuli zenu",
+    "Kuzeni ujuzi wenu",
+    "Imarisheni ushindani wenu"
+   ]
+  },
+  "cap_date": {
+   "kicker": "Sheria N° 26/018 kuhusu contenu local",
+   "title": "Inaanza kutumika <span class=\"hl\">tarehe 1 Januari 2027</span>",
+   "lead": "Pateni habari na jiandaeni kutekeleza wajibu wenu."
+  }
+ },
+ "subs": {
+  "main90": [
+   "Kongo ni tajiri kwa rasilimali zake, vipaji vyake, ujuzi wake na uwezo wa makampuni yake.",
+   "Lakini utajiri huu lazima ugeuke zaidi kuwa ajira, fursa na ustawi kwa taifa letu.",
+   "Ni katika maono haya ambapo Jamhuri ya Kidemokrasia ya Kongo imejipatia Sheria N° 26/018 ya tarehe 30 Juni 2026 kuhusu contenu local.",
+   "Contenu local ni kukuza makampuni ya Kikongomani, kuthamini ujuzi wa kitaifa, kuhimiza uzalishaji wa ndani, kuunda ajira na kuwezesha uhamishaji wa teknolojia.",
+   "Ni pia kuufanya ununuzi wa umma kuwa injini halisi ya maendeleo ya kiuchumi.",
+   "Wajasiriamali wa Kikongomani, fursa mpya zinawasubiri. Rasimisheni shughuli zenu, kuzeni ujuzi wenu na imarisheni ushindani wenu.",
+   "Mamlaka za ununuzi, jumuisheni masharti ya contenu local katika ununuzi wa umma.",
+   "Makampuni ya kitaifa na ya kigeni, tekelezeni wajibu wenu na jengeni ushirikiano endelevu.",
+   "Wawekezaji, contenu local ni mwaliko wa kuwekeza kwa kudumu na kukua pamoja na Kongo.",
+   "Kuanzia tarehe 1 Januari 2027, tujiandae kuyafanya mageuzi haya kuwa kweli.",
+   "Katika sekta ya umma, ARMP inasimamia contenu local; katika sekta binafsi, ni ARSP.",
+   "Pamoja, tujenge uchumi wa Kongo wenye nguvu zaidi, jumuishi zaidi na wenye ushindani zaidi.",
+   "Contenu local: vipaji vyetu, makampuni yetu, mustakabali wetu.",
+   "Ujumbe kutoka kwa Autorité de Régulation des Marchés Publics — ARMP."
+  ],
+  "tv30": [
+   "Contenu local ni kuzalisha ndani, kuajiri ndani na kuongeza thamani zaidi DRC.",
+   "Hilo ndilo lengo la Sheria N° 26/018 ya tarehe 30 Juni 2026.",
+   "Wajasiriamali wa Kikongomani, jiandaeni kuchangamkia fursa mpya.",
+   "Mamlaka za ununuzi, jumuisheni contenu local katika ununuzi wa umma.",
+   "Wawekezaji, kueni pamoja na Kongo.",
+   "Kuanzia tarehe 1 Januari 2027, pateni habari kwa ARMP na ARSP.",
+   "Contenu local: vipaji vyetu, makampuni yetu, mustakabali wetu. Ujumbe kutoka ARMP."
+  ],
+  "caps15": [
+   "Wajasiriamali wa Kikongomani, fursa mpya zinawasubiri: rasimisheni shughuli zenu, kuzeni ujuzi wenu, imarisheni ushindani wenu.",
+   "Sheria kuhusu contenu local: inaanza kutumika tarehe 1 Januari 2027.",
+   "Contenu local: vipaji vyetu, makampuni yetu, mustakabali wetu."
+  ]
+ }
+}

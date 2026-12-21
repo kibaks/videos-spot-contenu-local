@@ -1,0 +1,57 @@
+Tshiluba — PROJET DE TRADUCTION À FAIRE VALIDER PAR UN TRADUCTEUR NATIF
+
+[00:00:00,500 → 00:00:06,200]
+FR : Le Congo est riche de ses ressources, de ses talents, de ses compétences et du potentiel de ses entreprises.
+LU : Kongo udi ne bupeta bua bintu bia mu buloba, bua meji, bua bukole bua bana bende ne bua bakompanyi bende.
+
+[00:00:06,400 → 00:00:12,600]
+FR : Mais cette richesse doit davantage se traduire en emplois, en opportunités et en prospérité pour notre nation.
+LU : Kadi bupeta ebu budi ne bua kukudimuka bikole mu midimu, mu mpunga ne mu diakalenga bua ditunga dietu.
+
+[00:00:12,800 → 00:00:19,600]
+FR : C’est dans cette vision que la République démocratique du Congo s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.
+LU : Bua bualu ebu, Republiki Demokratiki wa Kongo mmuangate Mukenji N° 26/018 wa 30 ngondo wa isambombo 2026 bua contenu local.
+
+[00:00:19,800 → 00:00:28,600]
+FR : Le contenu local, c’est promouvoir les entreprises congolaises, valoriser les compétences nationales, encourager la production locale, créer des emplois et favoriser le transfert de technologies.
+LU : Contenu local ndi kubandisha bakompanyi ba Kongo, kunemeka meji a bena ditunga, kukankamija bintu bidi bienzeka muaba eu, kufuka midimu ne kuambuluisha bua kupetesha meji a teknoloji.
+
+[00:00:28,800 → 00:00:33,400]
+FR : C’est aussi faire de la commande publique un véritable moteur de développement économique.
+LU : Ndi kabidi kuenza bua kusumba kua Mbulamatadi kulue bukole bulelela bua kuya kumpala kua makuta a ditunga.
+
+[00:00:33,600 → 00:00:42,000]
+FR : Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous. Formalisez vos activités, développez vos compétences et renforcez votre compétitivité.
+LU : Ba-entrepreneurs ba Kongo, mpunga mipiamipia idi bua nuenu. Enzayi midimu yenu mu mikenji, vudijayi meji enu ne koleshayi bukole buenu mu tshisalu.
+
+[00:00:42,200 → 00:00:47,200]
+FR : Autorités contractantes, intégrez les exigences du contenu local dans la commande publique.
+LU : Bakokeshi badi basumba bua Mbulamatadi, bueleshayi bidi contenu local ulomba mu kusumba kua Mbulamatadi.
+
+[00:00:47,400 → 00:00:52,600]
+FR : Entreprises nationales et étrangères, respectez vos obligations et développez des partenariats durables.
+LU : Bakompanyi ba mu ditunga ne ba ku matunga makuabu, nemekayi mikenji ne enzayi diumvuangana dia matuku a bungi.
+
+[00:00:52,800 → 00:00:59,400]
+FR : Investisseurs, le contenu local est une invitation à investir durablement et à grandir avec le Congo.
+LU : Bena kuteka makuta, contenu local ndibikila dia kuteka makuta bua matuku a bungi ne kukola pamue ne Kongo.
+
+[00:00:59,600 → 00:01:05,200]
+FR : À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.
+LU : Kubangila ku 1 ngondo wa kumpala 2027, tudilongolole bua dishintuluka edi dikale dia bulelela.
+
+[00:01:05,400 → 00:01:12,400]
+FR : Dans le secteur public, l’ARMP assure la régulation du contenu local ; dans le secteur privé, c’est l’ARSP.
+LU : Mu tshitupa tsha Mbulamatadi, ARMP ke udi ulombola contenu local; mu tshitupa tsha bakompanyi ba bantu, ndi ARSP.
+
+[00:01:12,600 → 00:01:17,800]
+FR : Ensemble, construisons une économie congolaise plus forte, plus inclusive et plus compétitive.
+LU : Pamue, tuibake makuta a Kongo a bukole bupite, bua bantu bonso ne bua kutshimuna mu tshisalu.
+
+[00:01:18,000 → 00:01:22,400]
+FR : Le contenu local : nos talents, nos entreprises, notre avenir.
+LU : Contenu local: meji etu, bakompanyi betu, matuku atshilualua etu.
+
+[00:01:22,600 → 00:01:26,800]
+FR : Un message de l’Autorité de Régulation des Marchés Publics — ARMP.
+LU : Muyuki wa Autorité de Régulation des Marchés Publics — ARMP.

@@ -1,0 +1,15 @@
+KIT D'ANIMATION DES PERSONNAGES — Spot « Contenu local » (histoire de Grâce)
+==========================================================================
+But : transformer les 6 photos de l'histoire en plans vidéo animés (~5 s chacun, 1280×704, 24 i/s)
+avec Wan2.2 TI2V-5B, déjà installé sur le serveur GPU d'ARMP Academia (/opt/academia-wan).
+
+1. Copier ce dossier sur le serveur GPU (ex. /workspace/kit_animation_wan).
+2. Vérifier qu'aucune génération MuseTalk n'est en cours (/health : pas de job en attente),
+   car le GPU est partagé avec la tutrice d'Academia.
+3. Lancer :  bash run_wan_story.sh /workspace/kit_animation_wan
+   (environ quelques minutes par plan sur H100 ; le script reprend là où il s'est arrêté)
+4. Récupérer le dossier clips/ (6 fichiers .mp4) et me les renvoyer : je les monte dans le spot
+   à la place des photos fixes (voix, musique, titres et signature ARMP inchangés).
+
+Ne touche pas à la vidéo source de MuseTalk ni au service de la tutrice.
+Personnages fictifs générés par IA : à mentionner si l'ARMP le souhaite.
