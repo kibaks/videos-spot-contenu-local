@@ -1,0 +1,1 @@
+# videos-spot-contenu-local
