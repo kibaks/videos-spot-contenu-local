@@ -201,6 +201,9 @@
   "st_fin": {
    "kicker": "Ensemble",
    "title": "Faisons grandir nos <span class=\"hl\">talents</span> et nos <span class=\"hl\">entreprises</span>"
+  },
+  "st_end": {
+   "s2": "Ensemble, <span class=\"r\">bâtissons</span> l’<span class=\"r\">avenir</span>."
   }
  },
  "subs": {
@@ -373,19 +376,19 @@
    ],
    [
     60.09,
-    68.09
+    67.39
    ],
    [
-    68.74,
-    72.85
+    68.04,
+    72.15
    ],
    [
-    73.5,
-    77.78
+    72.8,
+    76.49
    ],
    [
-    78.43,
-    80.63
+    77.14,
+    79.33
    ]
   ]
  },
@@ -429,8 +432,8 @@
    47.61,
    52.33,
    59.69,
-   68.34,
-   73.1
+   67.64,
+   72.4
   ]
  },
  "sceneextra": {
@@ -444,14 +447,14 @@
    "logoAt": 4.34
   },
   "story90": {
-   "logoAt": 4.78
+   "logoAt": 4.19
   }
  },
  "durs": {
   "main90": 90,
   "tv30": 30,
   "caps15": 15,
-  "story90": 86
+  "story90": 85
  },
  "subs_vo": {
   "tv30": [
@@ -495,7 +498,7 @@
    "À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.",
    "L’ARMP régule le contenu local dans le secteur public ; l’ARSP, dans le secteur privé.",
    "Comme Grâce, faisons grandir nos talents et nos entreprises.",
-   "Le contenu local : nos talents, nos entreprises, notre avenir.",
+   "Le contenu local : ensemble, bâtissons l’avenir.",
    "Un message de l’ARMP."
   ]
  },
@@ -686,7 +689,7 @@
    [
     "fin",
     0,
-    "fin",
+    "st_end",
     {}
    ]
   ]

@@ -16,7 +16,7 @@ TEXTS = [
  'À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.',
  'L’ARMP régule le contenu local dans le secteur public ; l’ARSP, dans le secteur privé.',
  'Comme Grâce, faisons grandir nos talents et nos entreprises.',
- 'Le contenu local : nos talents, nos entreprises, notre avenir.',
+ 'Le contenu local : ensemble, bâtissons l’avenir.',
  'Un message de l’ARMP.']
 # scènes : une par phrase (la dernière phrase = apparition du logo dans la scène finale)
 SCENES = [
@@ -31,7 +31,7 @@ SCENES = [
  ['date', 0, 'date'],
  ['regulateurs', 0, 'regulateurs', {'rAt': 2.6}],
  ['photo', 0, 'st_fin', {'img': IMG + 's00_grace_portrait.png', 'clip': 'story/frames/s00_grace_portrait', 'fx': 50, 'kb': [1.02, 1.14, 0, 0, 0, -2]}],
- ['fin', 0, 'fin', {}]]
+ ['fin', 0, 'st_end', {}]]
 TX = {
  'st1': {'kicker': 'Kinshasa · République démocratique du Congo', 'title': 'Des talents qui se lèvent chaque matin'},
  'st2': {'kicker': 'Grâce, menuisière', 'title': 'Un atelier, des apprentis, des pupitres'},
@@ -42,6 +42,7 @@ TX = {
             'lead': 'La commande publique au service de l’économie nationale.'},
  'st_part': {'kicker': 'Entreprises nationales et étrangères', 'title': 'Des <span class="hl">partenariats durables</span>',
              'lead': 'Transfert de savoir-faire et création de valeur en RDC.'},
+ 'st_end': {'s2': 'Ensemble, <span class="r">bâtissons</span> l’<span class="r">avenir</span>.'},
  'st_fin': {'kicker': 'Ensemble', 'title': 'Faisons grandir nos <span class="hl">talents</span> et nos <span class="hl">entreprises</span>'},
 }
 CFG = dict(lead=1.0, pause=1.05, tail=3.2, lens=[1.2, 1.15, 1.1, 1.05])
