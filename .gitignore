@@ -17,3 +17,4 @@ livrables/langues/*/videos/
 # Secrets
 .env
 *.env
+!build/story/clips_variantes/*.mp4

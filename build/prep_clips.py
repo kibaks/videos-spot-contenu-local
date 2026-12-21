@@ -1,6 +1,7 @@
 # Découpe les clips Wan2.2 en images 25 i/s pour le moteur, avec ralenti fluide (interpolation de mouvement)
 # quand la scène dure plus longtemps que le clip. Sortie : story/frames/<nom>/0001.jpg … + count.txt
-import json, os, subprocess, glob, shutil
+import json, os, subprocess, glob, shutil, sys
+ONLY = set(sys.argv[1:])  # noms de clips à traiter (tous si vide)
 B = os.path.dirname(os.path.abspath(__file__))
 fr = json.load(open(os.path.join(B, 'i18n/fr.json'), encoding='utf8'))
 sl, st, dur = fr['scenelist']['story90'], fr['scenetimes']['story90'], fr['durs']['story90']
@@ -12,6 +13,7 @@ for i, sc in enumerate(sl):
         need[os.path.basename(ex['clip'])] = (end - st[i]) + 1.0   # + fondu de sortie
 for f in sorted(glob.glob(os.path.join(B, 'story/clips/*.mp4'))):
     n = os.path.basename(f)[:-4]
+    if ONLY and n not in ONLY: continue
     d = os.path.join(B, 'story/frames', n); shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
     cd = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
     k = max(1.0, need.get(n, cd) / cd)
