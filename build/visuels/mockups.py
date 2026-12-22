@@ -28,6 +28,7 @@ al = np.clip((green - 12) / 60, 0, 1) * cv2.dilate(poly, np.ones((5, 5), np.uint
 al = np.where(cv2.erode(poly, np.ones((9, 9), np.uint8)) & (green > 30), 1, al); al = cv2.GaussianBlur(al.astype(np.float32), (0, 0), .8)[..., None]
 L = cv2.GaussianBlur(np.where(main > 0, g, np.median(g[main > 0])), (0, 0), 6); L = L / np.percentile(L[main > 0], 90)
 W = W * (1 - k + k * np.clip(L, .5, 1.08))[..., None] * .97
+dt = cv2.distanceTransform(poly, cv2.DIST_L2, 5); W *= (1 - .30 * np.exp(-dt / (max(im.shape[:2]) * .0055)))[..., None]   # ombre du cadre sur le visuel
 sp = np.clip(g - np.maximum(r, b) * 1.03, 0, None) * np.where((green > 45) | (cv2.dilate(main, np.ones((61, 61), np.uint8)) > 0), 1, 0)   # reflets verts neutralisés
 f[..., 1] -= sp
 o = f * (1 - al) + W * al

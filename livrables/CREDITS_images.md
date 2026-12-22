@@ -35,6 +35,7 @@ Police Roboto Condensed : licence SIL Open Font License (Google Fonts).
 
 | Élément | Source | Traitement |
 |---|---|---|
-| Portraits du Chef de l'État et de la Première Ministre | fichiers fournis par l'ARMP | détourés (fond retiré), visages non retouchés ni agrandis par IA |
+| Portraits du Chef de l'État et de la Première Ministre | fichiers fournis par l'ARMP | détourés (fond retiré), ombre portée ajoutée, bas du vêtement et mains légèrement assombris ; visages non retouchés ni agrandis par IA |
+| Équipe et fondatrice de startup | images générées par IA (Z-Image-Turbo), personnages fictifs | agrandies (Real-ESRGAN) |
 | Mputu (affiche « opportunités ») | image générée par IA, personnage fictif | agrandie (Real-ESRGAN) |
 | Décors des mises en situation | générés par IA (Z-Image-Turbo, licence Apache 2.0) | personnes et lieux fictifs ; visuels incrustés en perspective |

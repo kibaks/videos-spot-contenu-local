@@ -24,14 +24,14 @@ Les spots explicatifs (sans histoire, uniquement l'explication du contenu local)
 
 ## Affiches, panneaux et mises en situation
 
-`livrables/visuels/` (vue d'ensemble : `planche_visuels.jpg`). Composition selon la charte ARMP : en-tête officiel, fond blanc, « A » en filigrane, blocs bleus.
+`livrables/visuels/` (vue d'ensemble : `planche_visuels.jpg`). Composition selon la charte ARMP : en-tête officiel, champ bleu avec la « toiture » dorée du logo, portraits détourés et ombrés, une seule rangée de logos.
 
 | Dossier | Contenu |
 |---|---|
-| `affiches/` | 3 affiches A2 (patronage, opportunités, comprendre) : PDF d'impression et JPG |
-| `grand_format/` | panneaux 6 × 3 m et 4 × 3 m, sucette 120 × 176 cm, roll-up 85 × 200 cm, banderole 5 × 1 m, fond de scène 6 × 3 m |
-| `reseaux/` | 2 publications 1080 × 1350 et 1 story 1080 × 1920 |
-| `mockups/` | 7 mises en situation (décors générés par IA) |
+| `affiches/` | 4 affiches A2 (patronage, opportunités, startups, comprendre) : PDF d'impression et JPG |
+| `grand_format/` | panneaux 6 × 3 m (général et startups) et 4 × 3 m, sucette 120 × 176 cm, roll-up 85 × 200 cm, banderole 5 × 1 m, fond de scène 6 × 3 m |
+| `reseaux/` | 3 publications 1080 × 1350 et 1 story 1080 × 1920 |
+| `mockups/` | 9 mises en situation (décors générés par IA) |
 
 PDF : fond perdu de 5 mm sur chaque bord (à l'échelle du fichier), sans traits de coupe, couleurs RVB. Échelles : affiches 1/1, roll-up 1/2, sucette 1/3, panneaux, banderole et fond de scène 1/10.
 Régénération : serveur `python3 -m http.server 8765` à la racine, puis dans `build/visuels/` : `node build.js png`, `node build.js pdf`, `python3 mockups.py <décor> <visuel> <sortie>`, `python3 planche.py`.
