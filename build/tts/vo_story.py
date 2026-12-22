@@ -20,7 +20,7 @@ TEXTS = [
  'Un message de l’ARMP.']
 # scènes : une par phrase (la dernière phrase = apparition du logo dans la scène finale)
 SCENES = [
- ['photo', 0, 'st1', {'img': IMG + 's01_aube.png', 'clip': 'story/frames/s01_aube', 'kb': [1.04, 1.16, 0, -2, 0, -1]}],
+ ['photo', 0, 'st1', {'img': IMG + 's01_gare.png', 'clip': 'story/frames/s01_gare', 'kb': [1.04, 1.16, 0, -2, 0, -1]}],
  ['photo', 0, 'st2', {'img': IMG + 's02_ouverture.png', 'clip': 'story/frames/s02_ouverture', 'fade': True, 'kb': [1.14, 1.04, 0, 0, -1, 0]}],
  ['photo', 0, 'st3', {'img': IMG + 's03_atelier.png', 'clip': 'story/frames/s03_atelier', 'fade': True, 'kb': [1.05, 1.15, 1, -1, 0, 0]}],
  ['photo', 0, 'st4', {'img': IMG + 's04_radio.png', 'clip': 'story/frames/s04_radio', 'fade': True, 'fx': 42, 'kb': [1.04, 1.18, 0, 1, 0, -1]}],
@@ -30,7 +30,7 @@ SCENES = [
  ['investisseurs', 0, 'investisseurs'],
  ['date', 0, 'date'],
  ['regulateurs', 0, 'regulateurs', {'rAt': 2.6}],
- ['photo', 0, 'st_fin', {'img': IMG + 's00_grace_portrait.png', 'clip': 'story/frames/s00_grace_portrait', 'fx': 50, 'kb': [1.02, 1.14, 0, 0, 0, -2]}],
+ ['photo', 0, 'st_fin', {'img': IMG + 's06_ecole.png', 'clip': 'story/frames/s06_ecole', 'fade': True, 'fx': 50, 'kb': [1.02, 1.14, 0, 0, 0, -2]}],
  ['fin', 0, 'st_end', {}]]
 TX = {
  'st1': {'kicker': 'Kinshasa · République démocratique du Congo', 'title': 'Des talents qui se lèvent chaque matin'},

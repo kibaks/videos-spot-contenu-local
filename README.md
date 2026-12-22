@@ -6,7 +6,7 @@ Sources de production des spots audiovisuels de sensibilisation à la **Loi n° 
 
 ## Vidéos finales
 
-Le spot « L’atelier de Grâce » (85 s, slogan « Ensemble, bâtissons l’avenir », voix féminine, musique traditionnelle) est prêt à diffuser dans `livrables/videos_histoire/` :
+Le spot « L’atelier de Grâce » (84 s, ouverture Gare centrale et immeuble Sozacom, slogan « Ensemble, bâtissons l’avenir », voix féminine, musique traditionnelle) est prêt à diffuser dans `livrables/videos_histoire/` :
 
 | Format | Fichier |
 |---|---|

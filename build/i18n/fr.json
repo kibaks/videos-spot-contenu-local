@@ -376,19 +376,19 @@
    ],
    [
     60.09,
-    67.04
+    66.66
    ],
    [
-    67.69,
-    71.79
+    67.31,
+    71.42
    ],
    [
-    72.45,
-    76.14
+    72.07,
+    75.76
    ],
    [
-    76.79,
-    78.89
+    76.41,
+    78.37
    ]
   ]
  },
@@ -432,8 +432,8 @@
    47.61,
    52.33,
    59.69,
-   67.29,
-   72.05
+   66.91,
+   71.67
   ]
  },
  "sceneextra": {
@@ -454,7 +454,7 @@
   "main90": 90,
   "tv30": 30,
   "caps15": 15,
-  "story90": 85
+  "story90": 84
  },
  "subs_vo": {
   "tv30": [
@@ -554,8 +554,8 @@
     0,
     "st1",
     {
-     "img": "story/img/s01_aube.png",
-     "clip": "story/frames/s01_aube",
+     "img": "story/img/s01_gare.png",
+     "clip": "story/frames/s01_gare",
      "kb": [
       1.04,
       1.16,
@@ -673,8 +673,9 @@
     0,
     "st_fin",
     {
-     "img": "story/img/s00_grace_portrait.png",
-     "clip": "story/frames/s00_grace_portrait",
+     "img": "story/img/s06_ecole.png",
+     "clip": "story/frames/s06_ecole",
+     "fade": true,
      "fx": 50,
      "kb": [
       1.02,
