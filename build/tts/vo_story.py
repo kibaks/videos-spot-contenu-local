@@ -1,4 +1,4 @@
-# Version « histoire » (L'atelier de Grâce) : voix off, temps des scènes, légendes, musique traditionnelle.
+# Version « histoire » (L'atelier de Mputu) : voix off, temps des scènes, légendes, musique traditionnelle.
 import json, os, subprocess, numpy as np, soundfile as sf
 import vo2
 from vo2 import tts, speakable, process, SR, HERE, B, FRP
@@ -6,16 +6,17 @@ from vo2 import tts, speakable, process, SR, HERE, B, FRP
 IMG = 'story/img/'
 TEXTS = [
  'À Kinshasa, comme partout au Congo, des talents se lèvent chaque matin.',
- 'Voici Grâce. Avec ses apprentis, elle fabrique des pupitres dans son atelier.',
+ 'Voici Mputu. Avec ses apprentis, elle fabrique des pupitres dans son atelier.',
  'Son rêve : grandir, créer des emplois et équiper les écoles du pays.',
- 'Avec la Loi n° 26/018 du 30 juin 2026 sur le contenu local, ce rêve devient possible.',
- 'Grâce formalise son entreprise pour saisir les nouvelles opportunités.',
+ 'Sous le haut patronage du Chef de l’État, Félix-Antoine Tshisekedi Tshilombo, la Loi n° 26/018 du 30 juin 2026 consacre le contenu local.',
+ 'Avec cette loi, le rêve de Mputu devient possible.',
+ 'Mputu formalise son entreprise pour saisir les nouvelles opportunités.',
  'Car désormais, les autorités contractantes intègrent le contenu local dans la commande publique.',
  'Entreprises nationales et étrangères bâtissent des partenariats durables et partagent leur savoir-faire.',
  'Investir au Congo, c’est aussi grandir avec le Congo.',
  'À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.',
  'L’ARMP régule le contenu local dans le secteur public ; l’ARSP, dans le secteur privé.',
- 'Comme Grâce, faisons grandir nos talents et nos entreprises.',
+ 'Comme Mputu, faisons grandir nos talents et nos entreprises.',
  'Le contenu local : ensemble, bâtissons l’avenir.',
  'Un message de l’ARMP.']
 # scènes : une par phrase (la dernière phrase = apparition du logo dans la scène finale)
@@ -23,6 +24,7 @@ SCENES = [
  ['photo', 0, 'st1', {'img': IMG + 's01_gare.png', 'clip': 'story/frames/s01_gare', 'kb': [1.04, 1.16, 0, -2, 0, -1]}],
  ['photo', 0, 'st2', {'img': IMG + 's02_ouverture.png', 'clip': 'story/frames/s02_ouverture', 'fade': True, 'kb': [1.14, 1.04, 0, 0, -1, 0]}],
  ['photo', 0, 'st3', {'img': IMG + 's03_atelier.png', 'clip': 'story/frames/s03_atelier', 'fade': True, 'kb': [1.05, 1.15, 1, -1, 0, 0]}],
+ ['patronage', 0, 'st_pat'],
  ['photo', 0, 'st4', {'img': IMG + 's04_radio.png', 'clip': 'story/frames/s04_radio', 'fade': True, 'fx': 42, 'kb': [1.04, 1.18, 0, 1, 0, -1]}],
  ['photo', 0, 'st5', {'img': IMG + 's05_formalisation.png', 'clip': 'story/frames/s05_formalisation', 'fade': True, 'fx': 55, 'kb': [1.15, 1.05, -1, 0, 0, 0]}],
  ['commande', 0, 'st_cmd'],
@@ -34,9 +36,12 @@ SCENES = [
  ['fin', 0, 'st_end', {}]]
 TX = {
  'st1': {'kicker': 'Kinshasa · République démocratique du Congo', 'title': 'Des talents qui se lèvent chaque matin'},
- 'st2': {'kicker': 'Grâce, menuisière', 'title': 'Un atelier, des apprentis, des pupitres'},
+ 'st2': {'kicker': 'Mputu, menuisière', 'title': 'Un atelier, des apprentis, des pupitres'},
  'st3': {'kicker': 'Son ambition', 'title': 'Créer des emplois et <span class="hl">équiper les écoles</span>'},
- 'st4': {'kicker': 'Loi n° 26/018 du 30 juin 2026', 'title': 'Le <span class="hl">contenu local</span>, une chance pour nos entreprises'},
+ 'st_pat': {'kicker': 'Sous le haut patronage du Chef de l’État', 'l1': 'Loi n° 26/018 du 30 juin 2026', 'l2': 'sur le contenu local',
+            'n1': 'Félix-Antoine TSHISEKEDI TSHILOMBO', 'r1': 'Président de la République, Chef de l’État',
+            'n2': 'Judith SUMINWA TULUKA', 'r2': 'Première Ministre, Cheffe du Gouvernement'},
+ 'st4': {'kicker': 'Loi n° 26/018 du 30 juin 2026', 'title': 'Le <span class="hl">contenu local</span>, une chance pour Mputu'},
  'st5': {'kicker': 'Entrepreneurs congolais', 'title': 'Se formaliser pour <span class="hl">saisir les opportunités</span>'},
  'st_cmd': {'kicker': 'Commande publique', 'title': 'Les autorités contractantes intègrent le <span class="hl">contenu local</span>',
             'lead': 'La commande publique au service de l’économie nationale.'},
@@ -45,13 +50,22 @@ TX = {
  'st_end': {'s2': 'Ensemble, <span class="r">bâtissons</span> l’<span class="r">avenir</span>.'},
  'st_fin': {'kicker': 'Ensemble', 'title': 'Faisons grandir nos <span class="hl">talents</span> et nos <span class="hl">entreprises</span>'},
 }
+CLONE = os.environ.get('VOIX_CLONE')  # dossier NN.wav de la voix clonée ; sinon synthèse Kokoro
 CFG = dict(lead=1.0, pause=1.05, tail=3.2, lens=[1.2, 1.15, 1.1, 1.05])
 DUR = 90
 
 if __name__ == '__main__':
     vo2.VOICE = 'siwis'
     for ls in CFG['lens']:
-        segs = [tts(speakable(t), ls) for t in TEXTS]
+        if CLONE:   # voix clonée (accord du titulaire) : une prise par phrase, générée hors ligne
+            segs = []
+            for i in range(len(TEXTS)):
+                x, r = sf.read(os.path.join(CLONE, f'{i:02d}.wav'), dtype='float32')
+                if x.ndim > 1: x = x.mean(1)
+                idx = np.where(np.abs(x) > 0.01)[0]; x = x[max(0, idx[0] - 240): idx[-1] + 1200]
+                segs.append(np.interp(np.arange(0, len(x), r / SR), np.arange(len(x)), x).astype(np.float32))
+        else:
+            segs = [tts(speakable(t), ls) for t in TEXTS]
         starts = []; t = CFG['lead']
         for y in segs: starts.append(t); t += len(y) / SR + CFG['pause']
         end = starts[-1] + len(segs[-1]) / SR
@@ -66,7 +80,7 @@ if __name__ == '__main__':
     for j in range(len(times) - 1): times[j][1] = min(times[j][1], times[j + 1][0] - 0.02)
     times[-1][1] = min(times[-1][1], DUR - 0.2)
     sc = [0.0] + [round(starts[j] - 0.45, 2) for j in range(1, len(SCENES))]
-    logoAt = round(starts[12] - sc[-1] - 0.6, 2)
+    logoAt = round(starts[-1] - sc[-1] - 0.6, 2)
     fr = json.load(open(FRP, encoding='utf8'))
     for k in ['subtimes', 'scenetimes', 'sceneextra', 'durs', 'subs_vo', 'scenelist']: fr.setdefault(k, {})
     fr['subtimes']['story90'] = times; fr['scenetimes']['story90'] = sc

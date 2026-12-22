@@ -54,7 +54,7 @@ def speakable(t):
                  ('1er janvier 2027', 'premier janvier deux mille vingt-sept'), (' — ', ', '), ('’', "'"), (' ;', ','),
                  ("L'ARMP", "l'arèmpé"), ("l'ARMP", "l'arèmpé"), ("L'ARSP", "l'arèsspé"), ("l'ARSP", "l'arèsspé"),  # « larèmpé » d'un trait, A devant, R lié au M (validé à l'écoute)
                  ('ARMP', 'A R M P'), ('ARSP', 'A R S P'), ('RDC', 'R D C'),
-                 ('Kinshasa', 'Kinnchassa')]:  # prononciations vérifiées sur la transcription phonétique
+                 ('Kinshasa', 'Kinnchassa'), ('Mputu', 'Mpoutou')]:  # prononciations vérifiées sur la transcription phonétique
         t = t.replace(a, b)
     return t
 

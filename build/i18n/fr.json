@@ -173,7 +173,7 @@
    "title": "Des talents qui se lèvent chaque matin"
   },
   "st2": {
-   "kicker": "Grâce, menuisière",
+   "kicker": "Mputu, menuisière",
    "title": "Un atelier, des apprentis, des pupitres"
   },
   "st3": {
@@ -182,7 +182,7 @@
   },
   "st4": {
    "kicker": "Loi n° 26/018 du 30 juin 2026",
-   "title": "Le <span class=\"hl\">contenu local</span>, une chance pour nos entreprises"
+   "title": "Le <span class=\"hl\">contenu local</span>, une chance pour Mputu"
   },
   "st5": {
    "kicker": "Entrepreneurs congolais",
@@ -204,6 +204,15 @@
   },
   "st_end": {
    "s2": "Ensemble, <span class=\"r\">bâtissons</span> l’<span class=\"r\">avenir</span>."
+  },
+  "st_pat": {
+   "kicker": "Sous le haut patronage du Chef de l’État",
+   "l1": "Loi n° 26/018 du 30 juin 2026",
+   "l2": "sur le contenu local",
+   "n1": "Félix-Antoine TSHISEKEDI TSHILOMBO",
+   "r1": "Président de la République, Chef de l’État",
+   "n2": "Judith SUMINWA TULUKA",
+   "r2": "Première Ministre, Cheffe du Gouvernement"
   }
  },
  "subs": {
@@ -340,55 +349,59 @@
   "story90": [
    [
     0.95,
-    5.59
+    4.85
    ],
    [
-    6.24,
-    11.81
+    5.5,
+    9.91
    ],
    [
-    12.46,
-    17.15
+    10.56,
+    15.26
    ],
    [
-    17.8,
-    26.74
+    15.91,
+    26.07
    ],
    [
-    27.39,
-    32.3
+    26.72,
+    30.01
    ],
    [
-    32.95,
-    39.5
+    30.66,
+    35.45
    ],
    [
-    40.15,
-    47.36
+    36.1,
+    41.6
    ],
    [
-    48.01,
-    52.08
+    42.25,
+    48.16
    ],
    [
-    52.73,
-    59.44
+    48.81,
+    52.18
    ],
    [
-    60.09,
-    66.66
+    52.83,
+    58.27
    ],
    [
-    67.31,
-    71.42
+    58.92,
+    64.17
    ],
    [
-    72.07,
-    75.76
+    64.82,
+    69.86
    ],
    [
-    76.41,
-    78.37
+    70.51,
+    74.49
+   ],
+   [
+    75.14,
+    76.87
    ]
   ]
  },
@@ -423,17 +436,18 @@
   ],
   "story90": [
    0.0,
-   5.84,
-   12.06,
-   17.4,
-   26.99,
-   32.55,
-   39.75,
-   47.61,
-   52.33,
-   59.69,
-   66.91,
-   71.67
+   5.1,
+   10.16,
+   15.51,
+   26.32,
+   30.26,
+   35.7,
+   41.85,
+   48.41,
+   52.43,
+   58.52,
+   64.42,
+   70.11
   ]
  },
  "sceneextra": {
@@ -447,14 +461,14 @@
    "logoAt": 4.34
   },
   "story90": {
-   "logoAt": 4.19
+   "logoAt": 4.48
   }
  },
  "durs": {
   "main90": 90,
   "tv30": 30,
   "caps15": 15,
-  "story90": 84
+  "story90": 83
  },
  "subs_vo": {
   "tv30": [
@@ -488,16 +502,17 @@
   ],
   "story90": [
    "À Kinshasa, comme partout au Congo, des talents se lèvent chaque matin.",
-   "Voici Grâce. Avec ses apprentis, elle fabrique des pupitres dans son atelier.",
+   "Voici Mputu. Avec ses apprentis, elle fabrique des pupitres dans son atelier.",
    "Son rêve : grandir, créer des emplois et équiper les écoles du pays.",
-   "Avec la Loi n° 26/018 du 30 juin 2026 sur le contenu local, ce rêve devient possible.",
-   "Grâce formalise son entreprise pour saisir les nouvelles opportunités.",
+   "Sous le haut patronage du Chef de l’État, Félix-Antoine Tshisekedi Tshilombo, la Loi n° 26/018 du 30 juin 2026 consacre le contenu local.",
+   "Avec cette loi, le rêve de Mputu devient possible.",
+   "Mputu formalise son entreprise pour saisir les nouvelles opportunités.",
    "Car désormais, les autorités contractantes intègrent le contenu local dans la commande publique.",
    "Entreprises nationales et étrangères bâtissent des partenariats durables et partagent leur savoir-faire.",
    "Investir au Congo, c’est aussi grandir avec le Congo.",
    "À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.",
    "L’ARMP régule le contenu local dans le secteur public ; l’ARSP, dans le secteur privé.",
-   "Comme Grâce, faisons grandir nos talents et nos entreprises.",
+   "Comme Mputu, faisons grandir nos talents et nos entreprises.",
    "Le contenu local : ensemble, bâtissons l’avenir.",
    "Un message de l’ARMP."
   ]
@@ -601,6 +616,11 @@
       0
      ]
     }
+   ],
+   [
+    "patronage",
+    0,
+    "st_pat"
    ],
    [
     "photo",

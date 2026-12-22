@@ -2,17 +2,17 @@
 
 Sources de production des spots audiovisuels de sensibilisation à la **Loi n° 26/018 du 30 juin 2026 sur le contenu local** (RDC), réalisés pour l'Autorité de Régulation des Marchés Publics (ARMP) d'après le TDR et la charte graphique ARMP (bleu #1d4d93, rouge #e1000d, ors ; Poppins et Cinzel).
 
-> Projet soumis à la validation juridique, technique et communicationnelle de l'ARMP avant diffusion (TDR § XII). Les personnages de l'histoire « L'atelier de Grâce » sont fictifs et générés par IA.
+> Projet soumis à la validation juridique, technique et communicationnelle de l'ARMP avant diffusion (TDR § XII). Les personnages de l'histoire « L'atelier de Mputu » sont fictifs et générés par IA. Les portraits du Chef de l'État et de la Première Ministre sont des photos officielles, non modifiées.
 
 ## Vidéos finales
 
-Le spot « L’atelier de Grâce » (84 s, ouverture Gare centrale et immeuble Sozacom, slogan « Ensemble, bâtissons l’avenir », voix féminine, musique traditionnelle) est prêt à diffuser dans `livrables/videos_histoire/` :
+Le spot « L’atelier de Mputu » (83 s, ouverture Gare centrale et immeuble Sozacom, scène « Sous le haut patronage du Chef de l'État » avec les logos officiels vectoriels, slogan « Ensemble, bâtissons l’avenir », voix d'homme clonée avec l'accord du titulaire (Chatterbox multilingue), musique traditionnelle) est prêt à diffuser dans `livrables/videos_histoire/` :
 
 | Format | Fichier |
 |---|---|
-| 16:9 (TV, YouTube) | `ARMP_ContenuLocal_histoire_Grace_16x9.mp4` |
-| 9:16 (Stories, TikTok, WhatsApp) | `ARMP_ContenuLocal_histoire_Grace_9x16.mp4` |
-| 1:1 (Facebook, Instagram) | `ARMP_ContenuLocal_histoire_Grace_1x1.mp4` |
+| 16:9 (TV, YouTube) | `ARMP_ContenuLocal_histoire_Mputu_16x9.mp4` |
+| 9:16 (Stories, TikTok, WhatsApp) | `ARMP_ContenuLocal_histoire_Mputu_9x16.mp4` |
+| 1:1 (Facebook, Instagram) | `ARMP_ContenuLocal_histoire_Mputu_1x1.mp4` |
 
 ## Contenu du dépôt
 
@@ -21,7 +21,7 @@ Le spot « L’atelier de Grâce » (84 s, ouverture Gare centrale et immeuble S
 | `build/spot.html` | Moteur d'animation (HTML/SVG piloté image par image) : toutes les scènes, les montages et les trois formats |
 | `build/render.js` | Rendu image par image avec Chromium (Playwright) puis encodage ffmpeg |
 | `build/i18n/` | Textes par langue (`fr`, `ln`, `sw`, `lu`, `kg`), temps de voix et montages ; `xlsx_io.py` exporte/réimporte le tableau de validation des traductions |
-| `build/tts/` | Voix off de synthèse : `vo2.py` (spots 90/30/15 s), `vo_story.py` (histoire de Grâce), dictionnaire de prononciation dans `speakable()` |
+| `build/tts/` | Voix off de synthèse : `vo2.py` (spots 90/30/15 s), `vo_story.py` (histoire de Mputu), dictionnaire de prononciation dans `speakable()` |
 | `build/music*.py` | Musiques originales générées : institutionnelle, rythmée (rumba), traditionnelle (likembe, ngoma) |
 | `build/story/img/`, `build/story/clips/` | Photos IA de l'histoire (Canva) et clips animés (Wan2.2 TI2V-5B, Hugging Face Jobs) |
 | `build/dossier/` | Générateur du dossier de production PDF |
@@ -56,4 +56,4 @@ cd build && node render.js story90 16x9 sortie.mp4
 ```
 
 Montages : `main90`, `tv30`, `caps15`, `story90` ; formats : `16x9`, `9x16`, `1x1` ; langue : variable `SPOT_LANG` (`fr`, `ln`, `sw`, `lu`, `kg`).
-Pour l'histoire de Grâce : `python3 tts/vo_story.py` (voix + musique), puis `./final_story.sh` (ralentis des clips, rendu des trois formats, mixage).
+Pour l'histoire de Mputu : `python3 tts/vo_story.py` (voix + musique), puis `./final_story.sh` (ralentis des clips, rendu des trois formats, mixage).
