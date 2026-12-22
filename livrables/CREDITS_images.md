@@ -30,3 +30,11 @@ recadrées en 16:9, agrandies (Real-ESRGAN) puis animées (Wan2.2, image vers vi
 | Portraits du Chef de l'État et de la Première Ministre | fichiers fournis par l'ARMP | recadrés, non retouchés, non animés par IA |
 
 Police Roboto Condensed : licence SIL Open Font License (Google Fonts).
+
+## Visuels imprimés et mises en situation
+
+| Élément | Source | Traitement |
+|---|---|---|
+| Portraits du Chef de l'État et de la Première Ministre | fichiers fournis par l'ARMP | détourés (fond retiré), visages non retouchés ni agrandis par IA |
+| Mputu (affiche « opportunités ») | image générée par IA, personnage fictif | agrandie (Real-ESRGAN) |
+| Décors des mises en situation | générés par IA (Z-Image-Turbo, licence Apache 2.0) | personnes et lieux fictifs ; visuels incrustés en perspective |
