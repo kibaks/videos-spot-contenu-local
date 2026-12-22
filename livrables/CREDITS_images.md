@@ -24,6 +24,8 @@ recadrées en 16:9, agrandies (Real-ESRGAN) puis animées (Wan2.2, image vers vi
 | Sceau du Gouvernement, « La Primature » | fichier fourni par l'ARMP | armoiries et anneau vectorisés ; « LA PRIMATURE » recomposé en Roboto Condensed |
 | Ministère de l'Entrepreneuriat et Développement des PME | logo publié sur arsp.cd (partenaires) | recomposé : sceau vectoriel + texte en Roboto Condensed |
 | ARMP (sceau et logotype) | charte graphique ARMP (PDF vectoriel) | extrait tel quel en SVG |
+| Logo officiel ARMP « République démocratique du Congo · Primature » (carton de fin, scène des régulateurs) | charte graphique ARMP, page « Branding papier en-tête » | vecteurs extraits tels quels du PDF (aucun redessin) ; PNG transparent dans `livrables/logos_et_carte/` |
+| Logo ARMP blanc monochrome (pastille sur fonds foncés) | charte graphique ARMP, page « Application sur les autres fonds », fond bleu | vecteurs extraits tels quels ; version couleur réservée aux fonds clairs, conformément à la charte |
 | ARSP | logo officiel publié sur arsp.cd | vectorisé (SVG) |
 | Portraits du Chef de l'État et de la Première Ministre | fichiers fournis par l'ARMP | recadrés, non retouchés, non animés par IA |
 

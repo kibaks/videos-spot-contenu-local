@@ -140,10 +140,11 @@ html,body{background:#000;overflow:hidden}
 .url{font-weight:700;color:var(--blue);letter-spacing:.04em}
 .f169 .url{font-size:36px;margin-top:16px}.f916 .url{font-size:38px;margin-top:16px}.f11 .url{font-size:28px;margin-top:10px}
 /* overlays */
-#bug{position:absolute;z-index:50;background:#fff;border-radius:16px;box-shadow:0 6px 20px rgba(0,0,0,.15);display:flex;align-items:center}
-.f169 #bug{top:44px;right:56px;padding:10px 18px}.f169 #bug img{height:66px}
-.f916 #bug{top:90px;left:50%;padding:10px 18px}.f916 #bug img{height:70px}
-.f11 #bug{top:36px;right:36px;padding:8px 12px}.f11 #bug img{height:48px}
+#bug{position:absolute;z-index:50;display:flex;align-items:center}
+#bug img{display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5)) drop-shadow(0 3px 10px rgba(0,0,0,.45))}#bug .bc{display:none}#bug.light .bc{display:block;filter:none}#bug.light .bw{display:none}
+.f169 #bug{top:48px;right:60px}.f169 #bug img{height:72px}
+.f916 #bug{top:92px;left:50%}.f916 #bug img{height:70px}
+.f11 #bug{top:38px;right:40px}.f11 #bug img{height:48px}
 #tag{position:absolute;z-index:50;font-weight:600;letter-spacing:.12em;text-transform:uppercase;display:flex;align-items:center;gap:12px}
 #tag i{display:block;width:0;height:0;border-left:13px solid transparent;border-right:13px solid transparent;border-bottom:22px solid var(--red)}
 .f169 #tag{top:62px;left:120px;font-size:22px}
@@ -183,6 +184,10 @@ html,body{background:#000;overflow:hidden}
 .gtx{font-family:RC;font-weight:600;color:#1d1d1b;font-size:calc(var(--h)*.19);line-height:1.18;white-space:nowrap;letter-spacing:.005em}
 .gtx.big{font-weight:700;font-size:calc(var(--h)*.42);letter-spacing:.01em}
 .lg-armp img.armps{height:100%;width:auto}.lg-armp img.armpm{height:64%;width:auto}
+/* logo officiel ARMP « République démocratique du Congo · Primature » : vecteurs extraits tels quels de la charte (papier en-tête) */
+.afull{display:block;width:var(--w)}.afull img{display:block;width:100%;height:auto}
+.f169 .endlogo .afull{--w:860px}.f916 .endlogo .afull{--w:800px}.f11 .endlogo .afull{--w:700px}
+.f169 .half .afull{--w:560px}.f916 .half .afull{--w:560px}.f11 .half .afull{--w:430px}
 .lg-arsp img{height:100%;width:auto}
 .pat .pk{position:absolute;left:0;right:0;text-align:center;z-index:3}
 .pat .pmain{position:absolute;left:0;right:0;display:flex;justify-content:center;align-items:center}
@@ -225,6 +230,17 @@ html,body{background:#000;overflow:hidden}
 .f11 .pat .pl1{font-size:28px;margin-top:20px;white-space:nowrap}.f11 .pat .pl2{font-size:24px;margin-top:4px}
 .f11 .pat .pstrip{left:34px;right:34px;top:694px;height:200px;flex-wrap:wrap;padding:10px 6px;align-content:space-around}.f11 .pat .pcell{width:50%}.f11 .pat .pcell .lg{--h:66px}
 .f11 .pat .bigseal,.f11 .pat .glow{width:420px;height:420px;margin:-210px 0 0 -210px}
+/* hiérarchie protocolaire : le Chef de l'État en grand, la Première Ministre en plus petit */
+.f169 .pat .pmain{top:110px}.f169 .pat .pc.pres{width:500px}.f169 .pat .pres .ph{width:420px;height:470px;margin:0 auto}.f169 .pat .pres figcaption{margin-top:12px}.f169 .pat .pres figcaption b{font-size:25px}.f169 .pat .pres figcaption span{font-size:21px}
+.f169 .pat .pc.pm{width:250px}.f169 .pat .pm .ph{width:250px;height:290px;border-width:3px}.f169 .pat .pm figcaption b{font-size:18px}.f169 .pat .pm figcaption span{font-size:15px}
+.f169 .pat .pctr{width:660px}.f169 .pat .pl1{font-size:40px}.f169 .pat .pl2{font-size:31px}
+.f916 .pat .pmain{align-items:flex-end}.f916 .pat .pctr .seal{width:200px;height:200px}.f916 .pat .pl1{margin-top:20px}
+.f916 .pat .pc.pres{width:470px}.f916 .pat .pres .ph{width:440px;height:440px;margin:0 auto}.f916 .pat .pres figcaption b{font-size:28px}
+.f916 .pat .pc.pm{width:300px}.f916 .pat .pm .ph{width:300px;height:320px;border-width:3px}.f916 .pat .pm figcaption b{font-size:21px}.f916 .pat .pm figcaption span{font-size:18px}
+.f11 .pat .pmain{gap:26px}
+.f11 .pat .pc.pres{width:310px}.f11 .pat .pres .ph{width:310px;height:370px}.f11 .pat .pres figcaption b{font-size:18px}
+.f11 .pat .pc.pm{width:180px}.f11 .pat .pm .ph{width:180px;height:210px;border-width:3px}.f11 .pat .pm figcaption b{font-size:13px}.f11 .pat .pm figcaption span{font-size:11px}
+.f11 .pat .pctr{width:440px}
 /* régulateurs : logos vectoriels */
 .half .lgwrap{display:flex;align-items:center;justify-content:center}
 .half.r .lgwrap{background:#fff;border-radius:22px;box-shadow:0 18px 50px rgba(0,0,0,.3)}
@@ -590,7 +606,7 @@ SCENES.date = (T)=>{
 /* 10. Régulateurs : ARMP / ARSP */
 SCENES.regulateurs = (T)=>{
   const n=el(`<section class="scene"><div class="split">
-    <div class="half l"><div class="sector">${L.ui.reg.pub}</div><div class="scope">${L.ui.reg.pubScope}</div><div class="lgwrap">${logoHTML('armp')}</div></div>
+    <div class="half l"><div class="sector">${L.ui.reg.pub}</div><div class="scope">${L.ui.reg.pubScope}</div><div class="lgwrap">${logoHTML('armpfull')}</div></div>
     <div class="half r"><div class="sector">${L.ui.reg.priv}</div><div class="scope">${L.ui.reg.privScope}</div><div class="lgwrap">${logoHTML('arsp')}</div></div>
   </div></section>`);
   const HL=n.querySelector('.half.l'), HR=n.querySelector('.half.r');
@@ -601,7 +617,7 @@ SCENES.regulateurs = (T)=>{
     else {HL.style.transform=`translateY(${(1-a)*-100}%)`;HR.style.transform=`translateY(${(1-b)*100}%)`;}
     parts(HL).forEach((e,i)=>fadeUp(e, lt, .6+i*.18, .6, 24));
     parts(HR).forEach((e,i)=>fadeUp(e, lt, (T.rAt||2.6)+i*.18, .6, 24));
-    HL.querySelectorAll('.lgwrap .lg').forEach(e=>{e.style.transform=`scale(${1+Math.max(0,lt-1.2)*0.006})`});
+    HL.querySelectorAll('.lgwrap .afull').forEach(e=>{e.style.transform=`scale(${1+Math.max(0,lt-1.2)*0.006})`});
     const rs=HR.querySelector('.lgwrap'); if(rs){const q=pr(lt,(T.rAt||2.6)+.15,(T.rAt||2.6)+.75); rs.style.transform+=` scale(${.8+.2*ebk(q)})`;}
   }};
 };
@@ -615,6 +631,7 @@ function logoHTML(k){
   if(k==='primature') return `<div class="lg lg-gov">${sealHTML('gouvernement')}<div class="tri"><i></i><i></i><i></i></div><div class="gtx big">LA PRIMATURE</div></div>`;
   if(k==='ministere') return `<div class="lg lg-gov">${sealHTML('gouvernement')}<div class="tri"><i></i><i></i><i></i></div><div class="gtx">MINISTÈRE DE L’ENTREPRENEURIAT<br>ET DÉVELOPPEMENT DES PETITES ET<br>MOYENNES ENTREPRISES</div></div>`;
   if(k==='armp') return `<div class="lg lg-armp"><img class="armps" src="${OFF}armp_sceau.svg"><img class="armpm" src="${OFF}armp_mot.svg"></div>`;
+  if(k==='armpfull') return `<div class="afull"><img src="${OFF}armp_officiel_primature.svg"></div>`;
   if(k==='arsp') return `<div class="lg lg-arsp"><img src="${OFF}arsp.svg"></div>`;
   return '';
 }
@@ -719,7 +736,7 @@ SCENES.fin = (T)=>{
   const n=el(`<section class="scene bg-white"><div class="end">
      <div class="sl"><div class="slogan1">${T.s1||L.ui.fin.s1}</div><div class="ribbon"></div><div class="slogan2">${T.s2||L.ui.fin.s2}</div></div>
    </div>
-   <div class="endlogo"><img src="${ASSET}logo_armp_color.png"><div class="msg">${T.msg||L.ui.fin.msg}</div><div class="url">www.armp.cd</div></div>
+   <div class="endlogo">${logoHTML('armpfull')}<div class="msg">${T.msg||L.ui.fin.msg}</div><div class="url">www.armp.cd</div></div>
   </section>`);
   const wm=bgWM(n,'#1d4d93');
   const sl=n.querySelector('.sl'), s1=n.querySelector('.slogan1'), rb=n.querySelector('.ribbon'), s2=n.querySelector('.slogan2'), lg=n.querySelector('.endlogo');
@@ -772,7 +789,7 @@ const CUTS = {
   [59.6,65.2,'À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.'],
   [65.4,72.4,'Dans le secteur public, l’ARMP assure la régulation du contenu local ; dans le secteur privé, c’est l’ARSP.'],
   [72.6,77.8,'Ensemble, construisons une économie congolaise plus forte, plus inclusive et plus compétitive.'],
-  [78.0,82.4,'Le contenu local : nos talents, nos entreprises, notre avenir.'],
+  [78.0,82.4,'Le contenu local : ensemble, bâtissons l’avenir.'],
   [82.6,86.8,'Un message de l’Autorité de Régulation des Marchés Publics — ARMP.']
  ]},
  tv30:{dur:30, scenes:[
@@ -790,7 +807,7 @@ const CUTS = {
   [14.6,18.6,'Autorités contractantes, intégrez le contenu local dans la commande publique.'],
   [18.8,21.8,'Investisseurs, grandissez avec le Congo.'],
   [22.0,25.6,'Dès le 1er janvier 2027, informez-vous auprès de l’ARMP et de l’ARSP.'],
-  [25.8,29.6,'Le contenu local : nos talents, nos entreprises, notre avenir. Un message de l’ARMP.']
+  [25.8,29.6,'Le contenu local : ensemble, bâtissons l’avenir. Un message de l’ARMP.']
  ]},
  story90:{dur:90, scenes:[['photo',0,'st1']], subs:[[0,1,'']]},
  caps15:{dur:15, scenes:[
@@ -800,7 +817,7 @@ const CUTS = {
  ], subs:[
   [0.3,6.8,'Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous : formalisez vos activités, développez vos compétences, renforcez votre compétitivité.'],
   [7.1,10.7,'Loi sur le contenu local : entrée en vigueur le 1er janvier 2027.'],
-  [11.0,14.7,'Le contenu local : nos talents, nos entreprises, notre avenir.']
+  [11.0,14.7,'Le contenu local : ensemble, bâtissons l’avenir.']
  ]}
 };
 
@@ -829,7 +846,7 @@ async function init(){
     st.appendChild(s.node); LIST.push(s);
   });
   subsEl=el('<div id="subs"><span></span></div>'); st.appendChild(subsEl);
-  bug=el(`<div id="bug"><img src="${ASSET}logo_armp_color.png"></div>`); st.appendChild(bug);
+  bug=el(`<div id="bug"><img class="bw" src="${OFF}armp_blanc_charte.svg"><img class="bc" src="${ASSET}logo_armp_color.png"></div>`); st.appendChild(bug);
   tag=el(`<div id="tag"><i></i><span>${L.ui.tag}</span></div>`); st.appendChild(tag);
   await document.fonts.ready;
   fitAll();
@@ -863,6 +880,7 @@ function seek(t){
   const cur=[...LIST].reverse().find(s=>t>=s.start);
   const hideBug = cur && (cur.node.querySelector('.end')||cur.node.querySelector('.split')||cur.node.classList.contains('pat'));
   const showP=pr(t,1.0,1.6)*(hideBug?0:1);
+  bug.classList.toggle('light', !!(cur && cur.node.classList.contains('bg-white')));
   bug.style.opacity=showP; tag.style.opacity=showP;
   if(VT) bug.style.transform=`translateX(-50%) translateY(${(1-showP)*-20}px)`; else bug.style.transform=`translateY(${(1-showP)*-20}px)`;
   const onBlue = cur && cur.node.classList.contains('bg-blue');

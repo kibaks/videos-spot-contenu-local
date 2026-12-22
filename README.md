@@ -14,6 +14,16 @@ Le spot « L’atelier de Mputu » (83 s, ouverture Gare centrale et immeuble So
 | 9:16 (Stories, TikTok, WhatsApp) | `ARMP_ContenuLocal_histoire_Mputu_9x16.mp4` |
 | 1:1 (Facebook, Instagram) | `ARMP_ContenuLocal_histoire_Mputu_1x1.mp4` |
 
+Les spots explicatifs (sans histoire, uniquement l'explication du contenu local), avec la même voix clonée, la scène du haut patronage (le Chef de l'État en grand, la Première Ministre en plus petit), le logo officiel ARMP « République démocratique du Congo · Primature » (vecteurs extraits de la charte ; logo blanc monochrome sur fonds foncés, couleur sur fonds clairs) et le slogan « Ensemble, bâtissons l’avenir », sont dans `livrables/videos_explicatifs/` :
+
+| Durée | Fichiers (16x9, 9x16, 1x1) |
+|---|---|
+| 90 s | `ARMP_ContenuLocal_explicatif_main90_<format>.mp4` |
+| 30 s (TV) | `ARMP_ContenuLocal_explicatif_tv30_<format>.mp4` |
+| 15 s | `ARMP_ContenuLocal_explicatif_caps15_<format>.mp4` |
+
+Sous-titres : `livrables/sous-titres/histoire_mputu_fr.srt` et `explicatif_<durée>_fr.srt`. Les noms propres (Mputu, Tshisekedi Tshilombo, ARMP « larèmpé », ARSP) sont contrôlés phrase par phrase par transcription automatique.
+
 ## Contenu du dépôt
 
 | Dossier | Contenu |
@@ -56,4 +66,5 @@ cd build && node render.js story90 16x9 sortie.mp4
 ```
 
 Montages : `main90`, `tv30`, `caps15`, `story90` ; formats : `16x9`, `9x16`, `1x1` ; langue : variable `SPOT_LANG` (`fr`, `ln`, `sw`, `lu`, `kg`).
-Pour l'histoire de Mputu : `python3 tts/vo_story.py` (voix + musique), puis `./final_story.sh` (ralentis des clips, rendu des trois formats, mixage).
+Pour l'histoire de Mputu : `VOIX_CLONE=voix_clone python3 tts/vo_story.py` (voix + musique), puis `./final_story.sh` (ralentis des clips, rendu des trois formats, mixage).
+Pour les spots explicatifs avec la voix clonée : `VOIX_CLONE=voix_clone_inst python3 tts/vo2.py main90 tv30 caps15`, puis `./render_explicatifs.sh`. Les prises de voix clonée (`build/tts/voix_clone*/`) ne sont pas versionnées.

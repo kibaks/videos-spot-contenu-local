@@ -59,7 +59,7 @@
   },
   "fin": {
    "s1": "Le contenu local",
-   "s2": "nos <span class=\"r\">talents</span>, nos <span class=\"r\">entreprises</span>, notre <span class=\"r\">avenir</span>.",
+   "s2": "Ensemble, <span class=\"r\">bâtissons</span> l’<span class=\"r\">avenir</span>.",
    "msg": "Un message de l’Autorité de Régulation des Marchés Publics"
   },
   "draft": ""
@@ -229,7 +229,7 @@
    "À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.",
    "Dans le secteur public, l’ARMP assure la régulation du contenu local ; dans le secteur privé, c’est l’ARSP.",
    "Ensemble, construisons une économie congolaise plus forte, plus inclusive et plus compétitive.",
-   "Le contenu local : nos talents, nos entreprises, notre avenir.",
+   "Le contenu local : ensemble, bâtissons l’avenir.",
    "Un message de l’Autorité de Régulation des Marchés Publics — ARMP."
   ],
   "tv30": [
@@ -239,111 +239,119 @@
    "Autorités contractantes, intégrez le contenu local dans la commande publique.",
    "Investisseurs, grandissez avec le Congo.",
    "Dès le 1er janvier 2027, informez-vous auprès de l’ARMP et de l’ARSP.",
-   "Le contenu local : nos talents, nos entreprises, notre avenir. Un message de l’ARMP."
+   "Le contenu local : ensemble, bâtissons l’avenir. Un message de l’ARMP."
   ],
   "caps15": [
    "Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous : formalisez vos activités, développez vos compétences, renforcez votre compétitivité.",
    "Loi sur le contenu local : entrée en vigueur le 1er janvier 2027.",
-   "Le contenu local : nos talents, nos entreprises, notre avenir."
+   "Le contenu local : ensemble, bâtissons l’avenir."
   ]
  },
  "subtimes": {
   "main90": [
    [
     0.75,
-    5.62
+    5.43
    ],
    [
-    5.92,
-    11.34
+    5.96,
+    10.69
    ],
    [
-    11.64,
-    20.45
+    11.22,
+    17.73
    ],
    [
-    20.75,
-    30.4
+    17.75,
+    25.19
    ],
    [
-    30.7,
-    34.81
+    25.72,
+    30.37
    ],
    [
-    35.11,
-    42.77
+    30.39,
+    34.64
    ],
    [
-    43.07,
-    48.31
+    35.17,
+    38.75
    ],
    [
-    48.61,
-    55.63
+    39.28,
+    46.59
    ],
    [
-    55.93,
-    60.49
+    47.12,
+    51.56
    ],
    [
-    60.79,
-    67.18
+    52.09,
+    58.26
    ],
    [
-    67.48,
-    73.96
+    58.79,
+    63.18
    ],
    [
-    74.26,
-    80.16
+    63.71,
+    68.83
    ],
    [
-    80.46,
-    84.58
+    69.36,
+    75.28
    ],
    [
-    84.88,
-    86.91
+    75.81,
+    81.03
+   ],
+   [
+    81.56,
+    85.08
+   ],
+   [
+    85.61,
+    87.35
    ]
   ],
   "tv30": [
    [
     0.45,
-    6.12
+    7.67
    ],
    [
-    6.17,
-    9.84
+    7.9,
+    11.4
    ],
    [
-    9.89,
-    14.65
+    11.63,
+    16.02
    ],
    [
-    14.7,
-    17.51
+    16.25,
+    19.18
    ],
    [
-    17.56,
-    23.66
+    19.41,
+    24.16
    ],
    [
-    23.71,
-    27.66
+    24.39,
+    27.94
    ]
   ],
   "caps15": [
    [
     0.35,
-    4.63
+    4.3
    ],
    [
-    4.73,
-    8.61
+    4.6,
+    8.25
    ],
    [
-    8.71,
-    12.9
+    8.55,
+    12.0
    ]
   ],
   "story90": [
@@ -353,54 +361,54 @@
    ],
    [
     5.5,
-    9.91
+    10.18
    ],
    [
-    10.56,
-    15.26
+    10.83,
+    15.53
    ],
    [
-    15.91,
-    26.07
+    16.18,
+    27.06
    ],
    [
-    26.72,
-    30.01
+    27.71,
+    31.44
    ],
    [
-    30.66,
-    35.45
+    32.09,
+    36.2
    ],
    [
-    36.1,
-    41.6
+    36.85,
+    42.36
    ],
    [
-    42.25,
-    48.16
+    43.01,
+    48.91
    ],
    [
-    48.81,
-    52.18
+    49.56,
+    52.94
    ],
    [
-    52.83,
-    58.27
+    53.59,
+    59.02
    ],
    [
-    58.92,
-    64.17
+    59.67,
+    64.93
    ],
    [
-    64.82,
-    69.86
+    65.58,
+    69.85
    ],
    [
-    70.51,
-    74.49
+    70.5,
+    74.48
    ],
    [
-    75.14,
+    75.13,
     76.87
    ]
   ]
@@ -408,57 +416,57 @@
  "scenetimes": {
   "main90": [
    0.0,
-   5.52,
-   11.24,
-   20.35,
-   30.3,
-   34.71,
-   42.67,
-   48.21,
-   55.53,
-   60.39,
-   67.08,
-   73.86,
-   80.06
+   5.56,
+   10.82,
+   25.32,
+   34.77,
+   38.88,
+   46.72,
+   51.69,
+   58.39,
+   63.31,
+   68.96,
+   75.41,
+   81.16
   ],
   "tv30": [
    0.0,
-   5.77,
-   9.49,
-   14.3,
-   17.16,
-   23.31
+   7.5,
+   11.23,
+   15.85,
+   19.01,
+   23.99
   ],
   "caps15": [
    0.0,
-   4.33,
-   8.31
+   4.2,
+   8.15
   ],
   "story90": [
    0.0,
    5.1,
-   10.16,
-   15.51,
-   26.32,
-   30.26,
-   35.7,
-   41.85,
-   48.41,
-   52.43,
-   58.52,
-   64.42,
-   70.11
+   10.43,
+   15.78,
+   27.31,
+   31.69,
+   36.45,
+   42.61,
+   49.16,
+   53.19,
+   59.27,
+   65.18,
+   70.1
   ]
  },
  "sceneextra": {
   "main90": {
-   "logoAt": 4.27
+   "logoAt": 3.9
   },
   "tv30": {
-   "logoAt": 4.1
+   "logoAt": 3.7
   },
   "caps15": {
-   "logoAt": 4.34
+   "logoAt": 3.6
   },
   "story90": {
    "logoAt": 4.48
@@ -472,23 +480,25 @@
  },
  "subs_vo": {
   "tv30": [
-   "Le contenu local : produire localement, employer localement, créer de la valeur en RDC.",
+   "Sous le haut patronage du Chef de l’État, la Loi sur le contenu local : produire, employer et créer de la valeur au Congo.",
    "Entrepreneurs congolais, saisissez les nouvelles opportunités.",
    "Autorités contractantes, intégrez le contenu local dans la commande publique.",
    "Investisseurs, grandissez avec le Congo.",
    "Dès le 1er janvier 2027, informez-vous auprès de l’ARMP et de l’ARSP.",
-   "Le contenu local : nos talents, nos entreprises, notre avenir."
+   "Le contenu local : ensemble, bâtissons l’avenir."
   ],
   "caps15": [
    "Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous.",
    "Entrée en vigueur : le 1er janvier 2027.",
-   "Le contenu local : nos talents, nos entreprises, notre avenir."
+   "Le contenu local : ensemble, bâtissons l’avenir."
   ],
   "main90": [
    "Le Congo est riche de ses ressources, de ses talents et de ses entreprises.",
    "Cette richesse doit devenir emplois, opportunités et prospérité pour notre nation.",
-   "C’est pourquoi la RDC s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.",
-   "Le contenu local, c’est promouvoir nos entreprises, valoriser nos compétences, produire localement, créer des emplois et transférer les technologies.",
+   "C’est pourquoi, sous le haut patronage du Chef de l’État, Félix-Antoine Tshisekedi Tshilombo,",
+   "la République démocratique du Congo s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.",
+   "Le contenu local, c’est promouvoir nos entreprises, valoriser nos compétences,",
+   "produire localement, créer des emplois et transférer les technologies.",
    "C’est aussi faire de la commande publique un moteur de développement.",
    "Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous : formalisez-vous et renforcez votre compétitivité.",
    "Autorités contractantes, intégrez le contenu local dans la commande publique.",
@@ -497,22 +507,22 @@
    "À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.",
    "L’ARMP régule le contenu local dans le secteur public ; l’ARSP, dans le secteur privé.",
    "Ensemble, construisons une économie plus forte, plus inclusive et plus compétitive.",
-   "Le contenu local : nos talents, nos entreprises, notre avenir.",
+   "Le contenu local : ensemble, bâtissons l’avenir.",
    "Un message de l’ARMP."
   ],
   "story90": [
    "À Kinshasa, comme partout au Congo, des talents se lèvent chaque matin.",
    "Voici Mputu. Avec ses apprentis, elle fabrique des pupitres dans son atelier.",
    "Son rêve : grandir, créer des emplois et équiper les écoles du pays.",
-   "Sous le haut patronage du Chef de l’État, Félix-Antoine Tshisekedi Tshilombo, la Loi n° 26/018 du 30 juin 2026 consacre le contenu local.",
+   "Sous le haut patronage du Chef de l’État, Félix-Antoine Tshisekedi Tshilombo, la Loi n° 26/018 du 30 juin 2026 sur le contenu local a été promulguée.",
    "Avec cette loi, le rêve de Mputu devient possible.",
-   "Mputu formalise son entreprise pour saisir les nouvelles opportunités.",
+   "L’atelier de Mputu se formalise pour saisir les nouvelles opportunités.",
    "Car désormais, les autorités contractantes intègrent le contenu local dans la commande publique.",
    "Entreprises nationales et étrangères bâtissent des partenariats durables et partagent leur savoir-faire.",
    "Investir au Congo, c’est aussi grandir avec le Congo.",
    "À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.",
    "L’ARMP régule le contenu local dans le secteur public ; l’ARSP, dans le secteur privé.",
-   "Comme Mputu, faisons grandir nos talents et nos entreprises.",
+   "À l’image de Mputu, faisons grandir nos talents et nos entreprises.",
    "Le contenu local : ensemble, bâtissons l’avenir.",
    "Un message de l’ARMP."
   ]
@@ -521,9 +531,9 @@
  "scenelist": {
   "tv30": [
    [
-    "loi",
+    "patronage",
     0,
-    "loi"
+    "st_pat"
    ],
    [
     "entrepreneurs",
@@ -555,6 +565,92 @@
     "date",
     0,
     "tv_date"
+   ],
+   [
+    "fin",
+    0,
+    "fin",
+    {}
+   ]
+  ],
+  "main90": [
+   [
+    "potentiel",
+    0,
+    "potentiel"
+   ],
+   [
+    "potentiel",
+    0,
+    "potentiel2"
+   ],
+   [
+    "patronage",
+    0,
+    "st_pat"
+   ],
+   [
+    "piliers",
+    0,
+    "piliers",
+    {
+     "first": 1.0,
+     "gap": 1.45
+    }
+   ],
+   [
+    "commande",
+    0,
+    "commande"
+   ],
+   [
+    "entrepreneurs",
+    0,
+    "entrepreneurs",
+    {
+     "stepsAt": [
+      4.1,
+      5.4,
+      6.6
+     ]
+    }
+   ],
+   [
+    "autorites",
+    0,
+    "autorites",
+    {
+     "first": 1.4,
+     "gap": 0.8
+    }
+   ],
+   [
+    "partenariats",
+    0,
+    "partenariats"
+   ],
+   [
+    "investisseurs",
+    0,
+    "investisseurs"
+   ],
+   [
+    "date",
+    0,
+    "date"
+   ],
+   [
+    "regulateurs",
+    0,
+    "regulateurs",
+    {
+     "rAt": 3.3
+    }
+   ],
+   [
+    "ensemble",
+    0,
+    "ensemble"
    ],
    [
     "fin",

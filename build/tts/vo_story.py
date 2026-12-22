@@ -8,15 +8,15 @@ TEXTS = [
  'À Kinshasa, comme partout au Congo, des talents se lèvent chaque matin.',
  'Voici Mputu. Avec ses apprentis, elle fabrique des pupitres dans son atelier.',
  'Son rêve : grandir, créer des emplois et équiper les écoles du pays.',
- 'Sous le haut patronage du Chef de l’État, Félix-Antoine Tshisekedi Tshilombo, la Loi n° 26/018 du 30 juin 2026 consacre le contenu local.',
+ 'Sous le haut patronage du Chef de l’État, Félix-Antoine Tshisekedi Tshilombo, la Loi n° 26/018 du 30 juin 2026 sur le contenu local a été promulguée.',
  'Avec cette loi, le rêve de Mputu devient possible.',
- 'Mputu formalise son entreprise pour saisir les nouvelles opportunités.',
+ 'L’atelier de Mputu se formalise pour saisir les nouvelles opportunités.',
  'Car désormais, les autorités contractantes intègrent le contenu local dans la commande publique.',
  'Entreprises nationales et étrangères bâtissent des partenariats durables et partagent leur savoir-faire.',
  'Investir au Congo, c’est aussi grandir avec le Congo.',
  'À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.',
  'L’ARMP régule le contenu local dans le secteur public ; l’ARSP, dans le secteur privé.',
- 'Comme Mputu, faisons grandir nos talents et nos entreprises.',
+ 'À l’image de Mputu, faisons grandir nos talents et nos entreprises.',
  'Le contenu local : ensemble, bâtissons l’avenir.',
  'Un message de l’ARMP.']
 # scènes : une par phrase (la dernière phrase = apparition du logo dans la scène finale)

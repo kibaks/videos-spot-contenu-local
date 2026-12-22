@@ -16,7 +16,7 @@ TEXTS = {
  'main90': [
   'Le Congo est riche de ses ressources, de ses talents et de ses entreprises.',
   'Cette richesse doit devenir emplois, opportunités et prospérité pour notre nation.',
-  'C’est pourquoi la RDC s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.',
+  'C’est pourquoi, sous le haut patronage du Chef de l’État, Félix-Antoine Tshisekedi Tshilombo, la République démocratique du Congo s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.',
   'Le contenu local, c’est promouvoir nos entreprises, valoriser nos compétences, produire localement, créer des emplois et transférer les technologies.',
   'C’est aussi faire de la commande publique un moteur de développement.',
   'Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous : formalisez-vous et renforcez votre compétitivité.',
@@ -26,27 +26,34 @@ TEXTS = {
   'À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.',
   'L’ARMP régule le contenu local dans le secteur public ; l’ARSP, dans le secteur privé.',
   'Ensemble, construisons une économie plus forte, plus inclusive et plus compétitive.',
-  'Le contenu local : nos talents, nos entreprises, notre avenir.',
+  'Le contenu local : ensemble, bâtissons l’avenir.',
   'Un message de l’ARMP.'],
  'tv30': [
-  'Le contenu local : produire localement, employer localement, créer de la valeur en RDC.',
+  'Sous le haut patronage du Chef de l’État, la Loi sur le contenu local : produire, employer et créer de la valeur au Congo.',
   'Entrepreneurs congolais, saisissez les nouvelles opportunités.',
   'Autorités contractantes, intégrez le contenu local dans la commande publique.',
   'Investisseurs, grandissez avec le Congo.',
   'Dès le 1er janvier 2027, informez-vous auprès de l’ARMP et de l’ARSP.',
-  'Le contenu local : nos talents, nos entreprises, notre avenir.'],
+  'Le contenu local : ensemble, bâtissons l’avenir.'],
  'caps15': [
   'Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous.',
   'Entrée en vigueur : le 1er janvier 2027.',
-  'Le contenu local : nos talents, nos entreprises, notre avenir.'],
+  'Le contenu local : ensemble, bâtissons l’avenir.'],
 }
 CFG = {'main90': dict(fixed=True, lead=0.8, pause=0.7, tail=3.0, lens=[1.15, 1.12, 1.09, 1.06]),
        'tv30':   dict(fixed=True, lead=0.5, pause=0.45, tail=2.2, lens=[1.1, 1.06, 1.03, 1.0]),
        'caps15': dict(fixed=True, lead=0.4, pause=0.5, tail=1.2, lens=[1.18, 1.14, 1.1, 1.06])}
 # montage du spot TV avec voix : on ouvre directement sur la scène de la loi (6 scènes pour 6 phrases)
-SCENELIST = {'tv30': [['loi', 0, 'loi'], ['entrepreneurs', 0, 'tv_ent', {'stepsAt': [1.4, 1.9, 2.4]}],
+SCENELIST = {'tv30': [['patronage', 0, 'st_pat'], ['entrepreneurs', 0, 'tv_ent', {'stepsAt': [1.4, 1.9, 2.4]}],
                       ['autorites', 0, 'tv_aut', {'first': .8, 'gap': .4}], ['investisseurs', 0, 'investisseurs'],
                       ['date', 0, 'tv_date'], ['fin', 0, 'fin', {}]]}
+
+# spot 90 s : la scène de la loi devient la scène « Sous le haut patronage du Chef de l'État » (logos officiels animés)
+SCENELIST['main90'] = [['potentiel', 0, 'potentiel'], ['potentiel', 0, 'potentiel2'], ['patronage', 0, 'st_pat'],
+                       ['piliers', 0, 'piliers', {'first': 1.0, 'gap': 1.45}], ['commande', 0, 'commande'],
+                       ['entrepreneurs', 0, 'entrepreneurs', {'stepsAt': [4.1, 5.4, 6.6]}], ['autorites', 0, 'autorites', {'first': 1.4, 'gap': .8}],
+                       ['partenariats', 0, 'partenariats'], ['investisseurs', 0, 'investisseurs'], ['date', 0, 'date'],
+                       ['regulateurs', 0, 'regulateurs', {'rAt': 3.3}], ['ensemble', 0, 'ensemble'], ['fin', 0, 'fin', {}]]
 
 def speakable(t):
     for a, b in [('n° 26/018 du 30 juin 2026', 'numéro vingt-six barre zéro dix-huit, du trente juin deux mille vingt-six'),
@@ -77,7 +84,32 @@ def tts(text, ls):
         xi = np.arange(0, len(x), sr / SR); CACHE[k] = np.interp(xi, np.arange(len(x)), x).astype(np.float32)
     return CACHE[k]
 
+CLONE = os.environ.get('VOIX_CLONE')  # dossier <cut>_NN.wav de la voix clonée (accord du titulaire) ; sinon synthèse
+
+def load_clone(cut, i, speed=1.0):
+    x, r = sf.read(os.path.join(CLONE, f'{cut}_{i:02d}.wav'), dtype='float32')
+    if x.ndim > 1: x = x.mean(1)
+    idx = np.where(np.abs(x) > 0.01)[0]; x = x[max(0, idx[0] - 240): idx[-1] + 1200]
+    if speed != 1.0:   # léger resserrement du débit, timbre conservé
+        tmp = os.path.join(HERE, '_c.wav'); sf.write(tmp, x, r)
+        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', tmp, '-af', f'atempo={speed}', tmp + '.wav'], check=True)
+        x, r = sf.read(tmp + '.wav', dtype='float32'); os.remove(tmp); os.remove(tmp + '.wav')
+    return np.interp(np.arange(0, len(x), r / SR), np.arange(len(x)), x).astype(np.float32)
+
+def layout_clone(cut):
+    c = CFG[cut]; dur = CUTS[cut][0]; n = len(TEXTS[cut])
+    for speed in [1.0, 1.04, 1.08, 1.12, 1.16]:
+        segs = [load_clone(cut, i, speed) for i in range(n)]
+        speech = sum(len(y) for y in segs) / SR
+        room = dur - c['tail'] - c['lead'] - speech
+        if room >= (n - 1) * 0.42: break
+    pause = min(c['pause'] * 1.4, max(0.25, room / max(1, n - 1)))
+    starts = []; t = c['lead']
+    for y in segs: starts.append(t); t += len(y) / SR + pause
+    return speed, segs, starts, starts[-1] + len(segs[-1]) / SR, dur
+
 def layout(cut):
+    if CLONE: return layout_clone(cut)
     c = CFG[cut]; texts = TEXTS[cut]; dur0 = CUTS[cut][0]
     for ls in c['lens']:
         segs = [tts(speakable(t), ls) for t in texts]
@@ -92,7 +124,10 @@ def process(vo, out):
     tmp = out + '.raw.wav'; sf.write(tmp, vo, SR)
     fx = ("highpass=f=90,equalizer=f=250:t=q:w=1:g=1.5,equalizer=f=3500:t=q:w=1.5:g=2,equalizer=f=10000:t=h:w=2000:g=1.5,"
           "acompressor=threshold=-20dB:ratio=3:attack=10:release=150:makeup=2,alimiter=limit=0.9")
-    if VOICE == 'tom' and FX_ROCK:
+    if CLONE:   # voix clonée : nettoyage léger, timbre d'origine conservé
+        fx = ("highpass=f=70,equalizer=f=3000:t=q:w=1.5:g=1.5,"
+              "acompressor=threshold=-20dB:ratio=2.5:attack=10:release=150:makeup=2,alimiter=limit=0.9")
+    elif VOICE == 'tom' and FX_ROCK:
         # voix d'homme « rock » : un peu plus grave, grain rauque doux (saturation tanh), chaleur et présence
         fx = ("rubberband=pitch=0.9:formant=preserved,highpass=f=60,"
               "equalizer=f=140:t=q:w=1:g=3,equalizer=f=400:t=q:w=1.2:g=-2,equalizer=f=2200:t=q:w=1.4:g=2.5,"
@@ -110,6 +145,7 @@ if __name__ == '__main__':
     import sys
     ONLY = sys.argv[1:] or ['main90', 'tv30', 'caps15']
     R = {k: dict(fr.get(k, {})) for k in ['subtimes', 'scenetimes', 'sceneextra', 'durs']}
+    SUBS = {}
     for cut in ONLY:
         ls, segs, starts, end, dur = layout(cut)
         N = int(dur * SR); vo = np.zeros(N, np.float32)
@@ -135,9 +171,18 @@ if __name__ == '__main__':
         g = 1 - act * (1 - 10 ** (-13 / 20))
         mix = m * g[:, None] * 0.85 + v[:, None] * 1.0
         sf.write(os.path.join(HERE, f'mix2_{cut}.wav'), mix, SR)
-        R['subtimes'][cut] = times; R['scenetimes'][cut] = sc; R['sceneextra'][cut] = extra; R['durs'][cut] = dur
+        # sous-titres trop longs (> 2 lignes) : coupés en deux répliques à la virgule la plus proche du milieu
+        subs, stimes = [], []
+        for (a, b), txt in zip(times, TEXTS[cut]):
+            cuts = [i for i, ch in enumerate(txt) if ch == ',' and 0.3 < i / len(txt) < 0.7]
+            if len(txt) > 125 and cuts:
+                i = min(cuts, key=lambda i: abs(i - len(txt) / 2)); m = round(a + (b - a) * (i + 1) / len(txt), 2)
+                subs += [txt[:i + 1], txt[i + 1:].strip()]; stimes += [[a, m - 0.02], [m, b]]
+            else: subs.append(txt); stimes.append([a, b])
+        SUBS[cut] = subs
+        R['subtimes'][cut] = stimes; R['scenetimes'][cut] = sc; R['sceneextra'][cut] = extra; R['durs'][cut] = dur
         words = sum(len(t.split()) for t in TEXTS[cut]); speech = sum(len(y) for y in segs) / SR
         print(f'{cut}: durée {dur}s, voix finit à {end:.1f}s, échelle {ls}, {words} mots, débit {words / speech * 60:.0f} mots/min')
         print('   scènes', sc, extra)
-    fr.update(R); fr['scenelist'] = SCENELIST; fr['subs_vo'] = dict(fr.get('subs_vo', {}), **{k: TEXTS[k] for k in ONLY}); fr['anim'] = ANIM
+    fr.update(R); fr['scenelist'] = dict(fr.get('scenelist', {}), **SCENELIST); fr['subs_vo'] = dict(fr.get('subs_vo', {}), **{k: SUBS[k] for k in ONLY}); fr['anim'] = ANIM
     json.dump(fr, open(FRP, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
