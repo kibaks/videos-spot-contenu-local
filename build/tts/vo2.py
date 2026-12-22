@@ -44,16 +44,19 @@ CFG = {'main90': dict(fixed=True, lead=0.8, pause=0.7, tail=3.0, lens=[1.15, 1.1
        'tv30':   dict(fixed=True, lead=0.5, pause=0.45, tail=2.2, lens=[1.1, 1.06, 1.03, 1.0]),
        'caps15': dict(fixed=True, lead=0.4, pause=0.5, tail=1.2, lens=[1.18, 1.14, 1.1, 1.06])}
 # montage du spot TV avec voix : on ouvre directement sur la scène de la loi (6 scènes pour 6 phrases)
-SCENELIST = {'tv30': [['patronage', 0, 'st_pat'], ['entrepreneurs', 0, 'tv_ent', {'stepsAt': [1.4, 1.9, 2.4]}],
+SCENELIST = {'tv30': [['patronage', 0, 'st_pat'], ['entrepreneurs', 0, 'tv_ent', {'stepsAt': [.9, 1.2, 1.5]}],
                       ['autorites', 0, 'tv_aut', {'first': .8, 'gap': .4}], ['investisseurs', 0, 'investisseurs'],
                       ['date', 0, 'tv_date'], ['fin', 0, 'fin', {}]]}
 
 # spot 90 s : la scène de la loi devient la scène « Sous le haut patronage du Chef de l'État » (logos officiels animés)
 SCENELIST['main90'] = [['potentiel', 0, 'potentiel'], ['potentiel', 0, 'potentiel2'], ['patronage', 0, 'st_pat'],
-                       ['piliers', 0, 'piliers', {'first': 1.0, 'gap': 1.45}], ['commande', 0, 'commande'],
-                       ['entrepreneurs', 0, 'entrepreneurs', {'stepsAt': [4.1, 5.4, 6.6]}], ['autorites', 0, 'autorites', {'first': 1.4, 'gap': .8}],
+                       ['piliers', 0, 'piliers', {'first': .9, 'gap': 1.1}], ['commande', 0, 'commande'],
+                       ['entrepreneurs', 0, 'entrepreneurs', {'stepsAt': [2.7, 3.3, 3.9]}], ['autorites', 0, 'autorites', {'first': .9, 'gap': .45}],
                        ['partenariats', 0, 'partenariats'], ['investisseurs', 0, 'investisseurs'], ['date', 0, 'date'],
-                       ['regulateurs', 0, 'regulateurs', {'rAt': 3.3}], ['ensemble', 0, 'ensemble'], ['fin', 0, 'fin', {}]]
+                       ['regulateurs', 0, 'regulateurs', {'rAt': 2.8}], ['ensemble', 0, 'ensemble'], ['fin', 0, 'fin', {}]]
+
+SCENELIST['caps15'] = [['entrepreneurs', 0, 'cap_ent', {'stepsAt': [1.2, 1.55, 1.9]}], ['date', 0, 'cap_date'], ['fin', 0, 'fin', {}]]
+# durées en temps d'animation (× ANIM) : tout doit être affiché avant la fin de la phrase
 
 def speakable(t):
     for a, b in [('n° 26/018 du 30 juin 2026', 'numéro vingt-six barre zéro dix-huit, du trente juin deux mille vingt-six'),
@@ -159,7 +162,7 @@ if __name__ == '__main__':
         nsc = CUTS[cut][1]; sc = [0.0] + [round(starts[j] - 0.45, 2) for j in range(1, nsc)]
         extra = {}
         if cut == 'main90': extra['logoAt'] = round(starts[13] - sc[-1] - 0.6, 2)
-        else: extra['logoAt'] = round(max(1.6, end + 0.1 - sc[-1]), 2)
+        else: extra['logoAt'] = round(max(1.6, end - 0.4 - sc[-1]), 2)
         logo_abs = sc[-1] + extra['logoAt'] + 0.4
         mpath = os.path.join(HERE, f'musique_{cut}.wav'); music(dur, sc[1:], round(logo_abs, 2), mpath)
         # mix avec baisse de la musique sous la voix

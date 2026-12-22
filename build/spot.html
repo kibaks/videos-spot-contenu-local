@@ -752,7 +752,7 @@ SCENES.fin = (T)=>{
     sl.style.opacity=1-m; sl.style.transform=`translateY(${-m*120}px) scale(${1-m*.1})`;
     const lp=pr(lt,tl+.3,tl+1.1); lg.style.top='50%'; lg.style.opacity=cl(lp*2);
     lg.style.transform=`translateY(-50%) scale(${lp<=0?0.001:lerp(.85,1,eback(lp))})`;
-    [...lg.children].slice(1).forEach((e,i)=>fadeUp(e, lt, tl+1.0+i*.25, .6, 16));
+    [...lg.children].slice(1).forEach((e,i)=>fadeUp(e, lt, tl+.7+i*.2, .6, 16));
     wm.style.transform=`translateX(${lt*4}px)`;
   }};
 };
@@ -878,7 +878,7 @@ function seek(t){
   else subsEl.style.opacity=0;
   // overlays hidden on end card and regulator split
   const cur=[...LIST].reverse().find(s=>t>=s.start);
-  const hideBug = cur && (cur.node.querySelector('.end')||cur.node.querySelector('.split')||cur.node.classList.contains('pat'));
+  const hideBug = cur && (cur.node.querySelector('.end')||cur.node.querySelector('.split')||cur.node.classList.contains('pat')) || LIST.some(x=>x.node.classList.contains('pat') && t>=x.start && t<x.end+.7*ANIM);  // pastille masquée tant que le titre du patronage est visible
   const showP=pr(t,1.0,1.6)*(hideBug?0:1);
   bug.classList.toggle('light', !!(cur && cur.node.classList.contains('bg-white')));
   bug.style.opacity=showP; tag.style.opacity=showP;
