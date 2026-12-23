@@ -262,72 +262,72 @@
     5.27
    ],
    [
-    5.44,
-    9.99
+    5.32,
+    9.87
    ],
    [
-    10.16,
-    16.04
+    9.93,
+    15.8
    ],
    [
-    16.06,
-    21.54
+    15.82,
+    21.3
    ],
    [
-    21.55,
-    26.59
+    21.32,
+    26.35
    ],
    [
-    26.76,
-    31.24
+    26.41,
+    30.89
    ],
    [
-    31.26,
-    35.36
+    30.91,
+    35.01
    ],
    [
-    35.53,
-    39.59
+    35.06,
+    39.12
    ],
    [
-    39.61,
-    42.57
+    39.14,
+    42.1
    ],
    [
-    42.74,
-    47.03
+    42.15,
+    46.45
    ],
    [
-    47.2,
-    53.16
+    46.5,
+    52.46
    ],
    [
-    53.33,
-    57.56
+    52.52,
+    57.47
    ],
    [
-    57.73,
-    62.67
+    57.52,
+    63.14
    ],
    [
-    62.84,
-    67.32
+    63.19,
+    67.67
    ],
    [
-    67.34,
-    70.15
+    67.69,
+    70.5
    ],
    [
-    70.17,
-    75.61
+    70.52,
+    75.96
    ],
    [
-    75.78,
-    80.82
+    76.01,
+    81.05
    ],
    [
-    80.99,
-    85.5
+    81.11,
+    85.61
    ],
    [
     85.67,
@@ -337,30 +337,30 @@
   "tv30": [
    [
     0.45,
-    3.94
+    3.7
    ],
    [
-    3.96,
-    8.44
+    3.72,
+    7.88
    ],
    [
-    8.59,
-    12.09
+    7.92,
+    11.2
    ],
    [
-    12.24,
-    16.63
+    11.23,
+    15.34
    ],
    [
-    16.78,
-    19.72
+    15.37,
+    20.15
    ],
    [
-    19.87,
-    24.61
+    20.18,
+    24.95
    ],
    [
-    24.76,
+    24.98,
     28.15
    ]
   ],
@@ -371,11 +371,11 @@
    ],
    [
     4.6,
-    8.25
+    8.38
    ],
    [
-    8.55,
-    11.94
+    8.68,
+    12.07
    ]
   ],
   "story90": [
@@ -384,68 +384,68 @@
     4.85
    ],
    [
-    5.15,
-    9.82
+    4.98,
+    9.66
    ],
    [
-    10.12,
-    14.82
+    9.79,
+    14.49
    ],
    [
-    15.12,
-    21.22
+    14.62,
+    20.73
    ],
    [
-    21.24,
-    26.93
+    20.75,
+    26.44
    ],
    [
-    26.95,
-    32.18
+    26.46,
+    31.69
    ],
    [
-    32.48,
-    36.21
+    31.82,
+    35.55
    ],
    [
-    36.51,
-    40.62
+    35.68,
+    39.79
    ],
    [
-    40.92,
-    46.43
+    39.92,
+    45.43
    ],
    [
-    46.72,
-    52.62
+    45.56,
+    51.46
    ],
    [
-    52.92,
-    56.3
+    51.59,
+    56.72
    ],
    [
-    56.59,
-    62.03
+    56.85,
+    62.69
    ],
    [
-    62.32,
-    66.98
+    62.82,
+    67.48
    ],
    [
-    67.0,
-    69.91
+    67.5,
+    70.41
    ],
    [
-    69.93,
-    75.58
+    70.43,
+    76.08
    ],
    [
-    75.88,
-    80.14
+    76.21,
+    80.48
    ],
    [
-    80.44,
-    85.12
+    80.61,
+    85.28
    ],
    [
     85.41,
@@ -456,59 +456,59 @@
  "scenetimes": {
   "main90": [
    0.0,
-   5.04,
-   9.76,
-   26.36,
-   35.13,
-   42.34,
-   46.8,
-   52.93,
-   57.33,
-   62.44,
-   75.38,
-   80.59
+   4.92,
+   9.53,
+   26.01,
+   34.66,
+   41.75,
+   46.1,
+   52.12,
+   57.12,
+   62.79,
+   75.61,
+   80.71
   ],
   "tv30": [
    0.0,
-   8.19,
-   11.84,
-   16.38,
-   19.47,
-   24.36
+   7.52,
+   10.83,
+   14.97,
+   19.78,
+   24.58
   ],
   "caps15": [
    0.0,
    4.2,
-   8.15
+   8.28
   ],
   "story90": [
    0.0,
-   4.75,
-   9.72,
-   14.72,
-   32.08,
-   36.11,
-   40.52,
-   46.32,
-   52.52,
-   56.19,
-   61.92,
-   75.48,
-   80.04
+   4.58,
+   9.39,
+   14.22,
+   31.42,
+   35.28,
+   39.52,
+   45.16,
+   51.19,
+   56.45,
+   62.42,
+   75.81,
+   80.21
   ]
  },
  "sceneextra": {
   "main90": {
-   "logoAt": 4.53
+   "logoAt": 4.41
   },
   "tv30": {
-   "logoAt": 3.04
+   "logoAt": 2.82
   },
   "caps15": {
    "logoAt": 3.04
   },
   "story90": {
-   "logoAt": 4.82
+   "logoAt": 4.65
   }
  },
  "durs": {
@@ -523,7 +523,7 @@
    "la République démocratique du Congo s’est dotée de la Loi sur le Contenu local.",
    "Entrepreneurs congolais, saisissez les nouvelles opportunités.",
    "Autorités contractantes, intégrez le Contenu local dans la commande publique.",
-   "Investisseurs, grandissez avec le Congo.",
+   "Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.",
    "Dès le 30 décembre 2026, informez-vous auprès de l’ARMP et de l’ARSP.",
    "Pour l’émergence de la classe moyenne, créons des champions locaux."
   ],
@@ -544,7 +544,7 @@
    "formalisez-vous et renforcez votre compétitivité.",
    "Autorités contractantes, intégrez le Contenu local dans la commande publique.",
    "Entreprises nationales et étrangères, respectez vos obligations et bâtissez des partenariats durables.",
-   "Investisseurs, investissez durablement et grandissez avec le Congo.",
+   "Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.",
    "À compter du 30 décembre 2026, préparons-nous à faire de cette réforme une réalité.",
    "Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat",
    "et du Développement des Petites et Moyennes Entreprises,",
@@ -564,7 +564,7 @@
    "L’atelier de Mputu se formalise pour saisir les nouvelles opportunités.",
    "Car désormais, les autorités contractantes intègrent le Contenu local dans la commande publique.",
    "Entreprises nationales et étrangères bâtissent des partenariats durables et partagent leur savoir-faire.",
-   "Investir au Congo, c’est aussi grandir avec le Congo.",
+   "Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.",
    "À compter du 30 décembre 2026, préparons-nous à faire de cette réforme une réalité.",
    "Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat",
    "et du Développement des Petites et Moyennes Entreprises,",
@@ -580,7 +580,10 @@
    [
     "patronage",
     0,
-    "st_pat"
+    "st_pat",
+    {
+     "lawAt": 2.6
+    }
    ],
    [
     "entrepreneurs",
@@ -833,7 +836,7 @@
     "st_coo",
     {
      "pAt": 6.97,
-     "rAt": 8.29
+     "rAt": 8.28
     }
    ],
    [

@@ -21,7 +21,7 @@ TEXTS = {
   'Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous : formalisez-vous et renforcez votre compétitivité.',
   'Autorités contractantes, intégrez le Contenu local dans la commande publique.',
   'Entreprises nationales et étrangères, respectez vos obligations et bâtissez des partenariats durables.',
-  'Investisseurs, contribuez à l’émergence des PME congolaises.',
+  'Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.',
   'À compter du 30 décembre 2026, préparons-nous à faire de cette réforme une réalité.',
   'Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises, la régulation du Contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.',
   'Ensemble, construisons une économie plus forte, plus inclusive et plus compétitive.',
@@ -31,7 +31,7 @@ TEXTS = {
   'Sous la vision du Président de la République, Chef de l’État, la République démocratique du Congo s’est dotée de la Loi sur le Contenu local.',
   'Entrepreneurs congolais, saisissez les nouvelles opportunités.',
   'Autorités contractantes, intégrez le Contenu local dans la commande publique.',
-  'Investisseurs, contribuez à l’émergence des PME congolaises.',
+  'Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.',
   'Dès le 30 décembre 2026, informez-vous auprès de l’ARMP et de l’ARSP.',
   'Pour l’émergence de la classe moyenne, créons des champions locaux.'],
  'caps15': [

@@ -1,27 +1,27 @@
 1
-00:00:00,450 --> 00:00:03,940
+00:00:00,450 --> 00:00:03,700
 Sous la vision du Président de la République, Chef de l’État,
 
 2
-00:00:03,960 --> 00:00:08,440
-la République démocratique du Congo s’est dotée de la Loi sur le contenu local.
+00:00:03,720 --> 00:00:07,880
+la République démocratique du Congo s’est dotée de la Loi sur le Contenu local.
 
 3
-00:00:08,590 --> 00:00:12,090
+00:00:07,920 --> 00:00:11,200
 Entrepreneurs congolais, saisissez les nouvelles opportunités.
 
 4
-00:00:12,240 --> 00:00:16,630
-Autorités contractantes, intégrez le contenu local dans la commande publique.
+00:00:11,230 --> 00:00:15,340
+Autorités contractantes, intégrez le Contenu local dans la commande publique.
 
 5
-00:00:16,780 --> 00:00:19,720
-Investisseurs, grandissez avec le Congo.
+00:00:15,370 --> 00:00:20,150
+Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.
 
 6
-00:00:19,870 --> 00:00:24,610
-Dès le 1er janvier 2027, informez-vous auprès de l’ARMP et de l’ARSP.
+00:00:20,180 --> 00:00:24,950
+Dès le 30 décembre 2026, informez-vous auprès de l’ARMP et de l’ARSP.
 
 7
-00:00:24,760 --> 00:00:28,150
+00:00:24,980 --> 00:00:28,150
 Pour l’émergence de la classe moyenne, créons des champions locaux.

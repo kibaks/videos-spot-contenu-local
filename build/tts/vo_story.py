@@ -13,7 +13,7 @@ TEXTS = [
  'L’atelier de Mputu se formalise pour saisir les nouvelles opportunités.',
  'Car désormais, les autorités contractantes intègrent le Contenu local dans la commande publique.',
  'Entreprises nationales et étrangères bâtissent des partenariats durables et partagent leur savoir-faire.',
- 'Investisseurs, contribuez à l’émergence des PME congolaises.',
+ 'Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.',
  'À compter du 30 décembre 2026, préparons-nous à faire de cette réforme une réalité.',
  'Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises, la régulation du Contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.',
  'À l’image de Mputu, faisons grandir nos talents et nos entreprises.',
