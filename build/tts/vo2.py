@@ -25,7 +25,7 @@ TEXTS = {
   'À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.',
   'Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises, la régulation du contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.',
   'Ensemble, construisons une économie plus forte, plus inclusive et plus compétitive.',
-  'Le contenu local : ensemble, bâtissons l’avenir.',
+  'Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.',
   'Un message de l’ARMP.'],
  'tv30': [
   'Sous la vision du Président de la République, Chef de l’État, la République démocratique du Congo s’est dotée de la Loi sur le contenu local.',
@@ -33,11 +33,11 @@ TEXTS = {
   'Autorités contractantes, intégrez le contenu local dans la commande publique.',
   'Investisseurs, grandissez avec le Congo.',
   'Dès le 1er janvier 2027, informez-vous auprès de l’ARMP et de l’ARSP.',
-  'Le contenu local : ensemble, bâtissons l’avenir.'],
+  'Pour l’émergence de la classe moyenne, créons des champions locaux.'],
  'caps15': [
   'Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous.',
   'Entrée en vigueur : le 1er janvier 2027.',
-  'Le contenu local : ensemble, bâtissons l’avenir.'],
+  'Pour l’émergence de la classe moyenne, créons des champions locaux.'],
 }
 CFG = {'main90': dict(fixed=True, lead=0.8, pause=0.7, tail=3.0, lens=[1.15, 1.12, 1.09, 1.06]),
        'tv30':   dict(fixed=True, lead=0.5, pause=0.45, tail=2.2, lens=[1.1, 1.06, 1.03, 1.0]),

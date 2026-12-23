@@ -59,7 +59,7 @@
   },
   "fin": {
    "s1": "Le contenu local",
-   "s2": "Ensemble, <span class=\"r\">bâtissons</span> l’<span class=\"r\">avenir</span>.",
+   "s2": "Pour l’<span class=\"r\">émergence</span> de la classe moyenne,<br>créons des <span class=\"r\">champions locaux</span>.",
    "msg": "Un message de l’Autorité de Régulation des Marchés Publics"
   },
   "draft": ""
@@ -203,7 +203,7 @@
    "title": "Faisons grandir nos <span class=\"hl\">talents</span> et nos <span class=\"hl\">entreprises</span>"
   },
   "st_end": {
-   "s2": "Ensemble, <span class=\"r\">bâtissons</span> l’<span class=\"r\">avenir</span>."
+   "s2": "Pour l’<span class=\"r\">émergence</span> de la classe moyenne,<br>créons des <span class=\"r\">champions locaux</span>."
   },
   "st_pat": {
    "kicker": "Sous la vision du Président de la République, Chef de l’État",
@@ -233,7 +233,7 @@
    "À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.",
    "Dans le secteur public, l’ARMP assure la régulation du contenu local ; dans le secteur privé, c’est l’ARSP.",
    "Ensemble, construisons une économie congolaise plus forte, plus inclusive et plus compétitive.",
-   "Le contenu local : ensemble, bâtissons l’avenir.",
+   "Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.",
    "Un message de l’Autorité de Régulation des Marchés Publics — ARMP."
   ],
   "tv30": [
@@ -243,12 +243,12 @@
    "Autorités contractantes, intégrez le contenu local dans la commande publique.",
    "Investisseurs, grandissez avec le Congo.",
    "Dès le 1er janvier 2027, informez-vous auprès de l’ARMP et de l’ARSP.",
-   "Le contenu local : ensemble, bâtissons l’avenir. Un message de l’ARMP."
+   "Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux. Un message de l’ARMP."
   ],
   "caps15": [
    "Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous : formalisez vos activités, développez vos compétences, renforcez votre compétitivité.",
    "Loi sur le contenu local : entrée en vigueur le 1er janvier 2027.",
-   "Le contenu local : ensemble, bâtissons l’avenir."
+   "Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux."
   ]
  },
  "subtimes": {
@@ -258,72 +258,72 @@
     5.27
    ],
    [
-    5.53,
-    10.08
+    5.44,
+    9.99
    ],
    [
-    10.34,
-    16.22
+    10.16,
+    16.04
    ],
    [
-    16.24,
-    21.71
+    16.06,
+    21.54
    ],
    [
-    21.73,
-    26.77
+    21.55,
+    26.59
    ],
    [
-    27.03,
-    31.51
+    26.76,
+    31.24
    ],
    [
-    31.53,
-    35.63
+    31.26,
+    35.36
    ],
    [
-    35.89,
-    39.95
+    35.53,
+    39.59
    ],
    [
-    39.97,
-    42.93
+    39.61,
+    42.57
    ],
    [
-    43.19,
-    47.48
+    42.74,
+    47.03
    ],
    [
-    47.74,
-    53.7
+    47.2,
+    53.16
    ],
    [
-    53.96,
-    58.19
+    53.33,
+    57.56
    ],
    [
-    58.45,
-    63.39
+    57.73,
+    62.67
    ],
    [
-    63.66,
-    68.14
+    62.84,
+    67.32
    ],
    [
-    68.16,
-    70.96
+    67.34,
+    70.15
    ],
    [
-    70.98,
-    76.42
+    70.17,
+    75.61
    ],
    [
-    76.68,
-    81.72
+    75.78,
+    80.82
    ],
    [
-    81.99,
-    85.41
+    80.99,
+    85.5
    ],
    [
     85.67,
@@ -340,23 +340,23 @@
     8.44
    ],
    [
-    8.55,
-    12.06
+    8.59,
+    12.09
    ],
    [
-    12.18,
-    16.56
+    12.24,
+    16.63
    ],
    [
-    16.68,
-    19.62
+    16.78,
+    19.72
    ],
    [
-    19.73,
-    24.48
+    19.87,
+    24.61
    ],
    [
-    24.6,
+    24.76,
     28.15
    ]
   ],
@@ -371,7 +371,7 @@
    ],
    [
     8.55,
-    12.0
+    11.94
    ]
   ],
   "story90": [
@@ -380,68 +380,68 @@
     4.85
    ],
    [
-    5.2,
-    9.88
+    5.15,
+    9.82
    ],
    [
-    10.23,
-    14.93
+    10.12,
+    14.82
    ],
    [
-    15.28,
-    21.39
+    15.12,
+    21.22
    ],
    [
-    21.41,
-    27.1
+    21.24,
+    26.93
    ],
    [
-    27.12,
-    32.35
+    26.95,
+    32.18
    ],
    [
-    32.69,
-    36.43
+    32.48,
+    36.21
    ],
    [
-    36.78,
-    40.89
+    36.51,
+    40.62
    ],
    [
-    41.24,
-    46.75
+    40.92,
+    46.43
    ],
    [
-    47.1,
-    53.0
+    46.72,
+    52.62
    ],
    [
-    53.35,
-    56.73
+    52.92,
+    56.3
    ],
    [
-    57.08,
-    62.51
+    56.59,
+    62.03
    ],
    [
-    62.86,
-    67.52
+    62.32,
+    66.98
    ],
    [
-    67.54,
-    70.45
+    67.0,
+    69.91
    ],
    [
-    70.47,
-    76.12
+    69.93,
+    75.58
    ],
    [
-    76.47,
-    80.73
+    75.88,
+    80.14
    ],
    [
-    81.08,
-    85.06
+    80.44,
+    85.12
    ],
    [
     85.41,
@@ -452,25 +452,25 @@
  "scenetimes": {
   "main90": [
    0.0,
-   5.13,
-   9.94,
-   26.63,
-   35.49,
-   42.79,
-   47.34,
-   53.56,
-   58.05,
-   63.26,
-   76.28,
-   81.59
+   5.04,
+   9.76,
+   26.36,
+   35.13,
+   42.34,
+   46.8,
+   52.93,
+   57.33,
+   62.44,
+   75.38,
+   80.59
   ],
   "tv30": [
    0.0,
-   8.15,
-   11.78,
-   16.28,
-   19.33,
-   24.2
+   8.19,
+   11.84,
+   16.38,
+   19.47,
+   24.36
   ],
   "caps15": [
    0.0,
@@ -479,32 +479,32 @@
   ],
   "story90": [
    0.0,
-   4.8,
-   9.83,
-   14.88,
-   32.29,
-   36.38,
-   40.84,
-   46.7,
-   52.95,
-   56.68,
-   62.46,
-   76.07,
-   80.68
+   4.75,
+   9.72,
+   14.72,
+   32.08,
+   36.11,
+   40.52,
+   46.32,
+   52.52,
+   56.19,
+   61.92,
+   75.48,
+   80.04
   ]
  },
  "sceneextra": {
   "main90": {
-   "logoAt": 3.53
+   "logoAt": 4.53
   },
   "tv30": {
-   "logoAt": 3.2
+   "logoAt": 3.04
   },
   "caps15": {
-   "logoAt": 3.1
+   "logoAt": 3.04
   },
   "story90": {
-   "logoAt": 4.18
+   "logoAt": 4.82
   }
  },
  "durs": {
@@ -521,12 +521,12 @@
    "Autorités contractantes, intégrez le contenu local dans la commande publique.",
    "Investisseurs, grandissez avec le Congo.",
    "Dès le 1er janvier 2027, informez-vous auprès de l’ARMP et de l’ARSP.",
-   "Le contenu local : ensemble, bâtissons l’avenir."
+   "Pour l’émergence de la classe moyenne, créons des champions locaux."
   ],
   "caps15": [
    "Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous.",
    "Entrée en vigueur : le 1er janvier 2027.",
-   "Le contenu local : ensemble, bâtissons l’avenir."
+   "Pour l’émergence de la classe moyenne, créons des champions locaux."
   ],
   "main90": [
    "Le Congo est riche de ses ressources, de ses talents et de ses entreprises.",
@@ -546,7 +546,7 @@
    "et du Développement des Petites et Moyennes Entreprises,",
    "la régulation du contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.",
    "Ensemble, construisons une économie plus forte, plus inclusive et plus compétitive.",
-   "Le contenu local : ensemble, bâtissons l’avenir.",
+   "Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.",
    "Un message de l’ARMP."
   ],
   "story90": [
@@ -566,7 +566,7 @@
    "et du Développement des Petites et Moyennes Entreprises,",
    "la régulation du contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.",
    "À l’image de Mputu, faisons grandir nos talents et nos entreprises.",
-   "Le contenu local : ensemble, bâtissons l’avenir.",
+   "Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.",
    "Un message de l’ARMP."
   ]
  },
@@ -682,7 +682,7 @@
     0,
     "st_coo",
     {
-     "pAt": 6.7,
+     "pAt": 6.71,
      "rAt": 7.97
     }
    ],
@@ -821,7 +821,7 @@
     "st_coo",
     {
      "pAt": 6.97,
-     "rAt": 8.28
+     "rAt": 8.29
     }
    ],
    [

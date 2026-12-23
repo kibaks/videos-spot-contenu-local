@@ -129,7 +129,7 @@ html,body{background:#000;overflow:hidden}
 .slogan1{font-family:Cinzel;font-weight:900;color:var(--blue);letter-spacing:.06em}
 .f169 .slogan1{font-size:96px}.f916 .slogan1{font-size:84px}.f11 .slogan1{font-size:66px}
 .slogan2{font-weight:600;color:var(--navy)}
-.f169 .slogan2{font-size:52px;margin-top:20px}.f916 .slogan2{font-size:52px;margin-top:20px;padding:0 60px}.f11 .slogan2{font-size:38px;margin-top:12px;padding:0 40px}
+.slogan2{line-height:1.3}.f169 .slogan2{font-size:48px;margin-top:24px}.f916 .slogan2{font-size:43px;margin-top:24px;padding:0 40px}.f11 .slogan2{font-size:35px;margin-top:16px;padding:0 30px}
 .slogan2 .r{color:var(--red)}
 .ribbon{height:10px;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold));border-radius:6px;transform-origin:center}
 .f169 .ribbon{width:620px;margin:34px 0}.f916 .ribbon{width:560px;margin:30px 0}.f11 .ribbon{width:420px;margin:20px 0}
@@ -186,7 +186,8 @@ html,body{background:#000;overflow:hidden}
 .lg-armp img.armps{height:100%;width:auto}.lg-armp img.armpm{height:64%;width:auto}
 /* logo officiel ARMP « République démocratique du Congo · Primature » : vecteurs extraits tels quels de la charte (papier en-tête) */
 .afull{display:block;width:var(--w)}.afull img{display:block;width:100%;height:auto}
-.f169 .endlogo .afull{--w:860px}.f916 .endlogo .afull{--w:800px}.f11 .endlogo .afull{--w:700px}
+.f169 .endlogo .afull{--w:1000px}.f916 .endlogo .afull{--w:900px}.f11 .endlogo .afull{--w:800px}
+.endlogo .afull img{width:100%!important}.end .ribbon{margin-left:auto!important;margin-right:auto!important;transform-origin:50% 50%!important}
 .f169 .half .afull{--w:560px}.f916 .half .afull{--w:560px}.f11 .half .afull{--w:430px}
 .lg-arsp img{height:100%;width:auto}
 .pat .pk{position:absolute;left:0;right:0;text-align:center;z-index:3}
@@ -783,7 +784,7 @@ SCENES.fin = (T)=>{
     const tl=T.logoAt!==undefined?T.logoAt:dur-7.4;
     wordsIn(w1, lt, .2, .035, .5, 30);
     rb.style.transform=`scaleX(${eo(pr(lt,.8,1.5))})`;
-    wordsIn(w2, lt, 1.1, .12, .5, 20);
+    wordsIn(w2, lt, .75, .05, .45, 20);
     // slogan moves up and fades when logo comes
     const m=eio(pr(lt,tl,tl+.8));
     sl.style.opacity=1-m; sl.style.transform=`translateY(${-m*120}px) scale(${1-m*.1})`;
@@ -826,7 +827,7 @@ const CUTS = {
   [59.6,65.2,'À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.'],
   [65.4,72.4,'Dans le secteur public, l’ARMP assure la régulation du contenu local ; dans le secteur privé, c’est l’ARSP.'],
   [72.6,77.8,'Ensemble, construisons une économie congolaise plus forte, plus inclusive et plus compétitive.'],
-  [78.0,82.4,'Le contenu local : ensemble, bâtissons l’avenir.'],
+  [78.0,82.4,'Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.'],
   [82.6,86.8,'Un message de l’Autorité de Régulation des Marchés Publics — ARMP.']
  ]},
  tv30:{dur:30, scenes:[
@@ -844,7 +845,7 @@ const CUTS = {
   [14.6,18.6,'Autorités contractantes, intégrez le contenu local dans la commande publique.'],
   [18.8,21.8,'Investisseurs, grandissez avec le Congo.'],
   [22.0,25.6,'Dès le 1er janvier 2027, informez-vous auprès de l’ARMP et de l’ARSP.'],
-  [25.8,29.6,'Le contenu local : ensemble, bâtissons l’avenir. Un message de l’ARMP.']
+  [25.8,29.6,'Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux. Un message de l’ARMP.']
  ]},
  story90:{dur:90, scenes:[['photo',0,'st1']], subs:[[0,1,'']]},
  caps15:{dur:15, scenes:[
@@ -854,7 +855,7 @@ const CUTS = {
  ], subs:[
   [0.3,6.8,'Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous : formalisez vos activités, développez vos compétences, renforcez votre compétitivité.'],
   [7.1,10.7,'Loi sur le contenu local : entrée en vigueur le 1er janvier 2027.'],
-  [11.0,14.7,'Le contenu local : ensemble, bâtissons l’avenir.']
+  [11.0,14.7,'Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.']
  ]}
 };
 

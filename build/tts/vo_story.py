@@ -17,7 +17,7 @@ TEXTS = [
  'À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.',
  'Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises, la régulation du contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.',
  'À l’image de Mputu, faisons grandir nos talents et nos entreprises.',
- 'Le contenu local : ensemble, bâtissons l’avenir.',
+ 'Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.',
  'Un message de l’ARMP.']
 # scènes : une par phrase (la dernière phrase = apparition du logo dans la scène finale)
 SCENES = [
@@ -48,7 +48,7 @@ TX = {
             'lead': 'La commande publique au service de l’économie nationale.'},
  'st_part': {'kicker': 'Entreprises nationales et étrangères', 'title': 'Des <span class="hl">partenariats durables</span>',
              'lead': 'Transfert de savoir-faire et création de valeur en RDC.'},
- 'st_end': {'s2': 'Ensemble, <span class="r">bâtissons</span> l’<span class="r">avenir</span>.'},
+ 'st_end': {'s2': 'Pour l’<span class="r">émergence</span> de la classe moyenne,<br>créons des <span class="r">champions locaux</span>.'},
  'st_fin': {'kicker': 'Ensemble', 'title': 'Faisons grandir nos <span class="hl">talents</span> et nos <span class="hl">entreprises</span>'},
 }
 CLONE = os.environ.get('VOIX_CLONE')  # dossier NN.wav de la voix clonée ; sinon synthèse Kokoro
