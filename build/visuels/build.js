@@ -10,5 +10,5 @@ const ids=process.argv.slice(3).length?process.argv.slice(3):Object.keys(D);
   const p0=await b.newPage(); p0.on('pageerror',e=>console.log(id,'ERR',e.message)); await p0.goto(u); await p0.waitForFunction('window.READY'); const [w,h]=await p0.evaluate('window.SIZE'); const er=await p0.evaluate('window.ERR'); if(er)console.log(id,'IMG',er); await p0.close();
   const W=mode==='apercu'?700:px; const c=await b.newContext({viewport:{width:Math.round(w),height:Math.round(h)},deviceScaleFactor:W/w}); const p=await c.newPage(); await p.goto(u); await p.waitForFunction('window.READY');
   const f=mode==='apercu'?`${OUT}/ap_${id}.jpg`:`${OUT}/${dir}/${id}.${dir==='reseaux'?'png':'jpg'}`; await p.locator('#sheet').screenshot(f.endsWith('jpg')?{path:f,type:'jpeg',quality:mode==='apercu'?85:92}:{path:f}); await c.close(); console.log(id,W);};
- for(let i=0;i<ids.length;i+=3) await Promise.all(ids.slice(i,i+3).map(one));
+ const LOT=+(process.env.LOT||3); for(let i=0;i<ids.length;i+=LOT) await Promise.all(ids.slice(i,i+LOT).map(one));
  await b.close();})();

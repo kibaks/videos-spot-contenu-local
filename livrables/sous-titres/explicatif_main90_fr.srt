@@ -1,63 +1,75 @@
 1
-00:00:00,750 --> 00:00:05,430
+00:00:00,750 --> 00:00:05,270
 Le Congo est riche de ses ressources, de ses talents et de ses entreprises.
 
 2
-00:00:05,960 --> 00:00:10,690
+00:00:05,530 --> 00:00:10,080
 Cette richesse doit devenir emplois, opportunités et prospérité pour notre nation.
 
 3
-00:00:11,220 --> 00:00:17,730
-C’est pourquoi, sous le haut patronage du Chef de l’État, Félix-Antoine Tshisekedi Tshilombo,
+00:00:10,340 --> 00:00:16,220
+Sous la vision de Son Excellence Monsieur le Président de la République, Chef de l’État,
 
 4
-00:00:17,750 --> 00:00:25,190
-la République démocratique du Congo s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.
+00:00:16,240 --> 00:00:21,710
+matérialisée par Son Excellence Madame la Première Ministre, Chef du Gouvernement,
 
 5
-00:00:25,720 --> 00:00:30,370
-Le contenu local, c’est promouvoir nos entreprises, valoriser nos compétences,
+00:00:21,730 --> 00:00:26,770
+la RDC s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.
 
 6
-00:00:30,390 --> 00:00:34,640
-produire localement, créer des emplois et transférer les technologies.
+00:00:27,030 --> 00:00:31,510
+Le contenu local, c’est promouvoir nos entreprises, valoriser nos compétences,
 
 7
-00:00:35,170 --> 00:00:38,750
-C’est aussi faire de la commande publique un moteur de développement.
+00:00:31,530 --> 00:00:35,630
+produire localement, créer des emplois et transférer les technologies.
 
 8
-00:00:39,280 --> 00:00:46,590
-Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous : formalisez-vous et renforcez votre compétitivité.
+00:00:35,890 --> 00:00:39,950
+Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous :
 
 9
-00:00:47,120 --> 00:00:51,560
-Autorités contractantes, intégrez le contenu local dans la commande publique.
+00:00:39,970 --> 00:00:42,930
+formalisez-vous et renforcez votre compétitivité.
 
 10
-00:00:52,090 --> 00:00:58,260
-Entreprises nationales et étrangères, respectez vos obligations et bâtissez des partenariats durables.
+00:00:43,190 --> 00:00:47,480
+Autorités contractantes, intégrez le contenu local dans la commande publique.
 
 11
-00:00:58,790 --> 00:01:03,180
-Investisseurs, investissez durablement et grandissez avec le Congo.
+00:00:47,740 --> 00:00:53,700
+Entreprises nationales et étrangères, respectez vos obligations et bâtissez des partenariats durables.
 
 12
-00:01:03,710 --> 00:01:08,830
-À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.
+00:00:53,960 --> 00:00:58,190
+Investisseurs, investissez durablement et grandissez avec le Congo.
 
 13
-00:01:09,360 --> 00:01:15,280
-L’ARMP régule le contenu local dans le secteur public ; l’ARSP, dans le secteur privé.
+00:00:58,450 --> 00:01:03,390
+À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.
 
 14
-00:01:15,810 --> 00:01:21,030
-Ensemble, construisons une économie plus forte, plus inclusive et plus compétitive.
+00:01:03,660 --> 00:01:08,140
+Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat
 
 15
-00:01:21,560 --> 00:01:25,080
-Le contenu local : ensemble, bâtissons l’avenir.
+00:01:08,160 --> 00:01:10,960
+et du Développement des Petites et Moyennes Entreprises,
 
 16
-00:01:25,610 --> 00:01:27,350
+00:01:10,980 --> 00:01:16,420
+la régulation du contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.
+
+17
+00:01:16,680 --> 00:01:21,720
+Ensemble, construisons une économie plus forte, plus inclusive et plus compétitive.
+
+18
+00:01:21,990 --> 00:01:25,410
+Le contenu local : ensemble, bâtissons l’avenir.
+
+19
+00:01:25,670 --> 00:01:27,350
 Un message de l’ARMP.

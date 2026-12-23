@@ -6,7 +6,7 @@ Sources de production des spots audiovisuels de sensibilisation à la **Loi n° 
 
 ## Vidéos finales
 
-Le spot « L’atelier de Mputu » (83 s, ouverture Gare centrale et immeuble Sozacom, scène « Sous le haut patronage du Chef de l'État » avec les logos officiels vectoriels, slogan « Ensemble, bâtissons l’avenir », voix d'homme clonée avec l'accord du titulaire (Chatterbox multilingue), musique traditionnelle) est prêt à diffuser dans `livrables/videos_histoire/` :
+Le spot « L’atelier de Mputu » (90 s, ouverture Gare centrale et immeuble Sozacom, scène « Sous la vision du Président de la République, Chef de l’État », puis scène « Sous la coordination technique » du Ministre de l’Entrepreneuriat et du Développement des PME qui présente l’ARMP et l’ARSP, slogan « Ensemble, bâtissons l’avenir », voix d'homme clonée avec l'accord du titulaire (Chatterbox multilingue), musique traditionnelle) est prêt à diffuser dans `livrables/videos_histoire/` :
 
 | Format | Fichier |
 |---|---|
@@ -14,7 +14,7 @@ Le spot « L’atelier de Mputu » (83 s, ouverture Gare centrale et immeuble So
 | 9:16 (Stories, TikTok, WhatsApp) | `ARMP_ContenuLocal_histoire_Mputu_9x16.mp4` |
 | 1:1 (Facebook, Instagram) | `ARMP_ContenuLocal_histoire_Mputu_1x1.mp4` |
 
-Les spots explicatifs (sans histoire, uniquement l'explication du contenu local), avec la même voix clonée, la scène du haut patronage (le Chef de l'État en grand, la Première Ministre en plus petit), le logo officiel ARMP « République démocratique du Congo · Primature » (vecteurs extraits de la charte ; logo blanc monochrome sur fonds foncés, couleur sur fonds clairs) et le slogan « Ensemble, bâtissons l’avenir », sont dans `livrables/videos_explicatifs/` :
+Les spots explicatifs (sans histoire, uniquement l'explication du contenu local), avec la même voix clonée, les mêmes scènes « vision » et « coordination technique », le logo officiel ARMP « République démocratique du Congo · Primature » (vecteurs extraits de la charte ; logo blanc monochrome sur fonds foncés, couleur sur fonds clairs) et le slogan « Ensemble, bâtissons l’avenir », sont dans `livrables/videos_explicatifs/` :
 
 | Durée | Fichiers (16x9, 9x16, 1x1) |
 |---|---|

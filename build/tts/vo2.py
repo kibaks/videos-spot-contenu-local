@@ -16,20 +16,19 @@ TEXTS = {
  'main90': [
   'Le Congo est riche de ses ressources, de ses talents et de ses entreprises.',
   'Cette richesse doit devenir emplois, opportunités et prospérité pour notre nation.',
-  'C’est pourquoi, sous le haut patronage du Chef de l’État, Félix-Antoine Tshisekedi Tshilombo, la République démocratique du Congo s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.',
+  'Sous la vision de Son Excellence Monsieur le Président de la République, Chef de l’État, matérialisée par Son Excellence Madame la Première Ministre, Chef du Gouvernement, la RDC s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.',
   'Le contenu local, c’est promouvoir nos entreprises, valoriser nos compétences, produire localement, créer des emplois et transférer les technologies.',
-  'C’est aussi faire de la commande publique un moteur de développement.',
   'Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous : formalisez-vous et renforcez votre compétitivité.',
   'Autorités contractantes, intégrez le contenu local dans la commande publique.',
   'Entreprises nationales et étrangères, respectez vos obligations et bâtissez des partenariats durables.',
   'Investisseurs, investissez durablement et grandissez avec le Congo.',
   'À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.',
-  'L’ARMP régule le contenu local dans le secteur public ; l’ARSP, dans le secteur privé.',
+  'Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises, la régulation du contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.',
   'Ensemble, construisons une économie plus forte, plus inclusive et plus compétitive.',
   'Le contenu local : ensemble, bâtissons l’avenir.',
   'Un message de l’ARMP.'],
  'tv30': [
-  'Sous le haut patronage du Chef de l’État, la Loi sur le contenu local : produire, employer et créer de la valeur au Congo.',
+  'Sous la vision du Président de la République, Chef de l’État, la République démocratique du Congo s’est dotée de la Loi sur le contenu local.',
   'Entrepreneurs congolais, saisissez les nouvelles opportunités.',
   'Autorités contractantes, intégrez le contenu local dans la commande publique.',
   'Investisseurs, grandissez avec le Congo.',
@@ -48,12 +47,12 @@ SCENELIST = {'tv30': [['patronage', 0, 'st_pat'], ['entrepreneurs', 0, 'tv_ent',
                       ['autorites', 0, 'tv_aut', {'first': .8, 'gap': .4}], ['investisseurs', 0, 'investisseurs'],
                       ['date', 0, 'tv_date'], ['fin', 0, 'fin', {}]]}
 
-# spot 90 s : la scène de la loi devient la scène « Sous le haut patronage du Chef de l'État » (logos officiels animés)
+# spot 90 s : la scène de la loi devient la scène « Sous la vision du Président de la République » (logos officiels animés)
 SCENELIST['main90'] = [['potentiel', 0, 'potentiel'], ['potentiel', 0, 'potentiel2'], ['patronage', 0, 'st_pat'],
-                       ['piliers', 0, 'piliers', {'first': .9, 'gap': 1.1}], ['commande', 0, 'commande'],
+                       ['piliers', 0, 'piliers', {'first': .9, 'gap': 1.1}],
                        ['entrepreneurs', 0, 'entrepreneurs', {'stepsAt': [2.7, 3.3, 3.9]}], ['autorites', 0, 'autorites', {'first': .9, 'gap': .45}],
                        ['partenariats', 0, 'partenariats'], ['investisseurs', 0, 'investisseurs'], ['date', 0, 'date'],
-                       ['regulateurs', 0, 'regulateurs', {'rAt': 2.8}], ['ensemble', 0, 'ensemble'], ['fin', 0, 'fin', {}]]
+                       ['coordination', 0, 'st_coo', {}], ['ensemble', 0, 'ensemble'], ['fin', 0, 'fin', {}]]
 
 SCENELIST['caps15'] = [['entrepreneurs', 0, 'cap_ent', {'stepsAt': [1.2, 1.55, 1.9]}], ['date', 0, 'cap_date'], ['fin', 0, 'fin', {}]]
 # durées en temps d'animation (× ANIM) : tout doit être affiché avant la fin de la phrase
@@ -144,6 +143,30 @@ def music(dur, cuts, logo, out):
     subprocess.run(['python3', os.path.join(B, 'music.py'), str(dur), json.dumps(cuts), str(logo), out + '.raw.wav'], check=True, cwd=B)
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', out + '.raw.wav', '-ar', str(SR), out], check=True); os.remove(out + '.raw.wav')
 
+def smooth(x, k):
+    # moyenne glissante centrée (identique à np.convolve(x, ones(k)/k, 'same'), mais en temps linéaire)
+    c = np.concatenate([[0.0], np.cumsum(np.pad(x.astype(np.float64), (k // 2, k - 1 - k // 2)))])
+    return ((c[k:] - c[:-k]) / k).astype(np.float32)
+
+BREAKS = ['République, Chef de l’État, ', 'Première Ministre, Chef du Gouvernement, ', 'Ministre de l’Entrepreneuriat ', 'Petites et Moyennes Entreprises, ']
+def split_subs(texts, times, mx=118):
+    # sous-titres trop longs : coupés aux virgules en répliques de 2 lignes au plus, minutage au prorata du texte
+    subs, st = [], []
+    def cut(txt, a, b):
+        c = [i for i, ch in enumerate(txt) if ch in ',:' and 0.2 < i / len(txt) < 0.85]
+        if len(txt) <= mx or not c: subs.append(txt); st.append([round(a, 2), round(b, 2)]); return
+        i = min(c, key=lambda i: abs(i - len(txt) / 2)); m = a + (b - a) * (i + 1) / len(txt)
+        cut(txt[:i + 1], a, m - 0.02); cut(txt[i + 1:].strip(), m, b)
+    for t, (a, b) in zip(texts, times):   # coupes imposées d'abord (phrases protocolaires), puis automatiques
+        cc = sorted(t.index(k) + len(k) for k in BREAKS if k in t); p = [0] + cc + [len(t)]
+        for i, j in zip(p, p[1:]): cut(t[i:j].strip(), a + (b - a) * i / len(t), a + (b - a) * j / len(t) - (0.02 if j < len(t) else 0))
+    return subs, st
+
+# instants (s, dans la prise) où la voix dit « à l'ARMP » et « à l'ARSP » : déclenchent les deux cartes
+CUES = dict(armp=9.66, arsp=11.5)
+def cue_extra(start, sc_start, anim=ANIM, speed=1.0):
+    return {'pAt': round((start + CUES['armp'] / speed - 0.35 - sc_start) / anim, 2), 'rAt': round((start + CUES['arsp'] / speed - 0.35 - sc_start) / anim, 2)}
+
 if __name__ == '__main__':
     import sys
     ONLY = sys.argv[1:] or ['main90', 'tv30', 'caps15']
@@ -159,9 +182,11 @@ if __name__ == '__main__':
         times = [[round(s - 0.05, 2), round(s + len(y) / SR + 0.35, 2)] for s, y in zip(starts, segs)]
         for j in range(len(times) - 1): times[j][1] = min(times[j][1], times[j + 1][0] - 0.02)
         times[-1][1] = min(times[-1][1], dur - 0.2)
-        nsc = CUTS[cut][1]; sc = [0.0] + [round(starts[j] - 0.45, 2) for j in range(1, nsc)]
+        nsc = len(SCENELIST.get(cut, [])) or CUTS[cut][1]; sc = [0.0] + [round(starts[j] - 0.45, 2) for j in range(1, nsc)]
         extra = {}
-        if cut == 'main90': extra['logoAt'] = round(starts[13] - sc[-1] - 0.6, 2)
+        for j, S in enumerate(SCENELIST.get(cut, [])):
+            if S[0] == 'coordination': S[3].update(cue_extra(starts[j], sc[j], speed=ls if CLONE else 1.0))
+        if cut == 'main90': extra['logoAt'] = round(starts[-1] - sc[-1] - 0.6, 2)
         else: extra['logoAt'] = round(max(1.6, end - 0.4 - sc[-1]), 2)
         logo_abs = sc[-1] + extra['logoAt'] + 0.4
         mpath = os.path.join(HERE, f'musique_{cut}.wav'); music(dur, sc[1:], round(logo_abs, 2), mpath)
@@ -170,22 +195,15 @@ if __name__ == '__main__':
         n = min(len(v), len(m)); v = v[:n]; m = m[:n]
         act = np.zeros(n, np.float32)
         for a, b in times: act[int(max(0, a - 0.25) * SR):int(min(n / SR, b + 0.15) * SR)] = 1
-        kk = int(0.4 * SR); act = np.convolve(act, np.ones(kk) / kk, 'same')
+        kk = int(0.4 * SR); act = smooth(act, kk)
         g = 1 - act * (1 - 10 ** (-13 / 20))
         mix = m * g[:, None] * 0.85 + v[:, None] * 1.0
         sf.write(os.path.join(HERE, f'mix2_{cut}.wav'), mix, SR)
-        # sous-titres trop longs (> 2 lignes) : coupés en deux répliques à la virgule la plus proche du milieu
-        subs, stimes = [], []
-        for (a, b), txt in zip(times, TEXTS[cut]):
-            cuts = [i for i, ch in enumerate(txt) if ch == ',' and 0.3 < i / len(txt) < 0.7]
-            if len(txt) > 125 and cuts:
-                i = min(cuts, key=lambda i: abs(i - len(txt) / 2)); m = round(a + (b - a) * (i + 1) / len(txt), 2)
-                subs += [txt[:i + 1], txt[i + 1:].strip()]; stimes += [[a, m - 0.02], [m, b]]
-            else: subs.append(txt); stimes.append([a, b])
+        subs, stimes = split_subs(TEXTS[cut], times)   # sous-titres longs découpés
         SUBS[cut] = subs
         R['subtimes'][cut] = stimes; R['scenetimes'][cut] = sc; R['sceneextra'][cut] = extra; R['durs'][cut] = dur
         words = sum(len(t.split()) for t in TEXTS[cut]); speech = sum(len(y) for y in segs) / SR
         print(f'{cut}: durée {dur}s, voix finit à {end:.1f}s, échelle {ls}, {words} mots, débit {words / speech * 60:.0f} mots/min')
         print('   scènes', sc, extra)
-    fr.update(R); fr['scenelist'] = dict(fr.get('scenelist', {}), **SCENELIST); fr['subs_vo'] = dict(fr.get('subs_vo', {}), **{k: SUBS[k] for k in ONLY}); fr['anim'] = ANIM
+    fr.update(R); fr['scenelist'] = dict(fr.get('scenelist', {}), **{k: SCENELIST[k] for k in ONLY if k in SCENELIST}); fr['subs_vo'] = dict(fr.get('subs_vo', {}), **{k: SUBS[k] for k in ONLY}); fr['anim'] = ANIM
     json.dump(fr, open(FRP, 'w', encoding='utf8'), ensure_ascii=False, indent=1)

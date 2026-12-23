@@ -206,13 +206,17 @@
    "s2": "Ensemble, <span class=\"r\">bâtissons</span> l’<span class=\"r\">avenir</span>."
   },
   "st_pat": {
-   "kicker": "Sous le haut patronage du Chef de l’État",
+   "kicker": "Sous la vision du Président de la République, Chef de l’État",
    "l1": "Loi n° 26/018 du 30 juin 2026",
    "l2": "sur le contenu local",
    "n1": "Félix-Antoine TSHISEKEDI TSHILOMBO",
    "r1": "Président de la République, Chef de l’État",
    "n2": "Judith SUMINWA TULUKA",
-   "r2": "Première Ministre, Cheffe du Gouvernement"
+   "r2": "Première Ministre, Chef du Gouvernement"
+  },
+  "st_coo": {
+   "kicker": "Sous la coordination technique",
+   "title": "Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises"
   }
  },
  "subs": {
@@ -251,93 +255,109 @@
   "main90": [
    [
     0.75,
-    5.43
+    5.27
    ],
    [
-    5.96,
-    10.69
+    5.53,
+    10.08
    ],
    [
-    11.22,
-    17.73
+    10.34,
+    16.22
    ],
    [
-    17.75,
-    25.19
+    16.24,
+    21.71
    ],
    [
-    25.72,
-    30.37
+    21.73,
+    26.77
    ],
    [
-    30.39,
-    34.64
+    27.03,
+    31.51
    ],
    [
-    35.17,
-    38.75
+    31.53,
+    35.63
    ],
    [
-    39.28,
-    46.59
+    35.89,
+    39.95
    ],
    [
-    47.12,
-    51.56
+    39.97,
+    42.93
    ],
    [
-    52.09,
-    58.26
+    43.19,
+    47.48
    ],
    [
-    58.79,
-    63.18
+    47.74,
+    53.7
    ],
    [
-    63.71,
-    68.83
+    53.96,
+    58.19
    ],
    [
-    69.36,
-    75.28
+    58.45,
+    63.39
    ],
    [
-    75.81,
-    81.03
+    63.66,
+    68.14
    ],
    [
-    81.56,
-    85.08
+    68.16,
+    70.96
    ],
    [
-    85.61,
+    70.98,
+    76.42
+   ],
+   [
+    76.68,
+    81.72
+   ],
+   [
+    81.99,
+    85.41
+   ],
+   [
+    85.67,
     87.35
    ]
   ],
   "tv30": [
    [
     0.45,
-    7.67
+    3.94
    ],
    [
-    7.9,
-    11.4
+    3.96,
+    8.44
    ],
    [
-    11.63,
-    16.02
+    8.55,
+    12.06
    ],
    [
-    16.25,
-    19.18
+    12.18,
+    16.56
    ],
    [
-    19.41,
-    24.16
+    16.68,
+    19.62
    ],
    [
-    24.39,
-    27.94
+    19.73,
+    24.48
+   ],
+   [
+    24.6,
+    28.15
    ]
   ],
   "caps15": [
@@ -360,82 +380,97 @@
     4.85
    ],
    [
-    5.5,
-    10.18
+    5.2,
+    9.88
    ],
    [
-    10.83,
-    15.53
+    10.23,
+    14.93
    ],
    [
-    16.18,
-    27.06
+    15.28,
+    21.39
    ],
    [
-    27.71,
-    31.44
+    21.41,
+    27.1
    ],
    [
-    32.09,
-    36.2
+    27.12,
+    32.35
    ],
    [
-    36.85,
-    42.36
+    32.69,
+    36.43
    ],
    [
-    43.01,
-    48.91
+    36.78,
+    40.89
    ],
    [
-    49.56,
-    52.94
+    41.24,
+    46.75
    ],
    [
-    53.59,
-    59.02
+    47.1,
+    53.0
    ],
    [
-    59.67,
-    64.93
+    53.35,
+    56.73
    ],
    [
-    65.58,
-    69.85
+    57.08,
+    62.51
    ],
    [
-    70.5,
-    74.48
+    62.86,
+    67.52
    ],
    [
-    75.13,
-    76.87
+    67.54,
+    70.45
+   ],
+   [
+    70.47,
+    76.12
+   ],
+   [
+    76.47,
+    80.73
+   ],
+   [
+    81.08,
+    85.06
+   ],
+   [
+    85.41,
+    87.15
    ]
   ]
  },
  "scenetimes": {
   "main90": [
    0.0,
-   5.56,
-   10.82,
-   25.32,
-   34.77,
-   38.88,
-   46.72,
-   51.69,
-   58.39,
-   63.31,
-   68.96,
-   75.41,
-   81.16
+   5.13,
+   9.94,
+   26.63,
+   35.49,
+   42.79,
+   47.34,
+   53.56,
+   58.05,
+   63.26,
+   76.28,
+   81.59
   ],
   "tv30": [
    0.0,
-   7.5,
-   11.23,
-   15.85,
-   19.01,
-   23.99
+   8.15,
+   11.78,
+   16.28,
+   19.33,
+   24.2
   ],
   "caps15": [
    0.0,
@@ -444,23 +479,23 @@
   ],
   "story90": [
    0.0,
-   5.1,
-   10.43,
-   15.78,
-   27.31,
-   31.69,
-   36.45,
-   42.61,
-   49.16,
-   53.19,
-   59.27,
-   65.18,
-   70.1
+   4.8,
+   9.83,
+   14.88,
+   32.29,
+   36.38,
+   40.84,
+   46.7,
+   52.95,
+   56.68,
+   62.46,
+   76.07,
+   80.68
   ]
  },
  "sceneextra": {
   "main90": {
-   "logoAt": 3.9
+   "logoAt": 3.53
   },
   "tv30": {
    "logoAt": 3.2
@@ -469,18 +504,19 @@
    "logoAt": 3.1
   },
   "story90": {
-   "logoAt": 4.48
+   "logoAt": 4.18
   }
  },
  "durs": {
   "main90": 90,
   "tv30": 30,
   "caps15": 15,
-  "story90": 83
+  "story90": 90
  },
  "subs_vo": {
   "tv30": [
-   "Sous le haut patronage du Chef de l’État, la Loi sur le contenu local : produire, employer et créer de la valeur au Congo.",
+   "Sous la vision du Président de la République, Chef de l’État,",
+   "la République démocratique du Congo s’est dotée de la Loi sur le contenu local.",
    "Entrepreneurs congolais, saisissez les nouvelles opportunités.",
    "Autorités contractantes, intégrez le contenu local dans la commande publique.",
    "Investisseurs, grandissez avec le Congo.",
@@ -495,17 +531,20 @@
   "main90": [
    "Le Congo est riche de ses ressources, de ses talents et de ses entreprises.",
    "Cette richesse doit devenir emplois, opportunités et prospérité pour notre nation.",
-   "C’est pourquoi, sous le haut patronage du Chef de l’État, Félix-Antoine Tshisekedi Tshilombo,",
-   "la République démocratique du Congo s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.",
+   "Sous la vision de Son Excellence Monsieur le Président de la République, Chef de l’État,",
+   "matérialisée par Son Excellence Madame la Première Ministre, Chef du Gouvernement,",
+   "la RDC s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.",
    "Le contenu local, c’est promouvoir nos entreprises, valoriser nos compétences,",
    "produire localement, créer des emplois et transférer les technologies.",
-   "C’est aussi faire de la commande publique un moteur de développement.",
-   "Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous : formalisez-vous et renforcez votre compétitivité.",
+   "Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous :",
+   "formalisez-vous et renforcez votre compétitivité.",
    "Autorités contractantes, intégrez le contenu local dans la commande publique.",
    "Entreprises nationales et étrangères, respectez vos obligations et bâtissez des partenariats durables.",
    "Investisseurs, investissez durablement et grandissez avec le Congo.",
    "À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.",
-   "L’ARMP régule le contenu local dans le secteur public ; l’ARSP, dans le secteur privé.",
+   "Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat",
+   "et du Développement des Petites et Moyennes Entreprises,",
+   "la régulation du contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.",
    "Ensemble, construisons une économie plus forte, plus inclusive et plus compétitive.",
    "Le contenu local : ensemble, bâtissons l’avenir.",
    "Un message de l’ARMP."
@@ -514,14 +553,18 @@
    "À Kinshasa, comme partout au Congo, des talents se lèvent chaque matin.",
    "Voici Mputu. Avec ses apprentis, elle fabrique des pupitres dans son atelier.",
    "Son rêve : grandir, créer des emplois et équiper les écoles du pays.",
-   "Sous le haut patronage du Chef de l’État, Félix-Antoine Tshisekedi Tshilombo, la Loi n° 26/018 du 30 juin 2026 sur le contenu local a été promulguée.",
+   "Sous la vision de Son Excellence Monsieur le Président de la République, Chef de l’État,",
+   "matérialisée par Son Excellence Madame la Première Ministre, Chef du Gouvernement,",
+   "la RDC s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.",
    "Avec cette loi, le rêve de Mputu devient possible.",
    "L’atelier de Mputu se formalise pour saisir les nouvelles opportunités.",
    "Car désormais, les autorités contractantes intègrent le contenu local dans la commande publique.",
    "Entreprises nationales et étrangères bâtissent des partenariats durables et partagent leur savoir-faire.",
    "Investir au Congo, c’est aussi grandir avec le Congo.",
    "À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.",
-   "L’ARMP régule le contenu local dans le secteur public ; l’ARSP, dans le secteur privé.",
+   "Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat",
+   "et du Développement des Petites et Moyennes Entreprises,",
+   "la régulation du contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.",
    "À l’image de Mputu, faisons grandir nos talents et nos entreprises.",
    "Le contenu local : ensemble, bâtissons l’avenir.",
    "Un message de l’ARMP."
@@ -599,11 +642,6 @@
     }
    ],
    [
-    "commande",
-    0,
-    "commande"
-   ],
-   [
     "entrepreneurs",
     0,
     "entrepreneurs",
@@ -640,11 +678,12 @@
     "date"
    ],
    [
-    "regulateurs",
+    "coordination",
     0,
-    "regulateurs",
+    "st_coo",
     {
-     "rAt": 2.8
+     "pAt": 6.7,
+     "rAt": 7.97
     }
    ],
    [
@@ -777,11 +816,12 @@
     "date"
    ],
    [
-    "regulateurs",
+    "coordination",
     0,
-    "regulateurs",
+    "st_coo",
     {
-     "rAt": 2.6
+     "pAt": 6.97,
+     "rAt": 8.28
     }
    ],
    [

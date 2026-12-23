@@ -16,7 +16,7 @@ recadrées en 16:9, agrandies (Real-ESRGAN) puis animées (Wan2.2, image vers vi
 - Scènes de Grâce, de l'atelier, de la radio et de la classe : images Canva IA et clips Wan2.2 (texte ou image vers vidéo).
 - Aucune personne réelle n'est représentée.
 
-## Logos et portraits officiels (scène « Sous le haut patronage du Chef de l'État »)
+## Logos et portraits officiels (scènes « vision » et « coordination technique »)
 
 | Élément | Source | Traitement |
 |---|---|---|
@@ -28,6 +28,7 @@ recadrées en 16:9, agrandies (Real-ESRGAN) puis animées (Wan2.2, image vers vi
 | Logo ARMP blanc monochrome (pastille sur fonds foncés) | charte graphique ARMP, page « Application sur les autres fonds », fond bleu | vecteurs extraits tels quels ; version couleur réservée aux fonds clairs, conformément à la charte |
 | ARSP | logo officiel publié sur arsp.cd | vectorisé (SVG) |
 | Portraits du Chef de l'État et de la Première Ministre | fichiers fournis par l'ARMP | recadrés, non retouchés, non animés par IA |
+| Portrait du Ministre de l'Entrepreneuriat et du Développement des PME | fichier fourni par l'ARMP | recadré, non retouché, non animé par IA |
 
 Police Roboto Condensed : licence SIL Open Font License (Google Fonts).
 

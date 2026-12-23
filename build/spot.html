@@ -247,6 +247,25 @@ html,body{background:#000;overflow:hidden}
 .f169 .half .lgwrap{margin:40px 0 24px}.f169 .half.l .lg{--h:190px}.f169 .half.r .lgwrap{padding:26px 34px}.f169 .half.r .lg{--h:170px}
 .f916 .half .lgwrap{margin:26px 0 14px}.f916 .half.l .lg{--h:170px}.f916 .half.r .lgwrap{padding:22px 30px}.f916 .half.r .lg{--h:160px}
 .f11 .half .lgwrap{margin:12px 0 8px}.f11 .half.l .lg{--h:104px}.f11 .half.r .lgwrap{padding:12px 18px}.f11 .half.r .lg{--h:92px}
+/* bandeau à deux logos (Présidence, Primature) */
+.f916 .pat .pstrip{height:170px;top:1300px}.f11 .pat .pstrip{height:136px;top:716px}.f11 .pat .pk{font-size:21px;letter-spacing:.06em}
+/* ===== Scène « coordination technique » : Ministre, puis ARMP / ARSP ===== */
+.coo .cm{position:absolute;display:flex}.coo .cph{position:relative;flex:none;overflow:hidden;background:linear-gradient(160deg,#dfe9f7,#a9c0e2);border:4px solid var(--gold2);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.coo .cph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 92%}
+.coo .ct{color:#fff}.coo .ct b{display:block;font-weight:700;line-height:1.22}.coo .ck{color:var(--gold2);font-family:Cinzel;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.3}
+.coo .cl{display:inline-flex;background:#fff;border-radius:14px;box-shadow:0 12px 34px rgba(0,0,0,.28)}
+.coo .cc{position:absolute;background:#fff;border-radius:22px;box-shadow:0 22px 60px rgba(0,0,0,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--navy)}
+.coo .cs{font-family:Cinzel;font-weight:700;color:var(--gold);letter-spacing:.05em;text-transform:uppercase}.coo .cc .cx{color:#44577a}
+.coo .afull{margin:0 auto}
+.f169 .coo .cm{left:110px;top:120px;width:1700px;gap:56px;align-items:center}.f169 .coo .cph{width:330px;height:380px;border-radius:20px}
+.f169 .coo .ck{font-size:27px;margin-bottom:12px}.f169 .coo .ct b{font-size:42px}.f169 .coo .cl{padding:14px 24px;margin-top:24px}.f169 .coo .cl .lg{--h:92px}
+.f169 .coo .cc{top:548px;height:330px;width:820px}.f169 .coo .c1{left:110px}.f169 .coo .c2{right:110px}.f169 .coo .cs{font-size:27px}.f169 .coo .cx{font-size:21px;margin:4px 0 20px}.f169 .coo .afull{--w:350px}.f169 .coo .cc .lg{--h:150px}
+.f916 .coo .cm{left:60px;right:60px;top:170px;flex-direction:column;align-items:center;text-align:center;gap:24px}.f916 .coo .cph{width:350px;height:400px;border-radius:22px}
+.f916 .coo .ck{font-size:30px;margin-bottom:10px}.f916 .coo .ct b{font-size:40px}.f916 .coo .cl{padding:14px 24px;margin-top:22px}.f916 .coo .cl .lg{--h:96px}
+.f916 .coo .cc{left:60px;right:60px;height:276px}.f916 .coo .c1{top:1010px}.f916 .coo .c2{top:1306px;height:216px}.f916 .coo .cs{font-size:28px}.f916 .coo .cx{font-size:22px;margin:2px 0 12px}.f916 .coo .afull{--w:310px}.f916 .coo .cc .lg{--h:108px}
+.f11 .coo .cm{left:50px;right:50px;top:96px;gap:34px;align-items:center}.f11 .coo .cph{width:240px;height:280px;border-radius:16px;border-width:3px}
+.f11 .coo .ck{font-size:19px;margin-bottom:8px}.f11 .coo .ct b{font-size:28px}.f11 .coo .cl{padding:10px 16px;margin-top:16px;border-radius:10px}.f11 .coo .cl .lg{--h:66px}
+.f11 .coo .cc{top:412px;height:430px;width:480px;border-radius:16px}.f11 .coo .c1{left:50px}.f11 .coo .c2{right:50px}.f11 .coo .cs{font-size:20px}.f11 .coo .cx{font-size:15.5px;margin:4px 0 26px}.f11 .coo .afull{--w:350px}.f11 .coo .cc .lg{--h:140px}
 </style>
 </head>
 <body>
@@ -628,6 +647,7 @@ const OFF=ASSET+'officiel/';
 const ebk=x=>{const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
 function sealHTML(kind){return `<div class="seal" data-k="${kind}"><img class="ring" src="${OFF}${kind}_anneau.svg"><img class="emb" src="${OFF}${kind}_armoiries.svg"></div>`}
 function logoHTML(k){
+  if(k==='presidence') return `<div class="lg lg-gov">${sealHTML('presidence')}<div class="tri"><i></i><i></i><i></i></div><div class="gtx" style="font-size:calc(var(--h)*.29);font-weight:700;line-height:1.1">PRÉSIDENCE<br>DE LA RÉPUBLIQUE</div></div>`;
   if(k==='primature') return `<div class="lg lg-gov">${sealHTML('gouvernement')}<div class="tri"><i></i><i></i><i></i></div><div class="gtx big">LA PRIMATURE</div></div>`;
   if(k==='ministere') return `<div class="lg lg-gov">${sealHTML('gouvernement')}<div class="tri"><i></i><i></i><i></i></div><div class="gtx">MINISTÈRE DE L’ENTREPRENEURIAT<br>ET DÉVELOPPEMENT DES PETITES ET<br>MOYENNES ENTREPRISES</div></div>`;
   if(k==='armp') return `<div class="lg lg-armp"><img class="armps" src="${OFF}armp_sceau.svg"><img class="armpm" src="${OFF}armp_mot.svg"></div>`;
@@ -656,13 +676,13 @@ function relPos(e, root){let x=0,y=0;while(e&&e!==root){x+=e.offsetLeft;y+=e.off
 /* Scène : sous le haut patronage du Chef de l'État */
 SCENES.patronage = (T)=>{
   const n=el(`<section class="scene bg-blue pat">
-    <div class="pk kicker">${T.kicker||'Sous le haut patronage du Chef de l’État'}</div>
+    <div class="pk kicker">${T.kicker||''}</div>
     <div class="pmain">
       <figure class="pc pres"><div class="ph"><img src="${OFF}president.jpg"></div><figcaption><b>${T.n1||''}</b><span>${T.r1||''}</span></figcaption></figure>
       <div class="pctr">${sealHTML('presidence')}<div class="plaw"><div class="pl1">${T.l1||''}</div><div class="pl2">${T.l2||''}</div></div></div>
       <figure class="pc pm"><div class="ph"><img src="${OFF}premiere_ministre.jpg"></div><figcaption><b>${T.n2||''}</b><span>${T.r2||''}</span></figcaption></figure>
     </div>
-    <div class="pstrip">${['primature','ministere','armp','arsp'].map(k=>`<div class="pcell">${logoHTML(k)}</div>`).join('')}</div>
+    <div class="pstrip">${['presidence','primature'].map(k=>`<div class="pcell">${logoHTML(k)}</div>`).join('')}</div>
     <div class="glow"></div><div class="bigseal">${sealHTML('presidence')}</div>
   </section>`);
   const wm=bgWM(n,'#ffffff');
@@ -690,6 +710,23 @@ SCENES.patronage = (T)=>{
     const sp=eio(pr(lt,2.7,3.2)); strip.style.transform=`scaleX(${.04+.96*sp})`; strip.style.opacity=pr(lt,2.7,2.85);
     cells.forEach((c,i)=>popLogo(c, lt, 3.05+i*.24));
     strip.style.setProperty('--sh', `${eio(pr(lt,4.4,5.4))*560}%`);
+  }};
+};
+
+/* Scène : coordination technique du Ministre, puis régulation ARMP / ARSP (apparitions calées sur la voix : pAt, rAt) */
+SCENES.coordination = (T)=>{
+  const n=el(`<section class="scene bg-blue coo"><div class="cm"><div class="cph"><img src="${OFF}ministre.jpg"></div><div class="ct"><div class="ck">${T.kicker||''}</div><b>${T.title||''}</b><div class="cl">${logoHTML('ministere')}</div></div></div>
+    <div class="cc c1"><div class="cs">${L.ui.reg.pub}</div><div class="cx">${L.ui.reg.pubScope}</div>${logoHTML('armpfull')}</div>
+    <div class="cc c2"><div class="cs">${L.ui.reg.priv}</div><div class="cx">${L.ui.reg.privScope}</div>${logoHTML('arsp')}</div></section>`);
+  const wm=bgWM(n,'#ffffff'), cm=n.querySelector('.cm'), ph=n.querySelector('.cph'), ck=n.querySelector('.ck'), b=n.querySelector('.ct b'), cl2=n.querySelector('.cl'), lg=cl2.querySelector('.lg'), cs=[n.querySelector('.c1'),n.querySelector('.c2')];
+  const dy=VT?210:SQ?190:200;
+  return {node:n, update(lt){
+    const at=[T.pAt||5,T.rAt||6.2], m=eio(pr(lt,at[0]-.9,at[0]-.1));      // le Ministre ouvre au centre, puis remonte pour laisser place aux régulateurs
+    cm.style.transform=`translateY(${(1-m)*dy}px)`;
+    const p=eo(pr(lt,.35,1.1)); ph.style.opacity=p; ph.style.clipPath=`inset(${(1-p)*100}% 0 0 0)`;
+    fadeUp(ck, lt, .7, .6, 18); fadeUp(b, lt, .95, .6, 22); fadeUp(cl2, lt, 1.6, .6, 22); popLogo(lg, lt, 1.75);
+    cs.forEach((c,i)=>{const q=pr(lt,at[i],at[i]+.65); c.style.opacity=pr(lt,at[i],at[i]+.25); c.style.transform=`translateY(${(1-eo(q))*60}px) scale(${.92+.08*ebk(q)})`;});
+    wm.style.transform=`translateX(${lt*5}px)`;
   }};
 };
 
@@ -878,7 +915,7 @@ function seek(t){
   else subsEl.style.opacity=0;
   // overlays hidden on end card and regulator split
   const cur=[...LIST].reverse().find(s=>t>=s.start);
-  const hideBug = cur && (cur.node.querySelector('.end')||cur.node.querySelector('.split')||cur.node.classList.contains('pat')) || LIST.some(x=>x.node.classList.contains('pat') && t>=x.start && t<x.end+.7*ANIM);  // pastille masquée tant que le titre du patronage est visible
+  const hideBug = cur && (cur.node.querySelector('.end')||cur.node.querySelector('.split')||cur.node.classList.contains('pat')||cur.node.classList.contains('coo')) || LIST.some(x=>x.node.classList.contains('pat') && t>=x.start && t<x.end+.7*ANIM);  // pastille masquée tant que le titre du patronage est visible
   const showP=pr(t,1.0,1.6)*(hideBug?0:1);
   bug.classList.toggle('light', !!(cur && cur.node.classList.contains('bg-white')));
   bug.style.opacity=showP; tag.style.opacity=showP;

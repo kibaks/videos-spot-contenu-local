@@ -8,14 +8,14 @@ TEXTS = [
  'À Kinshasa, comme partout au Congo, des talents se lèvent chaque matin.',
  'Voici Mputu. Avec ses apprentis, elle fabrique des pupitres dans son atelier.',
  'Son rêve : grandir, créer des emplois et équiper les écoles du pays.',
- 'Sous le haut patronage du Chef de l’État, Félix-Antoine Tshisekedi Tshilombo, la Loi n° 26/018 du 30 juin 2026 sur le contenu local a été promulguée.',
+ 'Sous la vision de Son Excellence Monsieur le Président de la République, Chef de l’État, matérialisée par Son Excellence Madame la Première Ministre, Chef du Gouvernement, la RDC s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.',
  'Avec cette loi, le rêve de Mputu devient possible.',
  'L’atelier de Mputu se formalise pour saisir les nouvelles opportunités.',
  'Car désormais, les autorités contractantes intègrent le contenu local dans la commande publique.',
  'Entreprises nationales et étrangères bâtissent des partenariats durables et partagent leur savoir-faire.',
  'Investir au Congo, c’est aussi grandir avec le Congo.',
  'À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.',
- 'L’ARMP régule le contenu local dans le secteur public ; l’ARSP, dans le secteur privé.',
+ 'Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises, la régulation du contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.',
  'À l’image de Mputu, faisons grandir nos talents et nos entreprises.',
  'Le contenu local : ensemble, bâtissons l’avenir.',
  'Un message de l’ARMP.']
@@ -31,16 +31,17 @@ SCENES = [
  ['partenariats', 0, 'st_part'],
  ['investisseurs', 0, 'investisseurs'],
  ['date', 0, 'date'],
- ['regulateurs', 0, 'regulateurs', {'rAt': 2.6}],
+ ['coordination', 0, 'st_coo', {}],
  ['photo', 0, 'st_fin', {'img': IMG + 's06_ecole.png', 'clip': 'story/frames/s06_ecole', 'fade': True, 'fx': 50, 'kb': [1.02, 1.14, 0, 0, 0, -2]}],
  ['fin', 0, 'st_end', {}]]
 TX = {
  'st1': {'kicker': 'Kinshasa · République démocratique du Congo', 'title': 'Des talents qui se lèvent chaque matin'},
  'st2': {'kicker': 'Mputu, menuisière', 'title': 'Un atelier, des apprentis, des pupitres'},
  'st3': {'kicker': 'Son ambition', 'title': 'Créer des emplois et <span class="hl">équiper les écoles</span>'},
- 'st_pat': {'kicker': 'Sous le haut patronage du Chef de l’État', 'l1': 'Loi n° 26/018 du 30 juin 2026', 'l2': 'sur le contenu local',
+ 'st_pat': {'kicker': 'Sous la vision du Président de la République, Chef de l’État', 'l1': 'Loi n° 26/018 du 30 juin 2026', 'l2': 'sur le contenu local',
             'n1': 'Félix-Antoine TSHISEKEDI TSHILOMBO', 'r1': 'Président de la République, Chef de l’État',
-            'n2': 'Judith SUMINWA TULUKA', 'r2': 'Première Ministre, Cheffe du Gouvernement'},
+            'n2': 'Judith SUMINWA TULUKA', 'r2': 'Première Ministre, Chef du Gouvernement'},
+ 'st_coo': {'kicker': 'Sous la coordination technique', 'title': 'Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises'},
  'st4': {'kicker': 'Loi n° 26/018 du 30 juin 2026', 'title': 'Le <span class="hl">contenu local</span>, une chance pour Mputu'},
  'st5': {'kicker': 'Entrepreneurs congolais', 'title': 'Se formaliser pour <span class="hl">saisir les opportunités</span>'},
  'st_cmd': {'kicker': 'Commande publique', 'title': 'Les autorités contractantes intègrent le <span class="hl">contenu local</span>',
@@ -66,8 +67,9 @@ if __name__ == '__main__':
                 segs.append(np.interp(np.arange(0, len(x), r / SR), np.arange(len(x)), x).astype(np.float32))
         else:
             segs = [tts(speakable(t), ls) for t in TEXTS]
-        starts = []; t = CFG['lead']
-        for y in segs: starts.append(t); t += len(y) / SR + CFG['pause']
+        starts = []; t = CFG['lead']; pause = CFG['pause']
+        if CLONE: pause = min(pause, (DUR - CFG['lead'] - CFG['tail'] - sum(len(y) for y in segs) / SR) / (len(segs) - 1))   # reste sous 90 s
+        for y in segs: starts.append(t); t += len(y) / SR + pause
         end = starts[-1] + len(segs[-1]) / SR
         if end <= DUR - CFG['tail']: break
     DUR = min(90, int(np.ceil(end + 5.5)))
@@ -83,9 +85,12 @@ if __name__ == '__main__':
     logoAt = round(starts[-1] - sc[-1] - 0.6, 2)
     fr = json.load(open(FRP, encoding='utf8'))
     for k in ['subtimes', 'scenetimes', 'sceneextra', 'durs', 'subs_vo', 'scenelist']: fr.setdefault(k, {})
-    fr['subtimes']['story90'] = times; fr['scenetimes']['story90'] = sc
+    for j, S in enumerate(SCENES):
+        if S[0] == 'coordination': S[3].update(vo2.cue_extra(starts[j], sc[j], fr.get('anim', 1.4)))
+    subs, stimes = vo2.split_subs(TEXTS, times)
+    fr['subtimes']['story90'] = stimes; fr['scenetimes']['story90'] = sc
     fr['sceneextra']['story90'] = {'logoAt': logoAt}; fr['durs']['story90'] = DUR
-    fr['subs_vo']['story90'] = TEXTS; fr['scenelist']['story90'] = SCENES
+    fr['subs_vo']['story90'] = subs; fr['scenelist']['story90'] = SCENES
     fr['tx'].update(TX)
     json.dump(fr, open(FRP, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
     # musique traditionnelle + mixage
@@ -96,7 +101,7 @@ if __name__ == '__main__':
     n = min(len(m), len(v)); m = m[:n]; v = v[:n]
     act = np.zeros(n, np.float32)
     for a, b in times: act[int(max(0, a - 0.25) * SR):int(min(n / SR, b + 0.1) * SR)] = 1
-    k = int(0.4 * SR); act = np.convolve(act, np.ones(k) / k, 'same'); g = 1 - act * (1 - 10 ** (-10 / 20))
+    k = int(0.4 * SR); act = vo2.smooth(act, k); g = 1 - act * (1 - 10 ** (-10 / 20))
     sf.write(os.path.join(HERE, 'mix_story90.wav'), m * g[:, None] * 0.75 + v[:, None], SR)
     words = sum(len(t.split()) for t in TEXTS); speech = sum(len(y) for y in segs) / SR
     print(f'échelle {ls}, voix finit à {end:.1f}s, {words} mots, {words / speech * 60:.0f} mots/min')
