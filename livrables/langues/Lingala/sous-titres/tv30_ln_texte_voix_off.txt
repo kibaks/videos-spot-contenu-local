@@ -1,29 +1,29 @@
 Lingala — PROJET DE TRADUCTION À FAIRE VALIDER PAR UN TRADUCTEUR NATIF
 
-[00:00:00,400 → 00:00:06,300]
-FR : Le contenu local, c’est produire localement, employer localement et créer davantage de valeur en RDC.
-LN : Contenu local ezali kobimisa biloko awa, kopesa misala awa mpe kobakisa bozwi na RDC.
+[00:00:00,450 → 00:00:03,700]
+FR : Sous la vision du Président de la République, Chef de l’État,
+LN : Na makanisi ya Président de la République, Chef de l’État,
 
-[00:00:06,600 → 00:00:10,300]
-FR : C’est l’ambition de la Loi n° 26/018 du 30 juin 2026.
-LN : Yango nde mposa ya Mobeko n° 26/018 ya 30 sánzá ya motóbá 2026.
+[00:00:03,720 → 00:00:07,880]
+FR : la République démocratique du Congo s’est dotée de la Loi sur le Contenu local.
+LN : Republiki Demokratiki ya Kongo ezwi Mobeko na ntina na Contenu local.
 
-[00:00:10,600 → 00:00:14,400]
-FR : Entrepreneurs congolais, préparez-vous à saisir les nouvelles opportunités.
-LN : Bato ya mombongo ya Kongo, bomibongisa mpo na kozwa makoki ya sika.
+[00:00:07,920 → 00:00:11,200]
+FR : Entrepreneurs congolais, saisissez les nouvelles opportunités.
+LN : Bato ya mombongo ya Kongo, bozwa makoki ya sika.
 
-[00:00:14,600 → 00:00:18,600]
-FR : Autorités contractantes, intégrez le contenu local dans la commande publique.
-LN : Bakonzi oyo basombaka mpo na Leta, bokotisa contenu local na bosombi ya Leta.
+[00:00:11,230 → 00:00:15,340]
+FR : Autorités contractantes, intégrez le Contenu local dans la commande publique.
+LN : Bakonzi oyo basombaka mpo na Leta, bokotisa Contenu local na bosombi ya Leta.
 
-[00:00:18,800 → 00:00:21,800]
-FR : Investisseurs, grandissez avec le Congo.
-LN : Bato oyo batiaka mbongo, bokola elongo na Kongo.
+[00:00:15,370 → 00:00:20,150]
+FR : Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.
+LN : Bato oyo batiaka mbongo, bosalisa bakompanyi ya mike mpe ya katikati ya Kongo na kokola.
 
-[00:00:22,000 → 00:00:25,600]
-FR : Dès le 1er janvier 2027, informez-vous auprès de l’ARMP et de l’ARSP.
-LN : Kobanda 1 sánzá ya yambo 2027, bosenga sango epai ya ARMP mpe ARSP.
+[00:00:20,180 → 00:00:24,950]
+FR : Dès le 30 décembre 2026, informez-vous auprès de l’ARMP et de l’ARSP.
+LN : Kobanda 30 sánzá ya zomi na mibale 2026, bosenga sango epai ya ARMP mpe ARSP.
 
-[00:00:25,800 → 00:00:29,600]
-FR : Le contenu local : nos talents, nos entreprises, notre avenir. Un message de l’ARMP.
-LN : Contenu local: mayele na biso, bakompanyi na biso, mikolo ekoya na biso. Liteya ya ARMP.
+[00:00:24,980 → 00:00:28,150]
+FR : Pour l’émergence de la classe moyenne, créons des champions locaux.
+LN : Mpo ete classe moyenne ekola, tokela bachampions ya mboka.

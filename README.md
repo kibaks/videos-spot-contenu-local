@@ -36,7 +36,7 @@ Les spots explicatifs (sans histoire, uniquement l'explication du Contenu local)
 PDF : fond perdu de 5 mm sur chaque bord (à l'échelle du fichier), sans traits de coupe, couleurs RVB. Échelles : affiches 1/1, roll-up 1/2, sucette 1/3, panneaux, banderole et fond de scène 1/10.
 Régénération : serveur `python3 -m http.server 8765` à la racine, puis dans `build/visuels/` : `node build.js png`, `node build.js pdf`, `python3 mockups.py <décor> <visuel> <sortie>`, `python3 planche.py`.
 
-Sous-titres : `livrables/sous-titres/histoire_mputu_fr.srt` et `explicatif_<durée>_fr.srt`. Les noms propres (Mputu, Tshisekedi Tshilombo, ARMP « larèmpé », ARSP) sont contrôlés phrase par phrase par transcription automatique.
+Sous-titres : `livrables/sous-titres/histoire_mputu_fr.srt` et `explicatif_<durée>_fr.srt`. Les autres fichiers de ce dossier (`main90_fr…`, `tv30_fr…`, `caps15_fr…`) correspondent à d'anciennes voix remplacées et portent l'ancienne date : ne pas les utiliser. Les noms propres (Mputu, Tshisekedi Tshilombo, ARMP « larèmpé », ARSP) sont contrôlés phrase par phrase par transcription automatique.
 
 ## Contenu du dépôt
 
@@ -44,11 +44,11 @@ Sous-titres : `livrables/sous-titres/histoire_mputu_fr.srt` et `explicatif_<dur�
 |---|---|
 | `build/spot.html` | Moteur d'animation (HTML/SVG piloté image par image) : toutes les scènes, les montages et les trois formats |
 | `build/render.js` | Rendu image par image avec Chromium (Playwright) puis encodage ffmpeg |
-| `build/i18n/` | Textes par langue (`fr`, `ln`, `sw`, `lu`, `kg`), temps de voix et montages ; `xlsx_io.py` exporte/réimporte le tableau de validation des traductions |
+| `build/i18n/` | Textes par langue (`fr`, `ln`, `sw`, `lu`, `kg`), temps de voix et montages ; `maj_langues.py` aligne les quatre langues nationales sur le français ; `xlsx_io.py` exporte/réimporte le tableau de validation des traductions |
 | `build/tts/` | Voix off de synthèse : `vo2.py` (spots 90/30/15 s), `vo_story.py` (histoire de Mputu), dictionnaire de prononciation dans `speakable()` |
 | `build/music*.py` | Musiques originales générées : institutionnelle, rythmée (rumba), traditionnelle (likembe, ngoma) |
 | `build/story/img/`, `build/story/clips/` | Photos IA de l'histoire (Canva) et clips animés (Wan2.2 TI2V-5B, Hugging Face Jobs) |
-| `build/dossier/` | Générateur du dossier de production PDF |
+| `build/dossier/` | Générateur du dossier de production PDF : `python3 gen.py && node sb.js` |
 | `assets/` | Logo ARMP détouré (depuis la charte) et carte vectorielle de la RDC |
 | `livrables/` | Dossier de production PDF, sous-titres `.srt`, textes de voix off, tableau de validation des traductions, kit d'animation Wan2.2 |
 

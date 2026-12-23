@@ -15,7 +15,7 @@
    "YA KONGO",
    "NSIKU N° 26/018",
    "ya 30 ngonda ya sambanu 2026",
-   "sambu na contenu local"
+   "sambu na Contenu local"
   ],
   "pil": [
    "Bakompani ya Kongo",
@@ -46,8 +46,10 @@
    "label": "Kimvwama ke salama na RDC"
   },
   "cal": {
-   "month": "NGONDA YA NTETE",
-   "ord": ""
+   "month": "KUMI NA ZOLE",
+   "day": "30",
+   "ord": "",
+   "year": "2026"
   },
   "reg": {
    "pub": "Kitini ya Leta",
@@ -59,8 +61,10 @@
   },
   "fin": {
    "s1": "Contenu local",
-   "s2": "<span class=\"r\">mayele</span> na beto, <span class=\"r\">bakompani</span> na beto, <span class=\"r\">bilumbu ke kwiza</span> na beto.",
-   "msg": "Nsangu ya Autorité de Régulation des Marchés Publics"
+   "s2": "Sambu <span class=\"r\">classe moyenne</span> kukula,<br>beto basisa <span class=\"r\">bachampions ya nsi</span>.",
+   "msg": "Nsangu ya Autorité de Régulation des Marchés Publics",
+   "site": "armp-rdc.cd",
+   "contact": "armpdg@armp-rdc.cd · +243 891 350 000<span>Immeuble Crown Tower, 4<sup style=\"font-size:.6em\">e</sup> niveau · Kinshasa-Gombe</span>"
   },
   "draft": "Version de travail — traduction à valider"
  },
@@ -75,7 +79,7 @@
   },
   "loi": {
    "kicker": "Nsoba ya nene",
-   "title": "Nsiku N° 26/018 ya 30 ngonda ya sambanu 2026 sambu na <span class=\"hl\">contenu local</span>",
+   "title": "Nsiku N° 26/018 ya 30 ngonda ya sambanu 2026 sambu na <span class=\"hl\">Contenu local</span>",
    "lead": "Kusala bima awa, kupesa bisalu awa mpi kuyikisa kimvwama na RDC."
   },
   "piliers": {
@@ -98,7 +102,7 @@
   },
   "autorites": {
    "kicker": "Bamfumu yina ke sumbaka sambu na Leta",
-   "title": "Beno kotisa mambu ya <span class=\"hl\">contenu local</span> na kusumba ya Leta"
+   "title": "Beno kotisa mambu ya <span class=\"hl\">Contenu local</span> na kusumba ya Leta"
   },
   "partenariats": {
    "kicker": "Bakompani ya nsi mpi ya bansi ya nkaka",
@@ -107,11 +111,11 @@
   },
   "investisseurs": {
    "kicker": "Bantu ke tulaka mbongo",
-   "title": "Kutula mbongo na Kongo, kele mpi <span class=\"hl\">kukula ti Kongo</span>."
+   "title": "Beno sadisa <span class=\"hl\">PME ya Kongo</span> na kukula."
   },
   "date": {
    "kicker": "Nsiku ke yantika kusala",
-   "title": "Banda <span class=\"hl\">1 ngonda ya ntete 2027</span>",
+   "title": "Banda <span class=\"hl\">30 ngonda ya kumi na zole 2026</span>",
    "lead": "Beto kudibongisa sambu nsoba yai kukuma kieleka."
   },
   "ensemble": {
@@ -147,11 +151,11 @@
   },
   "tv_aut": {
    "kicker": "Bamfumu yina ke sumbaka sambu na Leta",
-   "title": "Beno kotisa <span class=\"hl\">contenu local</span> na kusumba ya Leta"
+   "title": "Beno kotisa <span class=\"hl\">Contenu local</span> na kusumba ya Leta"
   },
   "tv_date": {
    "kicker": "Nsiku ke yantika kusala",
-   "title": "Banda <span class=\"hl\">1 ngonda ya ntete 2027</span>",
+   "title": "Banda <span class=\"hl\">30 ngonda ya kumi na zole 2026</span>",
    "lead": "Beno zaba mambu na ARMP (kitini ya Leta) mpi na ARSP (kitini ya bakompani ya bantu)."
   },
   "cap_ent": {
@@ -164,41 +168,388 @@
    ]
   },
   "cap_date": {
-   "kicker": "Nsiku N° 26/018 sambu na contenu local",
-   "title": "Ke yantika kusala <span class=\"hl\">1 ngonda ya ntete 2027</span>",
+   "kicker": "Nsiku N° 26/018 sambu na Contenu local",
+   "title": "Ke yantika kusala <span class=\"hl\">30 ngonda ya kumi na zole 2026</span>",
    "lead": "Beno zaba mambu mpi beno kudibongisa sambu na kulemfuka na mikumba na beno."
+  },
+  "st_pat": {
+   "kicker": "Na lukanu ya Président de la République, Chef de l’État",
+   "l1": "Nsiku N° 26/018",
+   "l2": "ya 30 ngonda ya sambanu 2026<br>sambu na Contenu local",
+   "n1": "Félix-Antoine TSHISEKEDI TSHILOMBO",
+   "r1": "Président de la République, Chef de l’État",
+   "n2": "Judith SUMINWA TULUKA",
+   "r2": "Première Ministre, Chef du Gouvernement"
+  },
+  "st_coo": {
+   "kicker": "Na lutwadisu ya tekiniki",
+   "title": "Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises"
   }
  },
  "subs": {
   "main90": [
-   "Kongo kele nsi ya kimvwama: bima ya ntoto, mayele, ngolo ya bana na yandi mpi bakompani na yandi.",
-   "Kansi kimvwama yai fwete kukuma mingi bisalu, mabaku mpi luzingu ya mbote sambu na nsi na beto.",
-   "Sambu na yina, Repubilika Demokratiki ya Kongo me baka Nsiku N° 26/018 ya 30 ngonda ya sambanu 2026 sambu na contenu local.",
-   "Contenu local kele kutombula bakompani ya Kongo, kupesa ntalu na mayele ya bana ya nsi, kukumisa ngolo bima yina ke salama awa, kusala bisalu mpi kusadisa kupesa mayele ya teknoloji.",
-   "Kele mpi kukumisa kusumba ya Leta ngolo ya kieleka sambu na kukula ya mambu ya mbongo.",
-   "Ba-entrepreneurs ya Kongo, mabaku ya mpa me kangukila beno. Beno kotisa bisalu na beno na nsiku, beno yikisa mayele na beno mpi beno kumisa ngolo na beno na zandu.",
-   "Bamfumu yina ke sumbaka sambu na Leta, beno kotisa mambu ya contenu local na kusumba ya Leta.",
+   "Kongo kele nsi ya kimvwama: bima ya ntoto, mayele mpi bakompani na yandi.",
+   "Kimvwama yai fwete kukuma bisalu, mabaku mpi luzingu ya mbote sambu na nsi na beto.",
+   "Na lukanu ya Son Excellence Monsieur le Président de la République, Chef de l’État,",
+   "yina Son Excellence Madame la Première Ministre, Chef du Gouvernement, ke lungisa,",
+   "RDC me baka Nsiku N° 26/018 ya 30 ngonda ya sambanu 2026 sambu na Contenu local.",
+   "Contenu local kele kutombula bakompani na beto, kupesa ntalu na mayele na beto,",
+   "kusala bima awa, kubasisa bisalu mpi kupesa mayele ya teknoloji.",
+   "Ba-entrepreneurs ya Kongo, mabaku ya mpa me kangukila beno:",
+   "beno kotisa bisalu na beno na nsiku mpi beno kumisa ngolo na beno na zandu.",
+   "Bamfumu yina ke sumbaka sambu na Leta, beno kotisa Contenu local na kusumba ya Leta.",
    "Bakompani ya nsi mpi ya bansi ya nkaka, beno lemfuka na mikumba na beno mpi beno sala kuwakana ya ntangu mingi.",
-   "Bantu ke tulaka mbongo, contenu local kele lubokelo ya kutula mbongo sambu na ntangu mingi mpi kukula ti Kongo.",
-   "Banda 1 ngonda ya ntete 2027, beto kudibongisa sambu nsoba yai kukuma kieleka.",
-   "Na kitini ya Leta, ARMP ke tambusa contenu local; na kitini ya bakompani ya bantu, kele ARSP.",
-   "Kintwadi, beto tunga mambu ya mbongo ya Kongo ya ngolo mingi, sambu na bantu yonso mpi ya kununga na zandu.",
-   "Contenu local: mayele na beto, bakompani na beto, bilumbu ke kwiza na beto.",
-   "Nsangu ya Autorité de Régulation des Marchés Publics — ARMP."
+   "Bantu ke tulaka mbongo, beno sadisa bakompani ya fioti mpi ya kati-kati ya Kongo na kukula.",
+   "Banda 30 ngonda ya kumi na zole 2026, beto kudibongisa sambu nsoba yai kukuma kieleka.",
+   "Na lutwadisu ya tekiniki ya Son Excellence Monsieur le Ministre de l’Entrepreneuriat",
+   "et du Développement des Petites et Moyennes Entreprises,",
+   "kutambusa Contenu local me pesama na ARMP na kitini ya Leta, mpi na ARSP na kitini ya bakompani ya bantu.",
+   "Kintwadi, beto tunga mambu ya mbongo ya ngolo mingi, sambu na bantu yonso mpi ya kununga na zandu.",
+   "Contenu local: sambu classe moyenne kukula, beto basisa bachampions ya nsi.",
+   "Nsangu ya ARMP."
   ],
   "tv30": [
-   "Contenu local kele kusala bima awa, kupesa bisalu awa mpi kuyikisa kimvwama na RDC.",
-   "Yina kele lukanu ya Nsiku N° 26/018 ya 30 ngonda ya sambanu 2026.",
-   "Ba-entrepreneurs ya Kongo, beno kudibongisa sambu na kubaka mabaku ya mpa.",
-   "Bamfumu yina ke sumbaka sambu na Leta, beno kotisa contenu local na kusumba ya Leta.",
-   "Bantu ke tulaka mbongo, beno kula ti Kongo.",
-   "Banda 1 ngonda ya ntete 2027, beno zaba mambu na ARMP mpi na ARSP.",
-   "Contenu local: mayele na beto, bakompani na beto, bilumbu ke kwiza na beto. Nsangu ya ARMP."
+   "Na lukanu ya Président de la République, Chef de l’État,",
+   "Repubilika Demokratiki ya Kongo me baka Nsiku sambu na Contenu local.",
+   "Ba-entrepreneurs ya Kongo, beno baka mabaku ya mpa.",
+   "Bamfumu yina ke sumbaka sambu na Leta, beno kotisa Contenu local na kusumba ya Leta.",
+   "Bantu ke tulaka mbongo, beno sadisa bakompani ya fioti mpi ya kati-kati ya Kongo na kukula.",
+   "Banda 30 ngonda ya kumi na zole 2026, beno zaba mambu na ARMP mpi na ARSP.",
+   "Sambu classe moyenne kukula, beto basisa bachampions ya nsi."
   ],
   "caps15": [
-   "Ba-entrepreneurs ya Kongo, mabaku ya mpa me kangukila beno: beno kotisa bisalu na nsiku, beno yikisa mayele, beno kumisa ngolo na beno.",
-   "Nsiku sambu na contenu local: ke yantika kusala 1 ngonda ya ntete 2027.",
-   "Contenu local: mayele na beto, bakompani na beto, bilumbu ke kwiza na beto."
+   "Ba-entrepreneurs ya Kongo, mabaku ya mpa me kangukila beno.",
+   "Nsiku ke yantika kusala: 30 ngonda ya kumi na zole 2026.",
+   "Sambu classe moyenne kukula, beto basisa bachampions ya nsi."
+  ]
+ },
+ "durs": {
+  "main90": 90,
+  "tv30": 30,
+  "caps15": 15
+ },
+ "scenelist": {
+  "main90": [
+   [
+    "potentiel",
+    0,
+    "potentiel"
+   ],
+   [
+    "potentiel",
+    0,
+    "potentiel2"
+   ],
+   [
+    "patronage",
+    0,
+    "st_pat",
+    {
+     "pmAt": 3.3,
+     "lawAt": 7.0
+    }
+   ],
+   [
+    "piliers",
+    0,
+    "piliers",
+    {
+     "first": 0.9,
+     "gap": 1.1
+    }
+   ],
+   [
+    "entrepreneurs",
+    0,
+    "entrepreneurs",
+    {
+     "stepsAt": [
+      2.7,
+      3.3,
+      3.9
+     ]
+    }
+   ],
+   [
+    "autorites",
+    0,
+    "autorites",
+    {
+     "first": 0.9,
+     "gap": 0.45
+    }
+   ],
+   [
+    "partenariats",
+    0,
+    "partenariats"
+   ],
+   [
+    "investisseurs",
+    0,
+    "investisseurs"
+   ],
+   [
+    "date",
+    0,
+    "date"
+   ],
+   [
+    "coordination",
+    0,
+    "st_coo",
+    {
+     "pAt": 6.71,
+     "rAt": 7.97
+    }
+   ],
+   [
+    "ensemble",
+    0,
+    "ensemble"
+   ],
+   [
+    "fin",
+    0,
+    "fin",
+    {}
+   ]
+  ],
+  "tv30": [
+   [
+    "patronage",
+    0,
+    "st_pat",
+    {
+     "lawAt": 2.6
+    }
+   ],
+   [
+    "entrepreneurs",
+    0,
+    "tv_ent",
+    {
+     "stepsAt": [
+      0.9,
+      1.2,
+      1.5
+     ]
+    }
+   ],
+   [
+    "autorites",
+    0,
+    "tv_aut",
+    {
+     "first": 0.8,
+     "gap": 0.4
+    }
+   ],
+   [
+    "investisseurs",
+    0,
+    "investisseurs"
+   ],
+   [
+    "date",
+    0,
+    "tv_date"
+   ],
+   [
+    "fin",
+    0,
+    "fin",
+    {}
+   ]
+  ],
+  "caps15": [
+   [
+    "entrepreneurs",
+    0,
+    "cap_ent",
+    {
+     "stepsAt": [
+      1.2,
+      1.55,
+      1.9
+     ]
+    }
+   ],
+   [
+    "date",
+    0,
+    "cap_date"
+   ],
+   [
+    "fin",
+    0,
+    "fin",
+    {}
+   ]
+  ]
+ },
+ "scenetimes": {
+  "main90": [
+   0.0,
+   4.92,
+   9.53,
+   26.01,
+   34.66,
+   41.75,
+   46.1,
+   52.12,
+   57.12,
+   62.79,
+   75.61,
+   80.71
+  ],
+  "tv30": [
+   0.0,
+   7.52,
+   10.83,
+   14.97,
+   19.78,
+   24.58
+  ],
+  "caps15": [
+   0.0,
+   4.2,
+   8.28
+  ]
+ },
+ "sceneextra": {
+  "main90": {
+   "logoAt": 4.41
+  },
+  "tv30": {
+   "logoAt": 2.82
+  },
+  "caps15": {
+   "logoAt": 3.04
+  }
+ },
+ "subtimes": {
+  "main90": [
+   [
+    0.75,
+    5.27
+   ],
+   [
+    5.32,
+    9.87
+   ],
+   [
+    9.93,
+    15.8
+   ],
+   [
+    15.82,
+    21.3
+   ],
+   [
+    21.32,
+    26.35
+   ],
+   [
+    26.41,
+    30.89
+   ],
+   [
+    30.91,
+    35.01
+   ],
+   [
+    35.06,
+    39.12
+   ],
+   [
+    39.14,
+    42.1
+   ],
+   [
+    42.15,
+    46.45
+   ],
+   [
+    46.5,
+    52.46
+   ],
+   [
+    52.52,
+    57.47
+   ],
+   [
+    57.52,
+    63.14
+   ],
+   [
+    63.19,
+    67.67
+   ],
+   [
+    67.69,
+    70.5
+   ],
+   [
+    70.52,
+    75.96
+   ],
+   [
+    76.01,
+    81.05
+   ],
+   [
+    81.11,
+    85.61
+   ],
+   [
+    85.67,
+    87.35
+   ]
+  ],
+  "tv30": [
+   [
+    0.45,
+    3.7
+   ],
+   [
+    3.72,
+    7.88
+   ],
+   [
+    7.92,
+    11.2
+   ],
+   [
+    11.23,
+    15.34
+   ],
+   [
+    15.37,
+    20.15
+   ],
+   [
+    20.18,
+    24.95
+   ],
+   [
+    24.98,
+    28.15
+   ]
+  ],
+  "caps15": [
+   [
+    0.35,
+    4.3
+   ],
+   [
+    4.6,
+    8.38
+   ],
+   [
+    8.68,
+    12.07
+   ]
   ]
  }
 }

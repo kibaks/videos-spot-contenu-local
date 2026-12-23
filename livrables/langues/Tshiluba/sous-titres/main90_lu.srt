@@ -1,55 +1,75 @@
 1
-00:00:00,500 --> 00:00:06,200
-Kongo udi ne bupeta bua bintu bia mu buloba, bua meji, bua bukole bua bana bende ne bua bakompanyi bende.
+00:00:00,750 --> 00:00:05,270
+Kongo udi ne bupeta bua bintu bia mu buloba, bua meji ne bua bakompanyi bende.
 
 2
-00:00:06,400 --> 00:00:12,600
-Kadi bupeta ebu budi ne bua kukudimuka bikole mu midimu, mu mpunga ne mu diakalenga bua ditunga dietu.
+00:00:05,320 --> 00:00:09,870
+Bupeta ebu budi ne bua kulua midimu, mpunga ne diakalenga bua ditunga dietu.
 
 3
-00:00:12,800 --> 00:00:19,600
-Bua bualu ebu, Republiki Demokratiki wa Kongo mmuangate Mukenji N° 26/018 wa 30 ngondo wa isambombo 2026 bua contenu local.
+00:00:09,930 --> 00:00:15,800
+Bilondeshile meji a Son Excellence Monsieur le Président de la République, Chef de l’État,
 
 4
-00:00:19,800 --> 00:00:28,600
-Contenu local ndi kubandisha bakompanyi ba Kongo, kunemeka meji a bena ditunga, kukankamija bintu bidi bienzeka muaba eu, kufuka midimu ne kuambuluisha bua kupetesha meji a teknoloji.
+00:00:15,820 --> 00:00:21,300
+adi Son Excellence Madame la Première Ministre, Chef du Gouvernement, ukumbaja,
 
 5
-00:00:28,800 --> 00:00:33,400
-Ndi kabidi kuenza bua kusumba kua Mbulamatadi kulue bukole bulelela bua kuya kumpala kua makuta a ditunga.
+00:00:21,320 --> 00:00:26,350
+RDC mmuangate Mukenji N° 26/018 wa 30 ngondo wa isambombo 2026 bua Contenu local.
 
 6
-00:00:33,600 --> 00:00:42,000
-Ba-entrepreneurs ba Kongo, mpunga mipiamipia idi bua nuenu. Enzayi midimu yenu mu mikenji, vudijayi meji enu ne koleshayi bukole buenu mu tshisalu.
+00:00:26,410 --> 00:00:30,890
+Contenu local ndi kubandisha bakompanyi betu, kunemeka meji etu,
 
 7
-00:00:42,200 --> 00:00:47,200
-Bakokeshi badi basumba bua Mbulamatadi, bueleshayi bidi contenu local ulomba mu kusumba kua Mbulamatadi.
+00:00:30,910 --> 00:00:35,010
+kuenza bintu muaba eu, kufuka midimu ne kupetesha meji a teknoloji.
 
 8
-00:00:47,400 --> 00:00:52,600
-Bakompanyi ba mu ditunga ne ba ku matunga makuabu, nemekayi mikenji ne enzayi diumvuangana dia matuku a bungi.
+00:00:35,060 --> 00:00:39,120
+Ba-entrepreneurs ba Kongo, mpunga mipiamipia idi bua nuenu:
 
 9
-00:00:52,800 --> 00:00:59,400
-Bena kuteka makuta, contenu local ndibikila dia kuteka makuta bua matuku a bungi ne kukola pamue ne Kongo.
+00:00:39,140 --> 00:00:42,100
+enzayi midimu yenu mu mikenji ne koleshayi bukole buenu mu tshisalu.
 
 10
-00:00:59,600 --> 00:01:05,200
-Kubangila ku 1 ngondo wa kumpala 2027, tudilongolole bua dishintuluka edi dikale dia bulelela.
+00:00:42,150 --> 00:00:46,450
+Bakokeshi badi basumba bua Mbulamatadi, bueleshayi Contenu local mu kusumba kua Mbulamatadi.
 
 11
-00:01:05,400 --> 00:01:12,400
-Mu tshitupa tsha Mbulamatadi, ARMP ke udi ulombola contenu local; mu tshitupa tsha bakompanyi ba bantu, ndi ARSP.
+00:00:46,500 --> 00:00:52,460
+Bakompanyi ba mu ditunga ne ba ku matunga makuabu, nemekayi mikenji ne enzayi diumvuangana dia matuku a bungi.
 
 12
-00:01:12,600 --> 00:01:17,800
-Pamue, tuibake makuta a Kongo a bukole bupite, bua bantu bonso ne bua kutshimuna mu tshisalu.
+00:00:52,520 --> 00:00:57,470
+Bena kuteka makuta, ambuluishayi bakompanyi bakese ne ba munkatshi ba Kongo bua bakole.
 
 13
-00:01:18,000 --> 00:01:22,400
-Contenu local: meji etu, bakompanyi betu, matuku atshilualua etu.
+00:00:57,520 --> 00:01:03,140
+Kubangila ku 30 ngondo wa dikumi ne ibidi 2026, tudilongolole bua dishintuluka edi dikale dia bulelela.
 
 14
-00:01:22,600 --> 00:01:26,800
-Muyuki wa Autorité de Régulation des Marchés Publics — ARMP.
+00:01:03,190 --> 00:01:07,670
+Ku bulombodi bua tekiniki bua Son Excellence Monsieur le Ministre de l’Entrepreneuriat
+
+15
+00:01:07,690 --> 00:01:10,500
+et du Développement des Petites et Moyennes Entreprises,
+
+16
+00:01:10,520 --> 00:01:15,960
+bulombodi bua Contenu local mbupesha ARMP mu tshitupa tsha Mbulamatadi, ne ARSP mu tshitupa tsha bakompanyi ba bantu.
+
+17
+00:01:16,010 --> 00:01:21,050
+Pamue, tuibake makuta a ditunga a bukole bupite, bua bantu bonso ne bua kutshimuna mu tshisalu.
+
+18
+00:01:21,110 --> 00:01:25,610
+Contenu local: bua classe moyenne ikole, tufuke bachampions ba mu ditunga.
+
+19
+00:01:25,670 --> 00:01:27,350
+Muyuki wa ARMP.

@@ -1,55 +1,75 @@
 1
-00:00:00,500 --> 00:00:06,200
-Kongo kele nsi ya kimvwama: bima ya ntoto, mayele, ngolo ya bana na yandi mpi bakompani na yandi.
+00:00:00,750 --> 00:00:05,270
+Kongo kele nsi ya kimvwama: bima ya ntoto, mayele mpi bakompani na yandi.
 
 2
-00:00:06,400 --> 00:00:12,600
-Kansi kimvwama yai fwete kukuma mingi bisalu, mabaku mpi luzingu ya mbote sambu na nsi na beto.
+00:00:05,320 --> 00:00:09,870
+Kimvwama yai fwete kukuma bisalu, mabaku mpi luzingu ya mbote sambu na nsi na beto.
 
 3
-00:00:12,800 --> 00:00:19,600
-Sambu na yina, Repubilika Demokratiki ya Kongo me baka Nsiku N° 26/018 ya 30 ngonda ya sambanu 2026 sambu na contenu local.
+00:00:09,930 --> 00:00:15,800
+Na lukanu ya Son Excellence Monsieur le Président de la République, Chef de l’État,
 
 4
-00:00:19,800 --> 00:00:28,600
-Contenu local kele kutombula bakompani ya Kongo, kupesa ntalu na mayele ya bana ya nsi, kukumisa ngolo bima yina ke salama awa, kusala bisalu mpi kusadisa kupesa mayele ya teknoloji.
+00:00:15,820 --> 00:00:21,300
+yina Son Excellence Madame la Première Ministre, Chef du Gouvernement, ke lungisa,
 
 5
-00:00:28,800 --> 00:00:33,400
-Kele mpi kukumisa kusumba ya Leta ngolo ya kieleka sambu na kukula ya mambu ya mbongo.
+00:00:21,320 --> 00:00:26,350
+RDC me baka Nsiku N° 26/018 ya 30 ngonda ya sambanu 2026 sambu na Contenu local.
 
 6
-00:00:33,600 --> 00:00:42,000
-Ba-entrepreneurs ya Kongo, mabaku ya mpa me kangukila beno. Beno kotisa bisalu na beno na nsiku, beno yikisa mayele na beno mpi beno kumisa ngolo na beno na zandu.
+00:00:26,410 --> 00:00:30,890
+Contenu local kele kutombula bakompani na beto, kupesa ntalu na mayele na beto,
 
 7
-00:00:42,200 --> 00:00:47,200
-Bamfumu yina ke sumbaka sambu na Leta, beno kotisa mambu ya contenu local na kusumba ya Leta.
+00:00:30,910 --> 00:00:35,010
+kusala bima awa, kubasisa bisalu mpi kupesa mayele ya teknoloji.
 
 8
-00:00:47,400 --> 00:00:52,600
-Bakompani ya nsi mpi ya bansi ya nkaka, beno lemfuka na mikumba na beno mpi beno sala kuwakana ya ntangu mingi.
+00:00:35,060 --> 00:00:39,120
+Ba-entrepreneurs ya Kongo, mabaku ya mpa me kangukila beno:
 
 9
-00:00:52,800 --> 00:00:59,400
-Bantu ke tulaka mbongo, contenu local kele lubokelo ya kutula mbongo sambu na ntangu mingi mpi kukula ti Kongo.
+00:00:39,140 --> 00:00:42,100
+beno kotisa bisalu na beno na nsiku mpi beno kumisa ngolo na beno na zandu.
 
 10
-00:00:59,600 --> 00:01:05,200
-Banda 1 ngonda ya ntete 2027, beto kudibongisa sambu nsoba yai kukuma kieleka.
+00:00:42,150 --> 00:00:46,450
+Bamfumu yina ke sumbaka sambu na Leta, beno kotisa Contenu local na kusumba ya Leta.
 
 11
-00:01:05,400 --> 00:01:12,400
-Na kitini ya Leta, ARMP ke tambusa contenu local; na kitini ya bakompani ya bantu, kele ARSP.
+00:00:46,500 --> 00:00:52,460
+Bakompani ya nsi mpi ya bansi ya nkaka, beno lemfuka na mikumba na beno mpi beno sala kuwakana ya ntangu mingi.
 
 12
-00:01:12,600 --> 00:01:17,800
-Kintwadi, beto tunga mambu ya mbongo ya Kongo ya ngolo mingi, sambu na bantu yonso mpi ya kununga na zandu.
+00:00:52,520 --> 00:00:57,470
+Bantu ke tulaka mbongo, beno sadisa bakompani ya fioti mpi ya kati-kati ya Kongo na kukula.
 
 13
-00:01:18,000 --> 00:01:22,400
-Contenu local: mayele na beto, bakompani na beto, bilumbu ke kwiza na beto.
+00:00:57,520 --> 00:01:03,140
+Banda 30 ngonda ya kumi na zole 2026, beto kudibongisa sambu nsoba yai kukuma kieleka.
 
 14
-00:01:22,600 --> 00:01:26,800
-Nsangu ya Autorité de Régulation des Marchés Publics — ARMP.
+00:01:03,190 --> 00:01:07,670
+Na lutwadisu ya tekiniki ya Son Excellence Monsieur le Ministre de l’Entrepreneuriat
+
+15
+00:01:07,690 --> 00:01:10,500
+et du Développement des Petites et Moyennes Entreprises,
+
+16
+00:01:10,520 --> 00:01:15,960
+kutambusa Contenu local me pesama na ARMP na kitini ya Leta, mpi na ARSP na kitini ya bakompani ya bantu.
+
+17
+00:01:16,010 --> 00:01:21,050
+Kintwadi, beto tunga mambu ya mbongo ya ngolo mingi, sambu na bantu yonso mpi ya kununga na zandu.
+
+18
+00:01:21,110 --> 00:01:25,610
+Contenu local: sambu classe moyenne kukula, beto basisa bachampions ya nsi.
+
+19
+00:01:25,670 --> 00:01:27,350
+Nsangu ya ARMP.

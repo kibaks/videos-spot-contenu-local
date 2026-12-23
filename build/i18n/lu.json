@@ -15,7 +15,7 @@
    "WA KONGO",
    "MUKENJI N° 26/018",
    "wa 30 ngondo wa isambombo 2026",
-   "bua contenu local"
+   "bua Contenu local"
   ],
   "pil": [
    "Bakompanyi ba Kongo",
@@ -46,8 +46,10 @@
    "label": "Bupeta budi buenzeka mu RDC"
   },
   "cal": {
-   "month": "NGONDO WA KUMPALA",
-   "ord": ""
+   "month": "DIKUMI NE IBIDI",
+   "day": "30",
+   "ord": "",
+   "year": "2026"
   },
   "reg": {
    "pub": "Tshitupa tsha Mbulamatadi",
@@ -59,8 +61,10 @@
   },
   "fin": {
    "s1": "Contenu local",
-   "s2": "<span class=\"r\">meji</span> etu, <span class=\"r\">bakompanyi</span> betu, <span class=\"r\">matuku atshilualua</span> etu.",
-   "msg": "Muyuki wa Autorité de Régulation des Marchés Publics"
+   "s2": "Bua <span class=\"r\">classe moyenne</span> ikole,<br>tufuke <span class=\"r\">bachampions ba mu ditunga</span>.",
+   "msg": "Muyuki wa Autorité de Régulation des Marchés Publics",
+   "site": "armp-rdc.cd",
+   "contact": "armpdg@armp-rdc.cd · +243 891 350 000<span>Immeuble Crown Tower, 4<sup style=\"font-size:.6em\">e</sup> niveau · Kinshasa-Gombe</span>"
   },
   "draft": "Version de travail — traduction à valider"
  },
@@ -75,7 +79,7 @@
   },
   "loi": {
    "kicker": "Dishintuluka dinene",
-   "title": "Mukenji N° 26/018 wa 30 ngondo wa isambombo 2026 bua <span class=\"hl\">contenu local</span>",
+   "title": "Mukenji N° 26/018 wa 30 ngondo wa isambombo 2026 bua <span class=\"hl\">Contenu local</span>",
    "lead": "Kuenza bintu muaba eu, kupesha midimu muaba eu ne kuvudija bupeta mu RDC."
   },
   "piliers": {
@@ -98,7 +102,7 @@
   },
   "autorites": {
    "kicker": "Bakokeshi badi basumba bua Mbulamatadi",
-   "title": "Bueleshayi bidi <span class=\"hl\">contenu local</span> ulomba mu kusumba kua Mbulamatadi"
+   "title": "Bueleshayi bidi <span class=\"hl\">Contenu local</span> ulomba mu kusumba kua Mbulamatadi"
   },
   "partenariats": {
    "kicker": "Bakompanyi ba mu ditunga ne ba ku matunga makuabu",
@@ -107,11 +111,11 @@
   },
   "investisseurs": {
    "kicker": "Bena kuteka makuta",
-   "title": "Kuteka makuta mu Kongo nkukola <span class=\"hl\">pamue ne Kongo</span>."
+   "title": "Ambuluishayi <span class=\"hl\">PME ya Kongo</span> bua ikole."
   },
   "date": {
    "kicker": "Mukenji udi utuadija",
-   "title": "Kubangila ku <span class=\"hl\">1 ngondo wa kumpala 2027</span>",
+   "title": "Kubangila ku <span class=\"hl\">30 ngondo wa dikumi ne ibidi 2026</span>",
    "lead": "Tudilongolole bua dishintuluka edi dikale dia bulelela."
   },
   "ensemble": {
@@ -147,11 +151,11 @@
   },
   "tv_aut": {
    "kicker": "Bakokeshi badi basumba bua Mbulamatadi",
-   "title": "Bueleshayi <span class=\"hl\">contenu local</span> mu kusumba kua Mbulamatadi"
+   "title": "Bueleshayi <span class=\"hl\">Contenu local</span> mu kusumba kua Mbulamatadi"
   },
   "tv_date": {
    "kicker": "Mukenji udi utuadija",
-   "title": "Kubangila ku <span class=\"hl\">1 ngondo wa kumpala 2027</span>",
+   "title": "Kubangila ku <span class=\"hl\">30 ngondo wa dikumi ne ibidi 2026</span>",
    "lead": "Manyayi malu kudi ARMP (tshitupa tsha Mbulamatadi) ne ARSP (tshitupa tsha bakompanyi ba bantu)."
   },
   "cap_ent": {
@@ -164,41 +168,388 @@
    ]
   },
   "cap_date": {
-   "kicker": "Mukenji N° 26/018 bua contenu local",
-   "title": "Udi utuadija ku <span class=\"hl\">1 ngondo wa kumpala 2027</span>",
+   "kicker": "Mukenji N° 26/018 bua Contenu local",
+   "title": "Udi utuadija ku <span class=\"hl\">30 ngondo wa dikumi ne ibidi 2026</span>",
    "lead": "Manyayi malu ne dilongololayi bua kunemeka mikenji."
+  },
+  "st_pat": {
+   "kicker": "Bilondeshile meji a Président de la République, Chef de l’État",
+   "l1": "Mukenji N° 26/018",
+   "l2": "wa 30 ngondo wa isambombo 2026<br>bua Contenu local",
+   "n1": "Félix-Antoine TSHISEKEDI TSHILOMBO",
+   "r1": "Président de la République, Chef de l’État",
+   "n2": "Judith SUMINWA TULUKA",
+   "r2": "Première Ministre, Chef du Gouvernement"
+  },
+  "st_coo": {
+   "kicker": "Ku bulombodi bua tekiniki",
+   "title": "Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises"
   }
  },
  "subs": {
   "main90": [
-   "Kongo udi ne bupeta bua bintu bia mu buloba, bua meji, bua bukole bua bana bende ne bua bakompanyi bende.",
-   "Kadi bupeta ebu budi ne bua kukudimuka bikole mu midimu, mu mpunga ne mu diakalenga bua ditunga dietu.",
-   "Bua bualu ebu, Republiki Demokratiki wa Kongo mmuangate Mukenji N° 26/018 wa 30 ngondo wa isambombo 2026 bua contenu local.",
-   "Contenu local ndi kubandisha bakompanyi ba Kongo, kunemeka meji a bena ditunga, kukankamija bintu bidi bienzeka muaba eu, kufuka midimu ne kuambuluisha bua kupetesha meji a teknoloji.",
-   "Ndi kabidi kuenza bua kusumba kua Mbulamatadi kulue bukole bulelela bua kuya kumpala kua makuta a ditunga.",
-   "Ba-entrepreneurs ba Kongo, mpunga mipiamipia idi bua nuenu. Enzayi midimu yenu mu mikenji, vudijayi meji enu ne koleshayi bukole buenu mu tshisalu.",
-   "Bakokeshi badi basumba bua Mbulamatadi, bueleshayi bidi contenu local ulomba mu kusumba kua Mbulamatadi.",
+   "Kongo udi ne bupeta bua bintu bia mu buloba, bua meji ne bua bakompanyi bende.",
+   "Bupeta ebu budi ne bua kulua midimu, mpunga ne diakalenga bua ditunga dietu.",
+   "Bilondeshile meji a Son Excellence Monsieur le Président de la République, Chef de l’État,",
+   "adi Son Excellence Madame la Première Ministre, Chef du Gouvernement, ukumbaja,",
+   "RDC mmuangate Mukenji N° 26/018 wa 30 ngondo wa isambombo 2026 bua Contenu local.",
+   "Contenu local ndi kubandisha bakompanyi betu, kunemeka meji etu,",
+   "kuenza bintu muaba eu, kufuka midimu ne kupetesha meji a teknoloji.",
+   "Ba-entrepreneurs ba Kongo, mpunga mipiamipia idi bua nuenu:",
+   "enzayi midimu yenu mu mikenji ne koleshayi bukole buenu mu tshisalu.",
+   "Bakokeshi badi basumba bua Mbulamatadi, bueleshayi Contenu local mu kusumba kua Mbulamatadi.",
    "Bakompanyi ba mu ditunga ne ba ku matunga makuabu, nemekayi mikenji ne enzayi diumvuangana dia matuku a bungi.",
-   "Bena kuteka makuta, contenu local ndibikila dia kuteka makuta bua matuku a bungi ne kukola pamue ne Kongo.",
-   "Kubangila ku 1 ngondo wa kumpala 2027, tudilongolole bua dishintuluka edi dikale dia bulelela.",
-   "Mu tshitupa tsha Mbulamatadi, ARMP ke udi ulombola contenu local; mu tshitupa tsha bakompanyi ba bantu, ndi ARSP.",
-   "Pamue, tuibake makuta a Kongo a bukole bupite, bua bantu bonso ne bua kutshimuna mu tshisalu.",
-   "Contenu local: meji etu, bakompanyi betu, matuku atshilualua etu.",
-   "Muyuki wa Autorité de Régulation des Marchés Publics — ARMP."
+   "Bena kuteka makuta, ambuluishayi bakompanyi bakese ne ba munkatshi ba Kongo bua bakole.",
+   "Kubangila ku 30 ngondo wa dikumi ne ibidi 2026, tudilongolole bua dishintuluka edi dikale dia bulelela.",
+   "Ku bulombodi bua tekiniki bua Son Excellence Monsieur le Ministre de l’Entrepreneuriat",
+   "et du Développement des Petites et Moyennes Entreprises,",
+   "bulombodi bua Contenu local mbupesha ARMP mu tshitupa tsha Mbulamatadi, ne ARSP mu tshitupa tsha bakompanyi ba bantu.",
+   "Pamue, tuibake makuta a ditunga a bukole bupite, bua bantu bonso ne bua kutshimuna mu tshisalu.",
+   "Contenu local: bua classe moyenne ikole, tufuke bachampions ba mu ditunga.",
+   "Muyuki wa ARMP."
   ],
   "tv30": [
-   "Contenu local ndi kuenza bintu muaba eu, kupesha midimu muaba eu ne kuvudija bupeta mu RDC.",
-   "Ke tshidi Mukenji N° 26/018 wa 30 ngondo wa isambombo 2026 ukeba.",
-   "Ba-entrepreneurs ba Kongo, dilongololayi bua kuangata mpunga mipiamipia.",
-   "Bakokeshi badi basumba bua Mbulamatadi, bueleshayi contenu local mu kusumba kua Mbulamatadi.",
-   "Bena kuteka makuta, kolayi pamue ne Kongo.",
-   "Kubangila ku 1 ngondo wa kumpala 2027, manyayi malu kudi ARMP ne ARSP.",
-   "Contenu local: meji etu, bakompanyi betu, matuku atshilualua etu. Muyuki wa ARMP."
+   "Bilondeshile meji a Président de la République, Chef de l’État,",
+   "Republiki Demokratiki wa Kongo mmuangate Mukenji bua Contenu local.",
+   "Ba-entrepreneurs ba Kongo, angatayi mpunga mipiamipia.",
+   "Bakokeshi badi basumba bua Mbulamatadi, bueleshayi Contenu local mu kusumba kua Mbulamatadi.",
+   "Bena kuteka makuta, ambuluishayi bakompanyi bakese ne ba munkatshi ba Kongo bua bakole.",
+   "Kubangila ku 30 ngondo wa dikumi ne ibidi 2026, manyayi malu kudi ARMP ne ARSP.",
+   "Bua classe moyenne ikole, tufuke bachampions ba mu ditunga."
   ],
   "caps15": [
-   "Ba-entrepreneurs ba Kongo, mpunga mipiamipia idi bua nuenu: enzayi midimu mu mikenji, vudijayi meji, koleshayi bukole buenu.",
-   "Mukenji bua contenu local: udi utuadija ku 1 ngondo wa kumpala 2027.",
-   "Contenu local: meji etu, bakompanyi betu, matuku atshilualua etu."
+   "Ba-entrepreneurs ba Kongo, mpunga mipiamipia idi bua nuenu.",
+   "Mukenji udi utuadija: 30 ngondo wa dikumi ne ibidi 2026.",
+   "Bua classe moyenne ikole, tufuke bachampions ba mu ditunga."
+  ]
+ },
+ "durs": {
+  "main90": 90,
+  "tv30": 30,
+  "caps15": 15
+ },
+ "scenelist": {
+  "main90": [
+   [
+    "potentiel",
+    0,
+    "potentiel"
+   ],
+   [
+    "potentiel",
+    0,
+    "potentiel2"
+   ],
+   [
+    "patronage",
+    0,
+    "st_pat",
+    {
+     "pmAt": 3.3,
+     "lawAt": 7.0
+    }
+   ],
+   [
+    "piliers",
+    0,
+    "piliers",
+    {
+     "first": 0.9,
+     "gap": 1.1
+    }
+   ],
+   [
+    "entrepreneurs",
+    0,
+    "entrepreneurs",
+    {
+     "stepsAt": [
+      2.7,
+      3.3,
+      3.9
+     ]
+    }
+   ],
+   [
+    "autorites",
+    0,
+    "autorites",
+    {
+     "first": 0.9,
+     "gap": 0.45
+    }
+   ],
+   [
+    "partenariats",
+    0,
+    "partenariats"
+   ],
+   [
+    "investisseurs",
+    0,
+    "investisseurs"
+   ],
+   [
+    "date",
+    0,
+    "date"
+   ],
+   [
+    "coordination",
+    0,
+    "st_coo",
+    {
+     "pAt": 6.71,
+     "rAt": 7.97
+    }
+   ],
+   [
+    "ensemble",
+    0,
+    "ensemble"
+   ],
+   [
+    "fin",
+    0,
+    "fin",
+    {}
+   ]
+  ],
+  "tv30": [
+   [
+    "patronage",
+    0,
+    "st_pat",
+    {
+     "lawAt": 2.6
+    }
+   ],
+   [
+    "entrepreneurs",
+    0,
+    "tv_ent",
+    {
+     "stepsAt": [
+      0.9,
+      1.2,
+      1.5
+     ]
+    }
+   ],
+   [
+    "autorites",
+    0,
+    "tv_aut",
+    {
+     "first": 0.8,
+     "gap": 0.4
+    }
+   ],
+   [
+    "investisseurs",
+    0,
+    "investisseurs"
+   ],
+   [
+    "date",
+    0,
+    "tv_date"
+   ],
+   [
+    "fin",
+    0,
+    "fin",
+    {}
+   ]
+  ],
+  "caps15": [
+   [
+    "entrepreneurs",
+    0,
+    "cap_ent",
+    {
+     "stepsAt": [
+      1.2,
+      1.55,
+      1.9
+     ]
+    }
+   ],
+   [
+    "date",
+    0,
+    "cap_date"
+   ],
+   [
+    "fin",
+    0,
+    "fin",
+    {}
+   ]
+  ]
+ },
+ "scenetimes": {
+  "main90": [
+   0.0,
+   4.92,
+   9.53,
+   26.01,
+   34.66,
+   41.75,
+   46.1,
+   52.12,
+   57.12,
+   62.79,
+   75.61,
+   80.71
+  ],
+  "tv30": [
+   0.0,
+   7.52,
+   10.83,
+   14.97,
+   19.78,
+   24.58
+  ],
+  "caps15": [
+   0.0,
+   4.2,
+   8.28
+  ]
+ },
+ "sceneextra": {
+  "main90": {
+   "logoAt": 4.41
+  },
+  "tv30": {
+   "logoAt": 2.82
+  },
+  "caps15": {
+   "logoAt": 3.04
+  }
+ },
+ "subtimes": {
+  "main90": [
+   [
+    0.75,
+    5.27
+   ],
+   [
+    5.32,
+    9.87
+   ],
+   [
+    9.93,
+    15.8
+   ],
+   [
+    15.82,
+    21.3
+   ],
+   [
+    21.32,
+    26.35
+   ],
+   [
+    26.41,
+    30.89
+   ],
+   [
+    30.91,
+    35.01
+   ],
+   [
+    35.06,
+    39.12
+   ],
+   [
+    39.14,
+    42.1
+   ],
+   [
+    42.15,
+    46.45
+   ],
+   [
+    46.5,
+    52.46
+   ],
+   [
+    52.52,
+    57.47
+   ],
+   [
+    57.52,
+    63.14
+   ],
+   [
+    63.19,
+    67.67
+   ],
+   [
+    67.69,
+    70.5
+   ],
+   [
+    70.52,
+    75.96
+   ],
+   [
+    76.01,
+    81.05
+   ],
+   [
+    81.11,
+    85.61
+   ],
+   [
+    85.67,
+    87.35
+   ]
+  ],
+  "tv30": [
+   [
+    0.45,
+    3.7
+   ],
+   [
+    3.72,
+    7.88
+   ],
+   [
+    7.92,
+    11.2
+   ],
+   [
+    11.23,
+    15.34
+   ],
+   [
+    15.37,
+    20.15
+   ],
+   [
+    20.18,
+    24.95
+   ],
+   [
+    24.98,
+    28.15
+   ]
+  ],
+  "caps15": [
+   [
+    0.35,
+    4.3
+   ],
+   [
+    4.6,
+    8.38
+   ],
+   [
+    8.68,
+    12.07
+   ]
   ]
  }
 }

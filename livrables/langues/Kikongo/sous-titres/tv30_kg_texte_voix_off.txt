@@ -1,29 +1,29 @@
 Kikongo — PROJET DE TRADUCTION À FAIRE VALIDER PAR UN TRADUCTEUR NATIF
 
-[00:00:00,400 → 00:00:06,300]
-FR : Le contenu local, c’est produire localement, employer localement et créer davantage de valeur en RDC.
-KG : Contenu local kele kusala bima awa, kupesa bisalu awa mpi kuyikisa kimvwama na RDC.
+[00:00:00,450 → 00:00:03,700]
+FR : Sous la vision du Président de la République, Chef de l’État,
+KG : Na lukanu ya Président de la République, Chef de l’État,
 
-[00:00:06,600 → 00:00:10,300]
-FR : C’est l’ambition de la Loi n° 26/018 du 30 juin 2026.
-KG : Yina kele lukanu ya Nsiku N° 26/018 ya 30 ngonda ya sambanu 2026.
+[00:00:03,720 → 00:00:07,880]
+FR : la République démocratique du Congo s’est dotée de la Loi sur le Contenu local.
+KG : Repubilika Demokratiki ya Kongo me baka Nsiku sambu na Contenu local.
 
-[00:00:10,600 → 00:00:14,400]
-FR : Entrepreneurs congolais, préparez-vous à saisir les nouvelles opportunités.
-KG : Ba-entrepreneurs ya Kongo, beno kudibongisa sambu na kubaka mabaku ya mpa.
+[00:00:07,920 → 00:00:11,200]
+FR : Entrepreneurs congolais, saisissez les nouvelles opportunités.
+KG : Ba-entrepreneurs ya Kongo, beno baka mabaku ya mpa.
 
-[00:00:14,600 → 00:00:18,600]
-FR : Autorités contractantes, intégrez le contenu local dans la commande publique.
-KG : Bamfumu yina ke sumbaka sambu na Leta, beno kotisa contenu local na kusumba ya Leta.
+[00:00:11,230 → 00:00:15,340]
+FR : Autorités contractantes, intégrez le Contenu local dans la commande publique.
+KG : Bamfumu yina ke sumbaka sambu na Leta, beno kotisa Contenu local na kusumba ya Leta.
 
-[00:00:18,800 → 00:00:21,800]
-FR : Investisseurs, grandissez avec le Congo.
-KG : Bantu ke tulaka mbongo, beno kula ti Kongo.
+[00:00:15,370 → 00:00:20,150]
+FR : Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.
+KG : Bantu ke tulaka mbongo, beno sadisa bakompani ya fioti mpi ya kati-kati ya Kongo na kukula.
 
-[00:00:22,000 → 00:00:25,600]
-FR : Dès le 1er janvier 2027, informez-vous auprès de l’ARMP et de l’ARSP.
-KG : Banda 1 ngonda ya ntete 2027, beno zaba mambu na ARMP mpi na ARSP.
+[00:00:20,180 → 00:00:24,950]
+FR : Dès le 30 décembre 2026, informez-vous auprès de l’ARMP et de l’ARSP.
+KG : Banda 30 ngonda ya kumi na zole 2026, beno zaba mambu na ARMP mpi na ARSP.
 
-[00:00:25,800 → 00:00:29,600]
-FR : Le contenu local : nos talents, nos entreprises, notre avenir. Un message de l’ARMP.
-KG : Contenu local: mayele na beto, bakompani na beto, bilumbu ke kwiza na beto. Nsangu ya ARMP.
+[00:00:24,980 → 00:00:28,150]
+FR : Pour l’émergence de la classe moyenne, créons des champions locaux.
+KG : Sambu classe moyenne kukula, beto basisa bachampions ya nsi.

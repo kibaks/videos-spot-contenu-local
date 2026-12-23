@@ -15,7 +15,7 @@
    "YA KONGO",
    "SHERIA N° 26/018",
    "ya tarehe 30 Juni 2026",
-   "kuhusu contenu local"
+   "kuhusu Contenu local"
   ],
   "pil": [
    "Makampuni ya Kikongomani",
@@ -46,8 +46,10 @@
    "label": "Thamani inayoundwa DRC"
   },
   "cal": {
-   "month": "JANUARI",
-   "ord": ""
+   "month": "DESEMBA",
+   "day": "30",
+   "ord": "",
+   "year": "2026"
   },
   "reg": {
    "pub": "Sekta ya umma",
@@ -59,8 +61,10 @@
   },
   "fin": {
    "s1": "Contenu local",
-   "s2": "<span class=\"r\">vipaji</span> vyetu, <span class=\"r\">makampuni</span> yetu, <span class=\"r\">mustakabali</span> wetu.",
-   "msg": "Ujumbe kutoka kwa Autorité de Régulation des Marchés Publics"
+   "s2": "Kwa kuibuka kwa <span class=\"r\">tabaka la kati</span>,<br>tuunde <span class=\"r\">mabingwa wa ndani</span>.",
+   "msg": "Ujumbe kutoka kwa Autorité de Régulation des Marchés Publics",
+   "site": "armp-rdc.cd",
+   "contact": "armpdg@armp-rdc.cd · +243 891 350 000<span>Immeuble Crown Tower, 4<sup style=\"font-size:.6em\">e</sup> niveau · Kinshasa-Gombe</span>"
   },
   "draft": "Version de travail — traduction à valider"
  },
@@ -75,7 +79,7 @@
   },
   "loi": {
    "kicker": "Mageuzi makubwa",
-   "title": "Sheria N° 26/018 ya tarehe 30 Juni 2026 kuhusu <span class=\"hl\">contenu local</span>",
+   "title": "Sheria N° 26/018 ya tarehe 30 Juni 2026 kuhusu <span class=\"hl\">Contenu local</span>",
    "lead": "Kuzalisha ndani, kuajiri ndani na kuongeza thamani zaidi DRC."
   },
   "piliers": {
@@ -98,7 +102,7 @@
   },
   "autorites": {
    "kicker": "Mamlaka za ununuzi",
-   "title": "Jumuisheni masharti ya <span class=\"hl\">contenu local</span> katika ununuzi wa umma"
+   "title": "Jumuisheni masharti ya <span class=\"hl\">Contenu local</span> katika ununuzi wa umma"
   },
   "partenariats": {
    "kicker": "Makampuni ya kitaifa na ya kigeni",
@@ -107,11 +111,11 @@
   },
   "investisseurs": {
    "kicker": "Wawekezaji",
-   "title": "Kuwekeza Kongo ni pia <span class=\"hl\">kukua pamoja na Kongo</span>."
+   "title": "Changieni katika kuibuka kwa <span class=\"hl\">PME za Kikongomani</span>."
   },
   "date": {
    "kicker": "Kuanza kutumika",
-   "title": "Kuanzia <span class=\"hl\">tarehe 1 Januari 2027</span>",
+   "title": "Kuanzia <span class=\"hl\">tarehe 30 Desemba 2026</span>",
    "lead": "Tujiandae kuyafanya mageuzi haya kuwa kweli."
   },
   "ensemble": {
@@ -147,11 +151,11 @@
   },
   "tv_aut": {
    "kicker": "Mamlaka za ununuzi",
-   "title": "Jumuisheni <span class=\"hl\">contenu local</span> katika ununuzi wa umma"
+   "title": "Jumuisheni <span class=\"hl\">Contenu local</span> katika ununuzi wa umma"
   },
   "tv_date": {
    "kicker": "Kuanza kutumika",
-   "title": "Kuanzia <span class=\"hl\">tarehe 1 Januari 2027</span>",
+   "title": "Kuanzia <span class=\"hl\">tarehe 30 Desemba 2026</span>",
    "lead": "Pateni habari kwa ARMP (sekta ya umma) na ARSP (sekta binafsi)."
   },
   "cap_ent": {
@@ -164,41 +168,388 @@
    ]
   },
   "cap_date": {
-   "kicker": "Sheria N° 26/018 kuhusu contenu local",
-   "title": "Inaanza kutumika <span class=\"hl\">tarehe 1 Januari 2027</span>",
+   "kicker": "Sheria N° 26/018 kuhusu Contenu local",
+   "title": "Inaanza kutumika <span class=\"hl\">tarehe 30 Desemba 2026</span>",
    "lead": "Pateni habari na jiandaeni kutekeleza wajibu wenu."
+  },
+  "st_pat": {
+   "kicker": "Chini ya maono ya Président de la République, Chef de l’État",
+   "l1": "Sheria N° 26/018",
+   "l2": "ya tarehe 30 Juni 2026<br>kuhusu Contenu local",
+   "n1": "Félix-Antoine TSHISEKEDI TSHILOMBO",
+   "r1": "Président de la République, Chef de l’État",
+   "n2": "Judith SUMINWA TULUKA",
+   "r2": "Première Ministre, Chef du Gouvernement"
+  },
+  "st_coo": {
+   "kicker": "Chini ya uratibu wa kiufundi",
+   "title": "Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises"
   }
  },
  "subs": {
   "main90": [
-   "Kongo ni tajiri kwa rasilimali zake, vipaji vyake, ujuzi wake na uwezo wa makampuni yake.",
-   "Lakini utajiri huu lazima ugeuke zaidi kuwa ajira, fursa na ustawi kwa taifa letu.",
-   "Ni katika maono haya ambapo Jamhuri ya Kidemokrasia ya Kongo imejipatia Sheria N° 26/018 ya tarehe 30 Juni 2026 kuhusu contenu local.",
-   "Contenu local ni kukuza makampuni ya Kikongomani, kuthamini ujuzi wa kitaifa, kuhimiza uzalishaji wa ndani, kuunda ajira na kuwezesha uhamishaji wa teknolojia.",
-   "Ni pia kuufanya ununuzi wa umma kuwa injini halisi ya maendeleo ya kiuchumi.",
-   "Wajasiriamali wa Kikongomani, fursa mpya zinawasubiri. Rasimisheni shughuli zenu, kuzeni ujuzi wenu na imarisheni ushindani wenu.",
-   "Mamlaka za ununuzi, jumuisheni masharti ya contenu local katika ununuzi wa umma.",
+   "Kongo ni tajiri kwa rasilimali zake, vipaji vyake na makampuni yake.",
+   "Utajiri huu lazima ugeuke kuwa ajira, fursa na ustawi kwa taifa letu.",
+   "Chini ya maono ya Son Excellence Monsieur le Président de la République, Chef de l’État,",
+   "yanayotekelezwa na Son Excellence Madame la Première Ministre, Chef du Gouvernement,",
+   "DRC imejipatia Sheria N° 26/018 ya tarehe 30 Juni 2026 kuhusu Contenu local.",
+   "Contenu local ni kukuza makampuni yetu, kuthamini ujuzi wetu,",
+   "kuzalisha ndani, kuunda ajira na kuhamisha teknolojia.",
+   "Wajasiriamali wa Kikongomani, fursa mpya zinawasubiri:",
+   "rasimisheni shughuli zenu na imarisheni ushindani wenu.",
+   "Mamlaka za ununuzi, jumuisheni Contenu local katika ununuzi wa umma.",
    "Makampuni ya kitaifa na ya kigeni, tekelezeni wajibu wenu na jengeni ushirikiano endelevu.",
-   "Wawekezaji, contenu local ni mwaliko wa kuwekeza kwa kudumu na kukua pamoja na Kongo.",
-   "Kuanzia tarehe 1 Januari 2027, tujiandae kuyafanya mageuzi haya kuwa kweli.",
-   "Katika sekta ya umma, ARMP inasimamia contenu local; katika sekta binafsi, ni ARSP.",
-   "Pamoja, tujenge uchumi wa Kongo wenye nguvu zaidi, jumuishi zaidi na wenye ushindani zaidi.",
-   "Contenu local: vipaji vyetu, makampuni yetu, mustakabali wetu.",
-   "Ujumbe kutoka kwa Autorité de Régulation des Marchés Publics — ARMP."
+   "Wawekezaji, changieni katika kuibuka kwa makampuni madogo na ya kati ya Kikongomani.",
+   "Kuanzia tarehe 30 Desemba 2026, tujiandae kuyafanya mageuzi haya kuwa kweli.",
+   "Chini ya uratibu wa kiufundi wa Son Excellence Monsieur le Ministre de l’Entrepreneuriat",
+   "et du Développement des Petites et Moyennes Entreprises,",
+   "usimamizi wa Contenu local umekabidhiwa ARMP katika sekta ya umma, na ARSP katika sekta binafsi.",
+   "Pamoja, tujenge uchumi wenye nguvu zaidi, jumuishi zaidi na wenye ushindani zaidi.",
+   "Contenu local: kwa kuibuka kwa tabaka la kati, tuunde mabingwa wa ndani.",
+   "Ujumbe kutoka ARMP."
   ],
   "tv30": [
-   "Contenu local ni kuzalisha ndani, kuajiri ndani na kuongeza thamani zaidi DRC.",
-   "Hilo ndilo lengo la Sheria N° 26/018 ya tarehe 30 Juni 2026.",
-   "Wajasiriamali wa Kikongomani, jiandaeni kuchangamkia fursa mpya.",
-   "Mamlaka za ununuzi, jumuisheni contenu local katika ununuzi wa umma.",
-   "Wawekezaji, kueni pamoja na Kongo.",
-   "Kuanzia tarehe 1 Januari 2027, pateni habari kwa ARMP na ARSP.",
-   "Contenu local: vipaji vyetu, makampuni yetu, mustakabali wetu. Ujumbe kutoka ARMP."
+   "Chini ya maono ya Président de la République, Chef de l’État,",
+   "Jamhuri ya Kidemokrasia ya Kongo imejipatia Sheria kuhusu Contenu local.",
+   "Wajasiriamali wa Kikongomani, changamkieni fursa mpya.",
+   "Mamlaka za ununuzi, jumuisheni Contenu local katika ununuzi wa umma.",
+   "Wawekezaji, changieni katika kuibuka kwa makampuni madogo na ya kati ya Kikongomani.",
+   "Kuanzia tarehe 30 Desemba 2026, pateni habari kwa ARMP na ARSP.",
+   "Kwa kuibuka kwa tabaka la kati, tuunde mabingwa wa ndani."
   ],
   "caps15": [
-   "Wajasiriamali wa Kikongomani, fursa mpya zinawasubiri: rasimisheni shughuli zenu, kuzeni ujuzi wenu, imarisheni ushindani wenu.",
-   "Sheria kuhusu contenu local: inaanza kutumika tarehe 1 Januari 2027.",
-   "Contenu local: vipaji vyetu, makampuni yetu, mustakabali wetu."
+   "Wajasiriamali wa Kikongomani, fursa mpya zinawasubiri.",
+   "Sheria inaanza kutumika: tarehe 30 Desemba 2026.",
+   "Kwa kuibuka kwa tabaka la kati, tuunde mabingwa wa ndani."
+  ]
+ },
+ "durs": {
+  "main90": 90,
+  "tv30": 30,
+  "caps15": 15
+ },
+ "scenelist": {
+  "main90": [
+   [
+    "potentiel",
+    0,
+    "potentiel"
+   ],
+   [
+    "potentiel",
+    0,
+    "potentiel2"
+   ],
+   [
+    "patronage",
+    0,
+    "st_pat",
+    {
+     "pmAt": 3.3,
+     "lawAt": 7.0
+    }
+   ],
+   [
+    "piliers",
+    0,
+    "piliers",
+    {
+     "first": 0.9,
+     "gap": 1.1
+    }
+   ],
+   [
+    "entrepreneurs",
+    0,
+    "entrepreneurs",
+    {
+     "stepsAt": [
+      2.7,
+      3.3,
+      3.9
+     ]
+    }
+   ],
+   [
+    "autorites",
+    0,
+    "autorites",
+    {
+     "first": 0.9,
+     "gap": 0.45
+    }
+   ],
+   [
+    "partenariats",
+    0,
+    "partenariats"
+   ],
+   [
+    "investisseurs",
+    0,
+    "investisseurs"
+   ],
+   [
+    "date",
+    0,
+    "date"
+   ],
+   [
+    "coordination",
+    0,
+    "st_coo",
+    {
+     "pAt": 6.71,
+     "rAt": 7.97
+    }
+   ],
+   [
+    "ensemble",
+    0,
+    "ensemble"
+   ],
+   [
+    "fin",
+    0,
+    "fin",
+    {}
+   ]
+  ],
+  "tv30": [
+   [
+    "patronage",
+    0,
+    "st_pat",
+    {
+     "lawAt": 2.6
+    }
+   ],
+   [
+    "entrepreneurs",
+    0,
+    "tv_ent",
+    {
+     "stepsAt": [
+      0.9,
+      1.2,
+      1.5
+     ]
+    }
+   ],
+   [
+    "autorites",
+    0,
+    "tv_aut",
+    {
+     "first": 0.8,
+     "gap": 0.4
+    }
+   ],
+   [
+    "investisseurs",
+    0,
+    "investisseurs"
+   ],
+   [
+    "date",
+    0,
+    "tv_date"
+   ],
+   [
+    "fin",
+    0,
+    "fin",
+    {}
+   ]
+  ],
+  "caps15": [
+   [
+    "entrepreneurs",
+    0,
+    "cap_ent",
+    {
+     "stepsAt": [
+      1.2,
+      1.55,
+      1.9
+     ]
+    }
+   ],
+   [
+    "date",
+    0,
+    "cap_date"
+   ],
+   [
+    "fin",
+    0,
+    "fin",
+    {}
+   ]
+  ]
+ },
+ "scenetimes": {
+  "main90": [
+   0.0,
+   4.92,
+   9.53,
+   26.01,
+   34.66,
+   41.75,
+   46.1,
+   52.12,
+   57.12,
+   62.79,
+   75.61,
+   80.71
+  ],
+  "tv30": [
+   0.0,
+   7.52,
+   10.83,
+   14.97,
+   19.78,
+   24.58
+  ],
+  "caps15": [
+   0.0,
+   4.2,
+   8.28
+  ]
+ },
+ "sceneextra": {
+  "main90": {
+   "logoAt": 4.41
+  },
+  "tv30": {
+   "logoAt": 2.82
+  },
+  "caps15": {
+   "logoAt": 3.04
+  }
+ },
+ "subtimes": {
+  "main90": [
+   [
+    0.75,
+    5.27
+   ],
+   [
+    5.32,
+    9.87
+   ],
+   [
+    9.93,
+    15.8
+   ],
+   [
+    15.82,
+    21.3
+   ],
+   [
+    21.32,
+    26.35
+   ],
+   [
+    26.41,
+    30.89
+   ],
+   [
+    30.91,
+    35.01
+   ],
+   [
+    35.06,
+    39.12
+   ],
+   [
+    39.14,
+    42.1
+   ],
+   [
+    42.15,
+    46.45
+   ],
+   [
+    46.5,
+    52.46
+   ],
+   [
+    52.52,
+    57.47
+   ],
+   [
+    57.52,
+    63.14
+   ],
+   [
+    63.19,
+    67.67
+   ],
+   [
+    67.69,
+    70.5
+   ],
+   [
+    70.52,
+    75.96
+   ],
+   [
+    76.01,
+    81.05
+   ],
+   [
+    81.11,
+    85.61
+   ],
+   [
+    85.67,
+    87.35
+   ]
+  ],
+  "tv30": [
+   [
+    0.45,
+    3.7
+   ],
+   [
+    3.72,
+    7.88
+   ],
+   [
+    7.92,
+    11.2
+   ],
+   [
+    11.23,
+    15.34
+   ],
+   [
+    15.37,
+    20.15
+   ],
+   [
+    20.18,
+    24.95
+   ],
+   [
+    24.98,
+    28.15
+   ]
+  ],
+  "caps15": [
+   [
+    0.35,
+    4.3
+   ],
+   [
+    4.6,
+    8.38
+   ],
+   [
+    8.68,
+    12.07
+   ]
   ]
  }
 }

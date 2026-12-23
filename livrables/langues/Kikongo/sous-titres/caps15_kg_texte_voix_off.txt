@@ -1,13 +1,13 @@
 Kikongo — PROJET DE TRADUCTION À FAIRE VALIDER PAR UN TRADUCTEUR NATIF
 
-[00:00:00,300 → 00:00:06,800]
-FR : Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous : formalisez vos activités, développez vos compétences, renforcez votre compétitivité.
-KG : Ba-entrepreneurs ya Kongo, mabaku ya mpa me kangukila beno: beno kotisa bisalu na nsiku, beno yikisa mayele, beno kumisa ngolo na beno.
+[00:00:00,350 → 00:00:04,300]
+FR : Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous.
+KG : Ba-entrepreneurs ya Kongo, mabaku ya mpa me kangukila beno.
 
-[00:00:07,100 → 00:00:10,700]
-FR : Loi sur le contenu local : entrée en vigueur le 1er janvier 2027.
-KG : Nsiku sambu na contenu local: ke yantika kusala 1 ngonda ya ntete 2027.
+[00:00:04,600 → 00:00:08,380]
+FR : Entrée en vigueur : le 30 décembre 2026.
+KG : Nsiku ke yantika kusala: 30 ngonda ya kumi na zole 2026.
 
-[00:00:11,000 → 00:00:14,700]
-FR : Le contenu local : nos talents, nos entreprises, notre avenir.
-KG : Contenu local: mayele na beto, bakompani na beto, bilumbu ke kwiza na beto.
+[00:00:08,680 → 00:00:12,070]
+FR : Pour l’émergence de la classe moyenne, créons des champions locaux.
+KG : Sambu classe moyenne kukula, beto basisa bachampions ya nsi.

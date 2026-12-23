@@ -15,7 +15,7 @@ def flat(o,p=''):
     elif isinstance(o,list):
         for i,v in enumerate(o): yield from flat(v,f'{p}[{i}]')
     else: yield p,o
-SKIP=re.compile(r'(\.chips\[\d+\]\[1\]$|^lang$|^name$|^ui\.draft$|pubFull|privFull)')
+SKIP=re.compile(r'(^scene|^sub[t_]|^durs|^ui\.fin\.(site|contact)|^ui\.cal\.(day|ord|year)|\.st_pat\.[nr][12]|\.chips\[\d+\]\[1\]$|^lang$|^name$|^ui\.draft$|pubFull|privFull)')
 LABEL={'subs':'Voix off / sous-titres','tx':'Texte à l’écran','ui':'Graphisme'}
 def setp(o,path,val):
     toks=re.findall(r'[^.\[\]]+|\[\d+\]',path); cur=o
@@ -24,7 +24,7 @@ def setp(o,path,val):
     if t.startswith('['): cur[int(t[1:-1])]=val
     else: cur[t]=val
 def export():
-    fr=dict(flat(load('fr'))); data={l:dict(flat(load(l))) for l,_ in LG}
+    F=load('fr'); F['subs']={c:F['subs_vo'][c] for c in F['subs']}; fr=dict(flat(F)); data={l:dict(flat(load(l))) for l,_ in LG}
     wb=Workbook()
     hdr=Font(bold=True,color='FFFFFF'); fill=PatternFill('solid',fgColor='1D4D93'); corr=PatternFill('solid',fgColor='FFF4D6')
     thin=Side(style='thin',color='D0D7E2')
@@ -33,7 +33,7 @@ def export():
       'Les traductions sont des PROJETS DE TRAVAIL : chaque ligne doit être relue par un traducteur natif.',
       'Remplir uniquement la colonne « Correction » quand la proposition doit changer (laisser vide si elle est validée).',
       'Conserver les balises <span …>…</span> : elles marquent les mots mis en couleur à l’écran.',
-      'Les noms officiels (ARMP, ARSP, Autorité de Régulation…) et la référence « N° 26/018 » restent inchangés.',
+      'Les noms officiels (ARMP, ARSP, Autorité de Régulation…), les titres des autorités et la référence « N° 26/018 » restent en français.',
       'Voix off : viser une durée de lecture proche du français (même temps d’antenne par phrase).',
       'Une fois rempli, le fichier se réimporte automatiquement : python3 build/i18n/xlsx_io.py import <fichier>.']):
         info.cell(row=i+1,column=1,value=t).font=Font(bold=(i==0),size=13 if i==0 else 11,color='1D4D93' if i==0 else '1F2D45')

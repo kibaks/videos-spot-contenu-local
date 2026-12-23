@@ -1,7 +1,9 @@
 VERSIONS EN LANGUES NATIONALES — Spot « Contenu local » (ARMP)
 ================================================================
-Lingala, Swahili, Tshiluba, Kikongo (Kikongo ya Leta) : 9 vidéos par langue
-(90 s, 30 s, 15 s × 16:9, 9:16, 1:1), sous-titres .srt et textes de voix off bilingues FR / langue.
+Lingala, Swahili, Tshiluba, Kikongo (Kikongo ya Leta) : sous-titres .srt et textes de voix off
+bilingues FR / langue des spots explicatifs 90 s, 30 s et 15 s. Les vidéos seront rendues après validation.
+Mise à jour du 23 décembre 2026 : textes alignés sur la version française actuelle (vision, coordination
+technique, entrée en vigueur le 30 décembre 2026, devise, coordonnées de l’ARMP).
 
 IMPORTANT — PROJETS DE TRADUCTION
 Les textes sont des premières propositions, à faire relire par des traducteurs natifs
@@ -9,13 +11,15 @@ avant toute diffusion (TDR § VIII et § XII). Le niveau de fiabilité varie :
   - Swahili et Lingala : relecture standard ;
   - Kikongo ya Leta : relecture attentive ;
   - Tshiluba : à réécrire si nécessaire par un traducteur natif (proposition la moins sûre).
-Chaque vidéo porte un bandeau rouge « Version de travail — traduction à valider ».
-Le terme « contenu local » est gardé en français dans les quatre langues (terme juridique).
-Les noms officiels (ARMP, ARSP et leurs dénominations complètes) restent en français.
+Chaque vidéo rendue avant validation porte un bandeau rouge « Version de travail — traduction à valider ».
+Le terme « Contenu local » est gardé en français dans les quatre langues (terme juridique).
+Les noms officiels (ARMP, ARSP et leurs dénominations complètes) et les titres des autorités
+(Président de la République, Première Ministre, Ministre) restent en français.
 
 PROCÉDURE DE VALIDATION
 1. Les traducteurs remplissent la colonne « Correction » de Validation_traductions_contenu_local.xlsx.
 2. Réimport :  python3 build/i18n/xlsx_io.py import Validation_traductions_contenu_local.xlsx
+   puis :  python3 build/i18n/maj_langues.py sorties   (régénère .srt, textes et tableau)
 3. Nouveau rendu sans bandeau : vider la valeur "draft" dans build/i18n/<code>.json, puis :
     SPOT_LANG=ln node render.js main90 16x9 sortie.mp4   (codes : ln, sw, lu, kg)
 4. Enregistrer la voix off native sur les mêmes timecodes que les sous-titres.

@@ -1,13 +1,13 @@
 Tshiluba — PROJET DE TRADUCTION À FAIRE VALIDER PAR UN TRADUCTEUR NATIF
 
-[00:00:00,300 → 00:00:06,800]
-FR : Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous : formalisez vos activités, développez vos compétences, renforcez votre compétitivité.
-LU : Ba-entrepreneurs ba Kongo, mpunga mipiamipia idi bua nuenu: enzayi midimu mu mikenji, vudijayi meji, koleshayi bukole buenu.
+[00:00:00,350 → 00:00:04,300]
+FR : Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous.
+LU : Ba-entrepreneurs ba Kongo, mpunga mipiamipia idi bua nuenu.
 
-[00:00:07,100 → 00:00:10,700]
-FR : Loi sur le contenu local : entrée en vigueur le 1er janvier 2027.
-LU : Mukenji bua contenu local: udi utuadija ku 1 ngondo wa kumpala 2027.
+[00:00:04,600 → 00:00:08,380]
+FR : Entrée en vigueur : le 30 décembre 2026.
+LU : Mukenji udi utuadija: 30 ngondo wa dikumi ne ibidi 2026.
 
-[00:00:11,000 → 00:00:14,700]
-FR : Le contenu local : nos talents, nos entreprises, notre avenir.
-LU : Contenu local: meji etu, bakompanyi betu, matuku atshilualua etu.
+[00:00:08,680 → 00:00:12,070]
+FR : Pour l’émergence de la classe moyenne, créons des champions locaux.
+LU : Bua classe moyenne ikole, tufuke bachampions ba mu ditunga.

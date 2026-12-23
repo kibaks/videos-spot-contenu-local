@@ -1,11 +1,11 @@
 1
-00:00:00,300 --> 00:00:06,800
-Bato ya mombongo ya Kongo, makoki ya sika ezali kofungwama mpo na bino: bosala na mibeko, bobakisa mayele, bolendisa bokasi na bino.
+00:00:00,350 --> 00:00:04,300
+Bato ya mombongo ya Kongo, makoki ya sika ezali kofungwama mpo na bino.
 
 2
-00:00:07,100 --> 00:00:10,700
-Mobeko na ntina na contenu local: ekobanda kosala 1 sánzá ya yambo 2027.
+00:00:04,600 --> 00:00:08,380
+Mobeko ekobanda kosala: 30 sánzá ya zomi na mibale 2026.
 
 3
-00:00:11,000 --> 00:00:14,700
-Contenu local: mayele na biso, bakompanyi na biso, mikolo ekoya na biso.
+00:00:08,680 --> 00:00:12,070
+Mpo ete classe moyenne ekola, tokela bachampions ya mboka.

@@ -1,3 +1,4 @@
+# HISTORIQUE (première version des textes) : ne plus lancer. La version à jour est produite par maj_langues.py.
 # Génère les fichiers de langue (projets de traduction — À FAIRE VALIDER PAR DES TRADUCTEURS NATIFS)
 import json, os
 D = os.path.dirname(os.path.abspath(__file__))

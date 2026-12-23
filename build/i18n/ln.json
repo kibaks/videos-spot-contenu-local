@@ -15,7 +15,7 @@
    "YA KONGO",
    "MOBEKO N° 26/018",
    "ya 30 sánzá ya motóbá 2026",
-   "na ntina na contenu local"
+   "na ntina na Contenu local"
   ],
   "pil": [
    "Bakompanyi ya Kongo",
@@ -46,8 +46,10 @@
    "label": "Bozwi esalemi na RDC"
   },
   "cal": {
-   "month": "SÁNZÁ YA YAMBO",
-   "ord": ""
+   "month": "ZOMI NA MIBALE",
+   "day": "30",
+   "ord": "",
+   "year": "2026"
   },
   "reg": {
    "pub": "Eteni ya Leta",
@@ -59,8 +61,10 @@
   },
   "fin": {
    "s1": "Contenu local",
-   "s2": "<span class=\"r\">mayele</span> na biso, <span class=\"r\">bakompanyi</span> na biso, <span class=\"r\">mikolo ekoya</span> na biso.",
-   "msg": "Liteya ya Autorité de Régulation des Marchés Publics"
+   "s2": "Mpo ete <span class=\"r\">classe moyenne</span> ekola,<br>tokela <span class=\"r\">bachampions ya mboka</span>.",
+   "msg": "Liteya ya Autorité de Régulation des Marchés Publics",
+   "site": "armp-rdc.cd",
+   "contact": "armpdg@armp-rdc.cd · +243 891 350 000<span>Immeuble Crown Tower, 4<sup style=\"font-size:.6em\">e</sup> niveau · Kinshasa-Gombe</span>"
   },
   "draft": "Version de travail — traduction à valider"
  },
@@ -75,7 +79,7 @@
   },
   "loi": {
    "kicker": "Bobongisi monene",
-   "title": "Mobeko n° 26/018 ya 30 sánzá ya motóbá 2026 na ntina na <span class=\"hl\">contenu local</span>",
+   "title": "Mobeko n° 26/018 ya 30 sánzá ya motóbá 2026 na ntina na <span class=\"hl\">Contenu local</span>",
    "lead": "Kobimisa biloko awa, kopesa misala awa mpe kobakisa bozwi na RDC."
   },
   "piliers": {
@@ -98,7 +102,7 @@
   },
   "autorites": {
    "kicker": "Bakonzi oyo basombaka mpo na Leta",
-   "title": "Bokotisa masengi ya <span class=\"hl\">contenu local</span> na bosombi ya Leta"
+   "title": "Bokotisa masengi ya <span class=\"hl\">Contenu local</span> na bosombi ya Leta"
   },
   "partenariats": {
    "kicker": "Bakompanyi ya mboka mpe ya mikili mosusu",
@@ -107,11 +111,11 @@
   },
   "investisseurs": {
    "kicker": "Bato oyo batiaka mbongo",
-   "title": "Kotia mbongo na Kongo, ezali mpe <span class=\"hl\">kokola elongo na Kongo</span>."
+   "title": "Bosalisa <span class=\"hl\">PME ya Kongo</span> na kokola."
   },
   "date": {
    "kicker": "Ebandeli ya mobeko",
-   "title": "Kobanda <span class=\"hl\">1 sánzá ya yambo 2027</span>",
+   "title": "Kobanda <span class=\"hl\">30 sánzá ya zomi na mibale 2026</span>",
    "lead": "Tomibongisa mpo ete bobongisi oyo ekoma solo."
   },
   "ensemble": {
@@ -147,11 +151,11 @@
   },
   "tv_aut": {
    "kicker": "Bakonzi oyo basombaka mpo na Leta",
-   "title": "Bokotisa <span class=\"hl\">contenu local</span> na bosombi ya Leta"
+   "title": "Bokotisa <span class=\"hl\">Contenu local</span> na bosombi ya Leta"
   },
   "tv_date": {
    "kicker": "Ebandeli ya mobeko",
-   "title": "Kobanda <span class=\"hl\">1 sánzá ya yambo 2027</span>",
+   "title": "Kobanda <span class=\"hl\">30 sánzá ya zomi na mibale 2026</span>",
    "lead": "Bosenga sango epai ya ARMP (eteni ya Leta) mpe ARSP (eteni ya bakompanyi ya bato)."
   },
   "cap_ent": {
@@ -164,41 +168,388 @@
    ]
   },
   "cap_date": {
-   "kicker": "Mobeko n° 26/018 na ntina na contenu local",
-   "title": "Ebandi kosala <span class=\"hl\">1 sánzá ya yambo 2027</span>",
+   "kicker": "Mobeko n° 26/018 na ntina na Contenu local",
+   "title": "Ebandi kosala <span class=\"hl\">30 sánzá ya zomi na mibale 2026</span>",
    "lead": "Boyeba mibeko mpe bomibongisa mpo na kotosa mikumba na bino."
+  },
+  "st_pat": {
+   "kicker": "Na makanisi ya Président de la République, Chef de l’État",
+   "l1": "Mobeko n° 26/018",
+   "l2": "ya 30 sánzá ya motóbá 2026<br>na ntina na Contenu local",
+   "n1": "Félix-Antoine TSHISEKEDI TSHILOMBO",
+   "r1": "Président de la République, Chef de l’État",
+   "n2": "Judith SUMINWA TULUKA",
+   "r2": "Première Ministre, Chef du Gouvernement"
+  },
+  "st_coo": {
+   "kicker": "Na boyangeli ya tekiniki",
+   "title": "Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises"
   }
  },
  "subs": {
   "main90": [
-   "Kongo etondi na bozwi: biloko ya mabele, mayele, makoki ya bana na yango mpe bakompanyi na yango.",
-   "Kasi bozwi oyo esengeli kobongwana mingi na misala, na makoki mpe na bolamu mpo na ekolo na biso.",
-   "Ezali na makanisi wana nde Republiki Demokratiki ya Kongo ezwi Mobeko n° 26/018 ya 30 sánzá ya motóbá 2026 na ntina na contenu local.",
-   "Contenu local ezali kotombola bakompanyi ya Kongo, kopesa motuya na mayele ya bana mboka, kolendisa biloko basalaka awa, kokela misala mpe kosalisa boyekoli ya tekinoloji ya sika.",
-   "Ezali mpe kokómisa bosombi ya Leta motuka ya solo ya bokoli ya nkita.",
-   "Bato ya mombongo ya Kongo, makoki ya sika ezali kofungwama mpo na bino. Bosala mombongo na mibeko, bobakisa mayele na bino mpe bolendisa bokasi na bino na zando.",
-   "Bakonzi oyo basombaka mpo na Leta, bokotisa masengi ya contenu local na bosombi ya Leta.",
+   "Kongo etondi na bozwi: biloko ya mabele, mayele mpe bakompanyi na yango.",
+   "Bozwi oyo esengeli kokoma misala, makoki mpe bolamu mpo na ekolo na biso.",
+   "Na makanisi ya Son Excellence Monsieur le Président de la République, Chef de l’État,",
+   "oyo Son Excellence Madame la Première Ministre, Chef du Gouvernement, azali kokokisa,",
+   "RDC ezwi Mobeko n° 26/018 ya 30 sánzá ya motóbá 2026 na ntina na Contenu local.",
+   "Contenu local ezali kotombola bakompanyi na biso, kopesa motuya na mayele na biso,",
+   "kobimisa biloko awa, kokela misala mpe kosalisa boyekoli ya tekinoloji ya sika.",
+   "Bato ya mombongo ya Kongo, makoki ya sika ezali kofungwama mpo na bino:",
+   "bosala mombongo na mibeko mpe bolendisa bokasi na bino na zando.",
+   "Bakonzi oyo basombaka mpo na Leta, bokotisa Contenu local na bosombi ya Leta.",
    "Bakompanyi ya mboka mpe ya mikili mosusu, botosa mikumba na bino mpe bosala boyokani ya ntango molai.",
-   "Bato oyo batiaka mbongo, contenu local ezali libyangi ya kotia mbongo mpo na ntango molai mpe kokola elongo na Kongo.",
-   "Kobanda 1 sánzá ya yambo 2027, tomibongisa mpo ete bobongisi oyo ekoma solo.",
-   "Na eteni ya Leta, ARMP nde ekotambwisa contenu local; na eteni ya bakompanyi ya bato, ezali ARSP.",
-   "Elongo, totonga nkita ya Kongo oyo ezali makasi koleka, oyo ezwi bato nyonso mpe oyo ezali na bokasi na zando.",
-   "Contenu local: mayele na biso, bakompanyi na biso, mikolo ekoya na biso.",
-   "Liteya ya Autorité de Régulation des Marchés Publics — ARMP."
+   "Bato oyo batiaka mbongo, bosalisa bakompanyi ya mike mpe ya katikati ya Kongo na kokola.",
+   "Kobanda 30 sánzá ya zomi na mibale 2026, tomibongisa mpo ete bobongisi oyo ekoma solo.",
+   "Na boyangeli ya tekiniki ya Son Excellence Monsieur le Ministre de l’Entrepreneuriat",
+   "et du Développement des Petites et Moyennes Entreprises,",
+   "botambwisi ya Contenu local epesami na ARMP na eteni ya Leta, mpe na ARSP na eteni ya bakompanyi ya bato.",
+   "Elongo, totonga nkita oyo ezali makasi koleka, oyo ezwi bato nyonso mpe oyo ezali na bokasi na zando.",
+   "Contenu local: mpo ete classe moyenne ekola, tokela bachampions ya mboka.",
+   "Liteya ya ARMP."
   ],
   "tv30": [
-   "Contenu local ezali kobimisa biloko awa, kopesa misala awa mpe kobakisa bozwi na RDC.",
-   "Yango nde mposa ya Mobeko n° 26/018 ya 30 sánzá ya motóbá 2026.",
-   "Bato ya mombongo ya Kongo, bomibongisa mpo na kozwa makoki ya sika.",
-   "Bakonzi oyo basombaka mpo na Leta, bokotisa contenu local na bosombi ya Leta.",
-   "Bato oyo batiaka mbongo, bokola elongo na Kongo.",
-   "Kobanda 1 sánzá ya yambo 2027, bosenga sango epai ya ARMP mpe ARSP.",
-   "Contenu local: mayele na biso, bakompanyi na biso, mikolo ekoya na biso. Liteya ya ARMP."
+   "Na makanisi ya Président de la République, Chef de l’État,",
+   "Republiki Demokratiki ya Kongo ezwi Mobeko na ntina na Contenu local.",
+   "Bato ya mombongo ya Kongo, bozwa makoki ya sika.",
+   "Bakonzi oyo basombaka mpo na Leta, bokotisa Contenu local na bosombi ya Leta.",
+   "Bato oyo batiaka mbongo, bosalisa bakompanyi ya mike mpe ya katikati ya Kongo na kokola.",
+   "Kobanda 30 sánzá ya zomi na mibale 2026, bosenga sango epai ya ARMP mpe ARSP.",
+   "Mpo ete classe moyenne ekola, tokela bachampions ya mboka."
   ],
   "caps15": [
-   "Bato ya mombongo ya Kongo, makoki ya sika ezali kofungwama mpo na bino: bosala na mibeko, bobakisa mayele, bolendisa bokasi na bino.",
-   "Mobeko na ntina na contenu local: ekobanda kosala 1 sánzá ya yambo 2027.",
-   "Contenu local: mayele na biso, bakompanyi na biso, mikolo ekoya na biso."
+   "Bato ya mombongo ya Kongo, makoki ya sika ezali kofungwama mpo na bino.",
+   "Mobeko ekobanda kosala: 30 sánzá ya zomi na mibale 2026.",
+   "Mpo ete classe moyenne ekola, tokela bachampions ya mboka."
+  ]
+ },
+ "durs": {
+  "main90": 90,
+  "tv30": 30,
+  "caps15": 15
+ },
+ "scenelist": {
+  "main90": [
+   [
+    "potentiel",
+    0,
+    "potentiel"
+   ],
+   [
+    "potentiel",
+    0,
+    "potentiel2"
+   ],
+   [
+    "patronage",
+    0,
+    "st_pat",
+    {
+     "pmAt": 3.3,
+     "lawAt": 7.0
+    }
+   ],
+   [
+    "piliers",
+    0,
+    "piliers",
+    {
+     "first": 0.9,
+     "gap": 1.1
+    }
+   ],
+   [
+    "entrepreneurs",
+    0,
+    "entrepreneurs",
+    {
+     "stepsAt": [
+      2.7,
+      3.3,
+      3.9
+     ]
+    }
+   ],
+   [
+    "autorites",
+    0,
+    "autorites",
+    {
+     "first": 0.9,
+     "gap": 0.45
+    }
+   ],
+   [
+    "partenariats",
+    0,
+    "partenariats"
+   ],
+   [
+    "investisseurs",
+    0,
+    "investisseurs"
+   ],
+   [
+    "date",
+    0,
+    "date"
+   ],
+   [
+    "coordination",
+    0,
+    "st_coo",
+    {
+     "pAt": 6.71,
+     "rAt": 7.97
+    }
+   ],
+   [
+    "ensemble",
+    0,
+    "ensemble"
+   ],
+   [
+    "fin",
+    0,
+    "fin",
+    {}
+   ]
+  ],
+  "tv30": [
+   [
+    "patronage",
+    0,
+    "st_pat",
+    {
+     "lawAt": 2.6
+    }
+   ],
+   [
+    "entrepreneurs",
+    0,
+    "tv_ent",
+    {
+     "stepsAt": [
+      0.9,
+      1.2,
+      1.5
+     ]
+    }
+   ],
+   [
+    "autorites",
+    0,
+    "tv_aut",
+    {
+     "first": 0.8,
+     "gap": 0.4
+    }
+   ],
+   [
+    "investisseurs",
+    0,
+    "investisseurs"
+   ],
+   [
+    "date",
+    0,
+    "tv_date"
+   ],
+   [
+    "fin",
+    0,
+    "fin",
+    {}
+   ]
+  ],
+  "caps15": [
+   [
+    "entrepreneurs",
+    0,
+    "cap_ent",
+    {
+     "stepsAt": [
+      1.2,
+      1.55,
+      1.9
+     ]
+    }
+   ],
+   [
+    "date",
+    0,
+    "cap_date"
+   ],
+   [
+    "fin",
+    0,
+    "fin",
+    {}
+   ]
+  ]
+ },
+ "scenetimes": {
+  "main90": [
+   0.0,
+   4.92,
+   9.53,
+   26.01,
+   34.66,
+   41.75,
+   46.1,
+   52.12,
+   57.12,
+   62.79,
+   75.61,
+   80.71
+  ],
+  "tv30": [
+   0.0,
+   7.52,
+   10.83,
+   14.97,
+   19.78,
+   24.58
+  ],
+  "caps15": [
+   0.0,
+   4.2,
+   8.28
+  ]
+ },
+ "sceneextra": {
+  "main90": {
+   "logoAt": 4.41
+  },
+  "tv30": {
+   "logoAt": 2.82
+  },
+  "caps15": {
+   "logoAt": 3.04
+  }
+ },
+ "subtimes": {
+  "main90": [
+   [
+    0.75,
+    5.27
+   ],
+   [
+    5.32,
+    9.87
+   ],
+   [
+    9.93,
+    15.8
+   ],
+   [
+    15.82,
+    21.3
+   ],
+   [
+    21.32,
+    26.35
+   ],
+   [
+    26.41,
+    30.89
+   ],
+   [
+    30.91,
+    35.01
+   ],
+   [
+    35.06,
+    39.12
+   ],
+   [
+    39.14,
+    42.1
+   ],
+   [
+    42.15,
+    46.45
+   ],
+   [
+    46.5,
+    52.46
+   ],
+   [
+    52.52,
+    57.47
+   ],
+   [
+    57.52,
+    63.14
+   ],
+   [
+    63.19,
+    67.67
+   ],
+   [
+    67.69,
+    70.5
+   ],
+   [
+    70.52,
+    75.96
+   ],
+   [
+    76.01,
+    81.05
+   ],
+   [
+    81.11,
+    85.61
+   ],
+   [
+    85.67,
+    87.35
+   ]
+  ],
+  "tv30": [
+   [
+    0.45,
+    3.7
+   ],
+   [
+    3.72,
+    7.88
+   ],
+   [
+    7.92,
+    11.2
+   ],
+   [
+    11.23,
+    15.34
+   ],
+   [
+    15.37,
+    20.15
+   ],
+   [
+    20.18,
+    24.95
+   ],
+   [
+    24.98,
+    28.15
+   ]
+  ],
+  "caps15": [
+   [
+    0.35,
+    4.3
+   ],
+   [
+    4.6,
+    8.38
+   ],
+   [
+    8.68,
+    12.07
+   ]
   ]
  }
 }

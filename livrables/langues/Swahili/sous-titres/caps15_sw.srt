@@ -1,11 +1,11 @@
 1
-00:00:00,300 --> 00:00:06,800
-Wajasiriamali wa Kikongomani, fursa mpya zinawasubiri: rasimisheni shughuli zenu, kuzeni ujuzi wenu, imarisheni ushindani wenu.
+00:00:00,350 --> 00:00:04,300
+Wajasiriamali wa Kikongomani, fursa mpya zinawasubiri.
 
 2
-00:00:07,100 --> 00:00:10,700
-Sheria kuhusu contenu local: inaanza kutumika tarehe 1 Januari 2027.
+00:00:04,600 --> 00:00:08,380
+Sheria inaanza kutumika: tarehe 30 Desemba 2026.
 
 3
-00:00:11,000 --> 00:00:14,700
-Contenu local: vipaji vyetu, makampuni yetu, mustakabali wetu.
+00:00:08,680 --> 00:00:12,070
+Kwa kuibuka kwa tabaka la kati, tuunde mabingwa wa ndani.
