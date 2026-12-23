@@ -1,0 +1,3 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();
+await Promise.all([['16x9',1920,1080],['9x16',1080,1920],['1x1',1080,1080]].map(async([f,w,h])=>{const p=await b.newPage({viewport:{width:w,height:h}});p.on('pageerror',e=>console.log('ERR',f,e.message));await p.goto(`http://localhost:8765/build/spot.html?cut=main90&fmt=${f}`);await p.waitForFunction('window.READY===true');
+for(const t of [22,61.5,67.5,89]){await p.evaluate(t=>seek(t),t);await p.screenshot({path:`/tmp/claude-0/s/055834469970/scratchpad/n_${f}_${t}.jpg`,type:'jpeg',quality:82});}}));await b.close();})();

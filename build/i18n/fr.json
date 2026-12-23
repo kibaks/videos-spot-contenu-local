@@ -15,7 +15,7 @@
    "DU CONGO",
    "LOI N° 26/018",
    "du 30 juin 2026",
-   "sur le contenu local"
+   "sur le Contenu local"
   ],
   "pil": [
    "Entreprises congolaises",
@@ -46,8 +46,10 @@
    "label": "Valeur créée en RDC"
   },
   "cal": {
-   "month": "JANVIER",
-   "ord": "er"
+   "month": "DÉCEMBRE",
+   "day": "30",
+   "ord": "",
+   "year": "2026"
   },
   "reg": {
    "pub": "Secteur public",
@@ -58,9 +60,11 @@
    "privFull": "Autorité de Régulation de la<br>Sous-traitance dans le secteur Privé"
   },
   "fin": {
-   "s1": "Le contenu local",
+   "s1": "Le Contenu local",
    "s2": "Pour l’<span class=\"r\">émergence</span> de la classe moyenne,<br>créons des <span class=\"r\">champions locaux</span>.",
-   "msg": "Un message de l’Autorité de Régulation des Marchés Publics"
+   "msg": "Un message de l’Autorité de Régulation des Marchés Publics",
+   "site": "armp-rdc.cd",
+   "contact": "armpdg@armp-rdc.cd · +243 891 350 000<span>Immeuble Crown Tower, 4<sup style=\"font-size:.6em\">e</sup> niveau · Kinshasa-Gombe</span>"
   },
   "draft": ""
  },
@@ -75,11 +79,11 @@
   },
   "loi": {
    "kicker": "Une réforme structurante",
-   "title": "La Loi n° 26/018 du 30 juin 2026 sur le <span class=\"hl\">contenu local</span>",
+   "title": "La Loi n° 26/018 du 30 juin 2026 sur le <span class=\"hl\">Contenu local</span>",
    "lead": "Produire localement, employer localement et créer davantage de valeur en RDC."
   },
   "piliers": {
-   "kicker": "Le contenu local, c’est…",
+   "kicker": "Le Contenu local, c’est…",
    "title": "Promouvoir, valoriser, encourager, créer, transférer."
   },
   "commande": {
@@ -98,7 +102,7 @@
   },
   "autorites": {
    "kicker": "Autorités contractantes",
-   "title": "Intégrez les exigences du <span class=\"hl\">contenu local</span> dans la commande publique"
+   "title": "Intégrez les exigences du <span class=\"hl\">Contenu local</span> dans la commande publique"
   },
   "partenariats": {
    "kicker": "Entreprises nationales et étrangères",
@@ -107,11 +111,11 @@
   },
   "investisseurs": {
    "kicker": "Investisseurs",
-   "title": "Investir au Congo, c’est aussi <span class=\"hl\">grandir avec le Congo</span>."
+   "title": "Contribuez à l’émergence des <span class=\"hl\">PME congolaises</span>."
   },
   "date": {
    "kicker": "Entrée en vigueur",
-   "title": "À compter du <span class=\"hl\">1<sup style=\"font-size:.55em\">er</sup> janvier 2027</span>",
+   "title": "À compter du <span class=\"hl\">30 décembre 2026</span>",
    "lead": "Préparons-nous à faire de cette réforme une réalité."
   },
   "ensemble": {
@@ -133,7 +137,7 @@
    ]
   },
   "tv1": {
-   "kicker": "Le contenu local",
+   "kicker": "Le Contenu local",
    "title": "Produire localement, <span class=\"hl\">employer localement</span>, créer de la valeur en RDC."
   },
   "tv_ent": {
@@ -147,11 +151,11 @@
   },
   "tv_aut": {
    "kicker": "Autorités contractantes",
-   "title": "Intégrez le <span class=\"hl\">contenu local</span> dans la commande publique"
+   "title": "Intégrez le <span class=\"hl\">Contenu local</span> dans la commande publique"
   },
   "tv_date": {
    "kicker": "Entrée en vigueur",
-   "title": "Dès le <span class=\"hl\">1<sup style=\"font-size:.55em\">er</sup> janvier 2027</span>",
+   "title": "Dès le <span class=\"hl\">30 décembre 2026</span>",
    "lead": "Informez-vous auprès de l’ARMP (secteur public) et de l’ARSP (secteur privé)."
   },
   "cap_ent": {
@@ -164,8 +168,8 @@
    ]
   },
   "cap_date": {
-   "kicker": "Loi n° 26/018 sur le contenu local",
-   "title": "Entrée en vigueur le <span class=\"hl\">1<sup style=\"font-size:.55em\">er</sup> janvier 2027</span>",
+   "kicker": "Loi n° 26/018 sur le Contenu local",
+   "title": "Entrée en vigueur le <span class=\"hl\">30 décembre 2026</span>",
    "lead": "Informez-vous et préparez-vous à respecter vos obligations."
   },
   "st1": {
@@ -182,7 +186,7 @@
   },
   "st4": {
    "kicker": "Loi n° 26/018 du 30 juin 2026",
-   "title": "Le <span class=\"hl\">contenu local</span>, une chance pour Mputu"
+   "title": "Le <span class=\"hl\">Contenu local</span>, une chance pour Mputu"
   },
   "st5": {
    "kicker": "Entrepreneurs congolais",
@@ -190,7 +194,7 @@
   },
   "st_cmd": {
    "kicker": "Commande publique",
-   "title": "Les autorités contractantes intègrent le <span class=\"hl\">contenu local</span>",
+   "title": "Les autorités contractantes intègrent le <span class=\"hl\">Contenu local</span>",
    "lead": "La commande publique au service de l’économie nationale."
   },
   "st_part": {
@@ -207,8 +211,8 @@
   },
   "st_pat": {
    "kicker": "Sous la vision du Président de la République, Chef de l’État",
-   "l1": "Loi n° 26/018 du 30 juin 2026",
-   "l2": "sur le contenu local",
+   "l1": "Loi n° 26/018 du 30 juin 2026",
+   "l2": "sur le Contenu local",
    "n1": "Félix-Antoine TSHISEKEDI TSHILOMBO",
    "r1": "Président de la République, Chef de l’État",
    "n2": "Judith SUMINWA TULUKA",
@@ -223,32 +227,32 @@
   "main90": [
    "Le Congo est riche de ses ressources, de ses talents, de ses compétences et du potentiel de ses entreprises.",
    "Mais cette richesse doit davantage se traduire en emplois, en opportunités et en prospérité pour notre nation.",
-   "C’est dans cette vision que la République démocratique du Congo s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.",
-   "Le contenu local, c’est promouvoir les entreprises congolaises, valoriser les compétences nationales, encourager la production locale, créer des emplois et favoriser le transfert de technologies.",
+   "C’est dans cette vision que la République démocratique du Congo s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le Contenu local.",
+   "Le Contenu local, c’est promouvoir les entreprises congolaises, valoriser les compétences nationales, encourager la production locale, créer des emplois et favoriser le transfert de technologies.",
    "C’est aussi faire de la commande publique un véritable moteur de développement économique.",
    "Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous. Formalisez vos activités, développez vos compétences et renforcez votre compétitivité.",
-   "Autorités contractantes, intégrez les exigences du contenu local dans la commande publique.",
+   "Autorités contractantes, intégrez les exigences du Contenu local dans la commande publique.",
    "Entreprises nationales et étrangères, respectez vos obligations et développez des partenariats durables.",
-   "Investisseurs, le contenu local est une invitation à investir durablement et à grandir avec le Congo.",
-   "À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.",
-   "Dans le secteur public, l’ARMP assure la régulation du contenu local ; dans le secteur privé, c’est l’ARSP.",
+   "Investisseurs, le Contenu local est une invitation à investir durablement et à grandir avec le Congo.",
+   "À compter du 30 décembre 2026, préparons-nous à faire de cette réforme une réalité.",
+   "Dans le secteur public, l’ARMP assure la régulation du Contenu local ; dans le secteur privé, c’est l’ARSP.",
    "Ensemble, construisons une économie congolaise plus forte, plus inclusive et plus compétitive.",
-   "Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.",
+   "Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.",
    "Un message de l’Autorité de Régulation des Marchés Publics — ARMP."
   ],
   "tv30": [
-   "Le contenu local, c’est produire localement, employer localement et créer davantage de valeur en RDC.",
+   "Le Contenu local, c’est produire localement, employer localement et créer davantage de valeur en RDC.",
    "C’est l’ambition de la Loi n° 26/018 du 30 juin 2026.",
    "Entrepreneurs congolais, préparez-vous à saisir les nouvelles opportunités.",
-   "Autorités contractantes, intégrez le contenu local dans la commande publique.",
+   "Autorités contractantes, intégrez le Contenu local dans la commande publique.",
    "Investisseurs, grandissez avec le Congo.",
-   "Dès le 1er janvier 2027, informez-vous auprès de l’ARMP et de l’ARSP.",
-   "Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux. Un message de l’ARMP."
+   "Dès le 30 décembre 2026, informez-vous auprès de l’ARMP et de l’ARSP.",
+   "Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux. Un message de l’ARMP."
   ],
   "caps15": [
    "Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous : formalisez vos activités, développez vos compétences, renforcez votre compétitivité.",
-   "Loi sur le contenu local : entrée en vigueur le 1er janvier 2027.",
-   "Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux."
+   "Loi sur le Contenu local : entrée en vigueur le 30 décembre 2026.",
+   "Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux."
   ]
  },
  "subtimes": {
@@ -516,16 +520,16 @@
  "subs_vo": {
   "tv30": [
    "Sous la vision du Président de la République, Chef de l’État,",
-   "la République démocratique du Congo s’est dotée de la Loi sur le contenu local.",
+   "la République démocratique du Congo s’est dotée de la Loi sur le Contenu local.",
    "Entrepreneurs congolais, saisissez les nouvelles opportunités.",
-   "Autorités contractantes, intégrez le contenu local dans la commande publique.",
+   "Autorités contractantes, intégrez le Contenu local dans la commande publique.",
    "Investisseurs, grandissez avec le Congo.",
-   "Dès le 1er janvier 2027, informez-vous auprès de l’ARMP et de l’ARSP.",
+   "Dès le 30 décembre 2026, informez-vous auprès de l’ARMP et de l’ARSP.",
    "Pour l’émergence de la classe moyenne, créons des champions locaux."
   ],
   "caps15": [
    "Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous.",
-   "Entrée en vigueur : le 1er janvier 2027.",
+   "Entrée en vigueur : le 30 décembre 2026.",
    "Pour l’émergence de la classe moyenne, créons des champions locaux."
   ],
   "main90": [
@@ -533,20 +537,20 @@
    "Cette richesse doit devenir emplois, opportunités et prospérité pour notre nation.",
    "Sous la vision de Son Excellence Monsieur le Président de la République, Chef de l’État,",
    "matérialisée par Son Excellence Madame la Première Ministre, Chef du Gouvernement,",
-   "la RDC s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.",
-   "Le contenu local, c’est promouvoir nos entreprises, valoriser nos compétences,",
+   "la RDC s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le Contenu local.",
+   "Le Contenu local, c’est promouvoir nos entreprises, valoriser nos compétences,",
    "produire localement, créer des emplois et transférer les technologies.",
    "Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous :",
    "formalisez-vous et renforcez votre compétitivité.",
-   "Autorités contractantes, intégrez le contenu local dans la commande publique.",
+   "Autorités contractantes, intégrez le Contenu local dans la commande publique.",
    "Entreprises nationales et étrangères, respectez vos obligations et bâtissez des partenariats durables.",
    "Investisseurs, investissez durablement et grandissez avec le Congo.",
-   "À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.",
+   "À compter du 30 décembre 2026, préparons-nous à faire de cette réforme une réalité.",
    "Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat",
    "et du Développement des Petites et Moyennes Entreprises,",
-   "la régulation du contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.",
+   "la régulation du Contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.",
    "Ensemble, construisons une économie plus forte, plus inclusive et plus compétitive.",
-   "Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.",
+   "Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.",
    "Un message de l’ARMP."
   ],
   "story90": [
@@ -555,18 +559,18 @@
    "Son rêve : grandir, créer des emplois et équiper les écoles du pays.",
    "Sous la vision de Son Excellence Monsieur le Président de la République, Chef de l’État,",
    "matérialisée par Son Excellence Madame la Première Ministre, Chef du Gouvernement,",
-   "la RDC s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.",
+   "la RDC s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le Contenu local.",
    "Avec cette loi, le rêve de Mputu devient possible.",
    "L’atelier de Mputu se formalise pour saisir les nouvelles opportunités.",
-   "Car désormais, les autorités contractantes intègrent le contenu local dans la commande publique.",
+   "Car désormais, les autorités contractantes intègrent le Contenu local dans la commande publique.",
    "Entreprises nationales et étrangères bâtissent des partenariats durables et partagent leur savoir-faire.",
    "Investir au Congo, c’est aussi grandir avec le Congo.",
-   "À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.",
+   "À compter du 30 décembre 2026, préparons-nous à faire de cette réforme une réalité.",
    "Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat",
    "et du Développement des Petites et Moyennes Entreprises,",
-   "la régulation du contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.",
+   "la régulation du Contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.",
    "À l’image de Mputu, faisons grandir nos talents et nos entreprises.",
-   "Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.",
+   "Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.",
    "Un message de l’ARMP."
   ]
  },
@@ -630,7 +634,11 @@
    [
     "patronage",
     0,
-    "st_pat"
+    "st_pat",
+    {
+     "pmAt": 3.3,
+     "lawAt": 7.0
+    }
    ],
    [
     "piliers",
@@ -755,7 +763,11 @@
    [
     "patronage",
     0,
-    "st_pat"
+    "st_pat",
+    {
+     "pmAt": 3.3,
+     "lawAt": 7.0
+    }
    ],
    [
     "photo",

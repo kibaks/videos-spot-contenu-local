@@ -16,39 +16,39 @@ TEXTS = {
  'main90': [
   'Le Congo est riche de ses ressources, de ses talents et de ses entreprises.',
   'Cette richesse doit devenir emplois, opportunités et prospérité pour notre nation.',
-  'Sous la vision de Son Excellence Monsieur le Président de la République, Chef de l’État, matérialisée par Son Excellence Madame la Première Ministre, Chef du Gouvernement, la RDC s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.',
-  'Le contenu local, c’est promouvoir nos entreprises, valoriser nos compétences, produire localement, créer des emplois et transférer les technologies.',
+  'Sous la vision de Son Excellence Monsieur le Président de la République, Chef de l’État, matérialisée par Son Excellence Madame la Première Ministre, Chef du Gouvernement, la RDC s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le Contenu local.',
+  'Le Contenu local, c’est promouvoir nos entreprises, valoriser nos compétences, produire localement, créer des emplois et transférer les technologies.',
   'Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous : formalisez-vous et renforcez votre compétitivité.',
-  'Autorités contractantes, intégrez le contenu local dans la commande publique.',
+  'Autorités contractantes, intégrez le Contenu local dans la commande publique.',
   'Entreprises nationales et étrangères, respectez vos obligations et bâtissez des partenariats durables.',
-  'Investisseurs, investissez durablement et grandissez avec le Congo.',
-  'À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.',
-  'Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises, la régulation du contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.',
+  'Investisseurs, contribuez à l’émergence des PME congolaises.',
+  'À compter du 30 décembre 2026, préparons-nous à faire de cette réforme une réalité.',
+  'Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises, la régulation du Contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.',
   'Ensemble, construisons une économie plus forte, plus inclusive et plus compétitive.',
-  'Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.',
+  'Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.',
   'Un message de l’ARMP.'],
  'tv30': [
-  'Sous la vision du Président de la République, Chef de l’État, la République démocratique du Congo s’est dotée de la Loi sur le contenu local.',
+  'Sous la vision du Président de la République, Chef de l’État, la République démocratique du Congo s’est dotée de la Loi sur le Contenu local.',
   'Entrepreneurs congolais, saisissez les nouvelles opportunités.',
-  'Autorités contractantes, intégrez le contenu local dans la commande publique.',
-  'Investisseurs, grandissez avec le Congo.',
-  'Dès le 1er janvier 2027, informez-vous auprès de l’ARMP et de l’ARSP.',
+  'Autorités contractantes, intégrez le Contenu local dans la commande publique.',
+  'Investisseurs, contribuez à l’émergence des PME congolaises.',
+  'Dès le 30 décembre 2026, informez-vous auprès de l’ARMP et de l’ARSP.',
   'Pour l’émergence de la classe moyenne, créons des champions locaux.'],
  'caps15': [
   'Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous.',
-  'Entrée en vigueur : le 1er janvier 2027.',
+  'Entrée en vigueur : le 30 décembre 2026.',
   'Pour l’émergence de la classe moyenne, créons des champions locaux.'],
 }
 CFG = {'main90': dict(fixed=True, lead=0.8, pause=0.7, tail=3.0, lens=[1.15, 1.12, 1.09, 1.06]),
        'tv30':   dict(fixed=True, lead=0.5, pause=0.45, tail=2.2, lens=[1.1, 1.06, 1.03, 1.0]),
        'caps15': dict(fixed=True, lead=0.4, pause=0.5, tail=1.2, lens=[1.18, 1.14, 1.1, 1.06])}
 # montage du spot TV avec voix : on ouvre directement sur la scène de la loi (6 scènes pour 6 phrases)
-SCENELIST = {'tv30': [['patronage', 0, 'st_pat'], ['entrepreneurs', 0, 'tv_ent', {'stepsAt': [.9, 1.2, 1.5]}],
+SCENELIST = {'tv30': [['patronage', 0, 'st_pat', {'lawAt': 2.6}], ['entrepreneurs', 0, 'tv_ent', {'stepsAt': [.9, 1.2, 1.5]}],
                       ['autorites', 0, 'tv_aut', {'first': .8, 'gap': .4}], ['investisseurs', 0, 'investisseurs'],
                       ['date', 0, 'tv_date'], ['fin', 0, 'fin', {}]]}
 
 # spot 90 s : la scène de la loi devient la scène « Sous la vision du Président de la République » (logos officiels animés)
-SCENELIST['main90'] = [['potentiel', 0, 'potentiel'], ['potentiel', 0, 'potentiel2'], ['patronage', 0, 'st_pat'],
+SCENELIST['main90'] = [['potentiel', 0, 'potentiel'], ['potentiel', 0, 'potentiel2'], ['patronage', 0, 'st_pat', {'pmAt': 3.3, 'lawAt': 7.0}],
                        ['piliers', 0, 'piliers', {'first': .9, 'gap': 1.1}],
                        ['entrepreneurs', 0, 'entrepreneurs', {'stepsAt': [2.7, 3.3, 3.9]}], ['autorites', 0, 'autorites', {'first': .9, 'gap': .45}],
                        ['partenariats', 0, 'partenariats'], ['investisseurs', 0, 'investisseurs'], ['date', 0, 'date'],

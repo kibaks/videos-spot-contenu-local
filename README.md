@@ -1,6 +1,6 @@
-# Spot de sensibilisation sur le contenu local — ARMP
+# Spot de sensibilisation sur le Contenu local — ARMP
 
-Sources de production des spots audiovisuels de sensibilisation à la **Loi n° 26/018 du 30 juin 2026 sur le contenu local** (RDC), réalisés pour l'Autorité de Régulation des Marchés Publics (ARMP) d'après le TDR et la charte graphique ARMP (bleu #1d4d93, rouge #e1000d, ors ; Poppins et Cinzel).
+Sources de production des spots audiovisuels de sensibilisation à la **Loi n° 26/018 du 30 juin 2026 sur le Contenu local** (RDC), réalisés pour l'Autorité de Régulation des Marchés Publics (ARMP) d'après le TDR et la charte graphique ARMP (bleu #1d4d93, rouge #e1000d, ors ; Poppins et Cinzel).
 
 > Projet soumis à la validation juridique, technique et communicationnelle de l'ARMP avant diffusion (TDR § XII). Les personnages de l'histoire « L'atelier de Mputu » sont fictifs et générés par IA. Les portraits du Chef de l'État et de la Première Ministre sont des photos officielles, non modifiées.
 
@@ -14,7 +14,7 @@ Le spot « L’atelier de Mputu » (90 s, ouverture Gare centrale et immeuble So
 | 9:16 (Stories, TikTok, WhatsApp) | `ARMP_ContenuLocal_histoire_Mputu_9x16.mp4` |
 | 1:1 (Facebook, Instagram) | `ARMP_ContenuLocal_histoire_Mputu_1x1.mp4` |
 
-Les spots explicatifs (sans histoire, uniquement l'explication du contenu local), avec la même voix clonée, les mêmes scènes « vision » et « coordination technique », le logo officiel ARMP « République démocratique du Congo · Primature » (vecteurs extraits de la charte ; logo blanc monochrome sur fonds foncés, couleur sur fonds clairs) et le slogan « Pour l’émergence de la classe moyenne, créons des champions locaux », sont dans `livrables/videos_explicatifs/` :
+Les spots explicatifs (sans histoire, uniquement l'explication du Contenu local), avec la même voix clonée, les mêmes scènes « vision » et « coordination technique », le logo officiel ARMP « République démocratique du Congo · Primature » (vecteurs extraits de la charte ; logo blanc monochrome sur fonds foncés, couleur sur fonds clairs) et le slogan « Pour l’émergence de la classe moyenne, créons des champions locaux », sont dans `livrables/videos_explicatifs/` :
 
 | Durée | Fichiers (16x9, 9x16, 1x1) |
 |---|---|

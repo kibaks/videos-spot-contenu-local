@@ -136,9 +136,10 @@ html,body{background:#000;overflow:hidden}
 .endlogo{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center}
 .f169 .endlogo img{width:1000px}.f916 .endlogo img{width:900px}.f11 .endlogo img{width:820px}
 .msg{font-weight:400;color:#33476b}
-.f169 .msg{font-size:34px;margin-top:40px}.f916 .msg{font-size:36px;margin-top:40px;padding:0 80px}.f11 .msg{font-size:27px;margin-top:20px;padding:0 60px}
+.f169 .msg{font-size:30px;margin-top:30px}.f916 .msg{font-size:36px;margin-top:40px;padding:0 80px}.f11 .msg{font-size:27px;margin-top:20px;padding:0 60px}
 .url{font-weight:700;color:var(--blue);letter-spacing:.04em}
-.f169 .url{font-size:36px;margin-top:16px}.f916 .url{font-size:38px;margin-top:16px}.f11 .url{font-size:28px;margin-top:10px}
+.f169 .url{font-size:54px;margin-top:20px}.f916 .url{font-size:58px;margin-top:22px}.f11 .url{font-size:42px;margin-top:12px}
+.ctc{font-weight:600;color:var(--navy);line-height:1.5}.ctc span{display:block;font-weight:400;font-size:.86em;color:#33476b}.f169 .ctc{font-size:32px;margin-top:10px}.f916 .ctc{font-size:33px;margin-top:14px;padding:0 60px}.f11 .ctc{font-size:25px;margin-top:6px;padding:0 30px}
 /* overlays */
 #bug{position:absolute;z-index:50;display:flex;align-items:center}
 #bug img{display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5)) drop-shadow(0 3px 10px rgba(0,0,0,.45))}#bug .bc{display:none}#bug.light .bc{display:block;filter:none}#bug.light .bw{display:none}
@@ -186,7 +187,7 @@ html,body{background:#000;overflow:hidden}
 .lg-armp img.armps{height:100%;width:auto}.lg-armp img.armpm{height:64%;width:auto}
 /* logo officiel ARMP « République démocratique du Congo · Primature » : vecteurs extraits tels quels de la charte (papier en-tête) */
 .afull{display:block;width:var(--w)}.afull img{display:block;width:100%;height:auto}
-.f169 .endlogo .afull{--w:1000px}.f916 .endlogo .afull{--w:900px}.f11 .endlogo .afull{--w:800px}
+.f169 .endlogo .afull{--w:820px}.f916 .endlogo .afull{--w:840px}.f11 .endlogo .afull{--w:640px}
 .endlogo .afull img{width:100%!important}.end .ribbon{margin-left:auto!important;margin-right:auto!important;transform-origin:50% 50%!important}
 .f169 .half .afull{--w:560px}.f916 .half .afull{--w:560px}.f11 .half .afull{--w:430px}
 .lg-arsp img{height:100%;width:auto}
@@ -248,8 +249,14 @@ html,body{background:#000;overflow:hidden}
 .f169 .half .lgwrap{margin:40px 0 24px}.f169 .half.l .lg{--h:190px}.f169 .half.r .lgwrap{padding:26px 34px}.f169 .half.r .lg{--h:170px}
 .f916 .half .lgwrap{margin:26px 0 14px}.f916 .half.l .lg{--h:170px}.f916 .half.r .lgwrap{padding:22px 30px}.f916 .half.r .lg{--h:160px}
 .f11 .half .lgwrap{margin:12px 0 8px}.f11 .half.l .lg{--h:104px}.f11 .half.r .lgwrap{padding:12px 18px}.f11 .half.r .lg{--h:92px}
-/* bandeau à deux logos (Présidence, Primature) */
-.f916 .pat .pstrip{height:170px;top:1300px}.f11 .pat .pstrip{height:136px;top:716px}.f11 .pat .pk{font-size:21px;letter-spacing:.06em}
+/* scène « vision » sans bandeau de logos : portraits agrandis et recentrés */
+.f169 .pat .pmain{top:190px!important;height:640px!important}.f169 .pat .pk{top:86px!important}.f169 .pat .pc.pres,.f169 .pat .pres .ph{width:500px}.f169 .pat .pres .ph{height:580px}.f169 .pat .pc.pm,.f169 .pat .pm .ph{width:300px}.f169 .pat .pm .ph{height:350px}.f169 .pat .pm figcaption b{font-size:21px}.f169 .pat .pm figcaption span{font-size:17px}
+.f916 .pat .pk{top:230px!important}.f916 .pat .pmain{top:350px!important;gap:44px 40px}.f916 .pat .pctr .seal{width:260px;height:260px}.f916 .pat .pc.pres,.f916 .pat .pres .ph{width:540px}.f916 .pat .pres .ph{height:590px}.f916 .pat .pc.pm,.f916 .pat .pm .ph{width:340px}.f916 .pat .pm .ph{height:390px}
+.f11 .pat .pk{font-size:21px;letter-spacing:.06em;top:56px!important}.f11 .pat .pmain{top:130px!important;height:680px!important}.f11 .pat .pc.pres,.f11 .pat .pres .ph{width:360px}.f11 .pat .pres .ph{height:440px}.f11 .pat .pc.pm,.f11 .pat .pm .ph{width:210px}.f11 .pat .pm .ph{height:250px}.f11 .pat .pctr{width:400px}.f11 .pat .pl1{font-size:25px}.f11 .pat .pctr .seal{width:220px;height:220px}
+.plr{width:46%;height:6px;border-radius:4px;margin:22px auto;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold))}
+.f169 .pat .pctr{width:640px}.f169 .pat .pl1{font-size:43px;margin-top:0;white-space:nowrap}.f169 .pat .pl2{font-size:40px}
+.f916 .pat .pl1{font-size:56px;margin-top:0}.f916 .pat .pl2{font-size:46px}.f916 .pat .pctr{margin-bottom:16px}
+.f11 .pat .pl1{white-space:normal;font-size:34px;margin-top:0}.f11 .pat .pl2{font-size:28px}.f11 .plr{margin:14px auto;height:4px}
 /* ===== Scène « coordination technique » : Ministre, puis ARMP / ARSP ===== */
 .coo .cm{position:absolute;display:flex}.coo .cph{position:relative;flex:none;overflow:hidden;background:linear-gradient(160deg,#dfe9f7,#a9c0e2);border:4px solid var(--gold2);box-shadow:0 24px 60px rgba(0,0,0,.35)}
 .coo .cph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 92%}
@@ -444,7 +451,7 @@ SCENES.loi = (T)=>{
   }};
 };
 
-/* 3. Piliers du contenu local */
+/* 3. Piliers du Contenu local */
 SCENES.piliers = (T)=>{
   const items=['factory','cap','box','people','tech'].map((k,i)=>[k,L.ui.pil[i]]);
   const n=el(`<section class="scene bg-white"><div class="band"></div><div class="ptitle txt" style="width:auto"><div class="kicker">${T.kicker||''}</div><div class="title">${T.title}</div></div><div class="pillars">${items.map(it=>`<div class="pil">${icon(it[0],'#1d4d93',6)}<b>${it[1]}</b></div>`).join('')}</div></section>`);
@@ -599,7 +606,7 @@ SCENES.investisseurs = (T)=>{
   }};
 };
 
-/* 9. Date : 1er janvier 2027 */
+/* 9. Date : 30 décembre 2026 */
 SCENES.date = (T)=>{
   const n=el(`<section class="scene bg-blue"><div class="row"><div class="vis"></div>${textBlock(T)}</div></section>`);
   const wm=bgWM(n,'#ffffff');
@@ -610,8 +617,8 @@ SCENES.date = (T)=>{
    <path d="M150 154a34 34 0 0 1 34-34h352a34 34 0 0 1 34 34v96H150z" fill="#e1000d"/>
    <rect x="230" y="90" width="22" height="70" rx="11" fill="#0f2c5c"/><rect x="468" y="90" width="22" height="70" rx="11" fill="#0f2c5c"/>
    <text x="360" y="222" text-anchor="middle" fill="#fff" font-family="Cinzel" font-weight="700" font-size="44" letter-spacing="4" class="fit" data-w="380">${L.ui.cal.month}</text>
-   <text class="num" x="360" y="470" text-anchor="middle" fill="#0f2c5c" font-family="Poppins" font-weight="800" font-size="210">1${L.ui.cal.ord?`<tspan font-size="90" dy="-90">${L.ui.cal.ord}</tspan>`:''}</text>
-   <text class="yr" x="360" y="560" text-anchor="middle" fill="#b37e10" font-family="Poppins" font-weight="700" font-size="56" letter-spacing="10">2027</text></g>
+   <text class="num" x="360" y="470" text-anchor="middle" fill="#0f2c5c" font-family="Poppins" font-weight="800" font-size="210">${L.ui.cal.day||1}${L.ui.cal.ord?`<tspan font-size="90" dy="-90">${L.ui.cal.ord}</tspan>`:''}</text>
+   <text class="yr" x="360" y="560" text-anchor="middle" fill="#b37e10" font-family="Poppins" font-weight="700" font-size="56" letter-spacing="10">${L.ui.cal.year||2027}</text></g>
   </svg>`;
   const o=bindText(n); const cal=vis.querySelector('.cal'), rays=vis.querySelector('.rays');
   return {node:n, update(lt){
@@ -675,42 +682,24 @@ function popLogo(e, lt, t0){
 function relPos(e, root){let x=0,y=0;while(e&&e!==root){x+=e.offsetLeft;y+=e.offsetTop;e=e.offsetParent;}return [x,y];}
 
 /* Scène : sous le haut patronage du Chef de l'État */
-SCENES.patronage = (T)=>{
+SCENES.patronage = (T)=>{   // « vision » : le Chef de l'État ouvre, la Première Ministre et la Loi arrivent quand la voix les nomme (pmAt, lawAt)
   const n=el(`<section class="scene bg-blue pat">
     <div class="pk kicker">${T.kicker||''}</div>
     <div class="pmain">
       <figure class="pc pres"><div class="ph"><img src="${OFF}president.jpg"></div><figcaption><b>${T.n1||''}</b><span>${T.r1||''}</span></figcaption></figure>
-      <div class="pctr">${sealHTML('presidence')}<div class="plaw"><div class="pl1">${T.l1||''}</div><div class="pl2">${T.l2||''}</div></div></div>
+      <div class="pctr"><div class="plaw"><div class="pl1">${T.l1||''}</div><div class="plr"></div><div class="pl2">${T.l2||''}</div></div></div>
       <figure class="pc pm"><div class="ph"><img src="${OFF}premiere_ministre.jpg"></div><figcaption><b>${T.n2||''}</b><span>${T.r2||''}</span></figcaption></figure>
     </div>
-    <div class="pstrip">${['presidence','primature'].map(k=>`<div class="pcell">${logoHTML(k)}</div>`).join('')}</div>
-    <div class="glow"></div><div class="bigseal">${sealHTML('presidence')}</div>
   </section>`);
-  const wm=bgWM(n,'#ffffff');
-  const pk=n.querySelector('.pk'), big=n.querySelector('.bigseal'), glow=n.querySelector('.glow'), slot=n.querySelector('.pctr .seal');
-  const pres=n.querySelector('.pc.pres'), pm=n.querySelector('.pc.pm'), law=[...n.querySelectorAll('.plaw > div')];
-  const strip=n.querySelector('.pstrip'), cells=[...n.querySelectorAll('.pcell .lg')];
-  const kw=splitWords(pk); let geo=null;
+  const wm=bgWM(n,'#ffffff'), kw=splitWords(n.querySelector('.pk')), pres=n.querySelector('.pc.pres'), pm=n.querySelector('.pc.pm'), l1=n.querySelector('.pl1'), l2=n.querySelector('.pl2'), lr=n.querySelector('.plr');
   return {node:n, update(lt,dur){
-    if(!geo){ const [sx,sy]=relPos(slot,n); geo={cx:sx+slot.offsetWidth/2, cy:sy+slot.offsetHeight/2, w:slot.offsetWidth, bw:big.offsetWidth, W:n.offsetWidth, H:n.offsetHeight}; }
-    // 1. sceau en grand au centre, puis glissement vers sa place
-    animSeal(big.querySelector('.seal'), lt, .1, 1.15);
-    const m=eio(pr(lt,1.35,2.0)), a0=eo(pr(lt,0,.45));
-    const tx=(geo.cx-geo.W/2)*m, ty=(geo.cy-geo.H/2)*m, sc=(1-m)*(.55+.45*a0)+m*(geo.w/geo.bw);
-    big.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`; big.style.opacity=lt<2.0?a0:0;
-    glow.style.transform=`translate(${tx}px,${ty}px) scale(${(.6+.9*eo(pr(lt,.2,1.4)))*sc})`; glow.style.opacity=(1-m)*eo(pr(lt,.2,.9))*.9;
-    slot.style.opacity=lt>=2.0?1:0; slot.querySelectorAll('img').forEach(i=>{i.style.opacity=1;i.style.transform='none';i.style.maskImage=i.style.webkitMaskImage='none'});
-    // 2. titre, portraits, intitulé de la loi
-    wordsIn(kw, lt, .25, .07, .6, 20);
-    [[pres,-1,1.55],[pm,1,1.75]].forEach(([f,d,t0])=>{const p=eo(pr(lt,t0,t0+.8)); f.style.opacity=p; f.style.transform=`translateX(${(1-p)*d*90}px)`;
-      const im=f.querySelector('img'); im.style.transform=`scale(${1.1-.08*cl(lt/Math.max(dur,1))})`;
-      const ph=f.querySelector('.ph'); ph.style.clipPath=`inset(0 ${d>0?0:(1-p)*100}% 0 ${d>0?(1-p)*100:0}%)`;
-      fadeUp(f.querySelector('figcaption'), lt, t0+.55, .6, 16);});
-    law.forEach((e,i)=>fadeUp(e, lt, 2.05+i*.2, .6, 22));
-    // 3. bandeau des institutions : ouverture, logos un à un, reflet doré
-    const sp=eio(pr(lt,2.7,3.2)); strip.style.transform=`scaleX(${.04+.96*sp})`; strip.style.opacity=pr(lt,2.7,2.85);
-    cells.forEach((c,i)=>popLogo(c, lt, 3.05+i*.24));
-    strip.style.setProperty('--sh', `${eio(pr(lt,4.4,5.4))*560}%`);
+    wordsIn(kw, lt, .3, .07, .6, 20);
+    [[pres,-1,.55],[pm,1,T.pmAt||.95]].forEach(([f,d,t0])=>{const p=eo(pr(lt,t0,t0+.8)); f.style.opacity=p; f.style.transform=`translateX(${(1-p)*d*90}px)`;
+      f.querySelector('img').style.transform=`scale(${1.1-.08*cl(lt/Math.max(dur,1))})`;
+      f.querySelector('.ph').style.clipPath=`inset(0 ${d>0?0:(1-p)*100}% 0 ${d>0?(1-p)*100:0}%)`;
+      fadeUp(f.querySelector('figcaption'), lt, t0+.5, .6, 16);});
+    const a=T.lawAt||2; fadeUp(l1, lt, a, .6, 22); lr.style.transform=`scaleX(${eo(pr(lt,a+.2,a+.9))})`; fadeUp(l2, lt, a+.35, .6, 22);
+    wm.style.transform=`translateX(${lt*5}px)`;
   }};
 };
 
@@ -774,7 +763,7 @@ SCENES.fin = (T)=>{
   const n=el(`<section class="scene bg-white"><div class="end">
      <div class="sl"><div class="slogan1">${T.s1||L.ui.fin.s1}</div><div class="ribbon"></div><div class="slogan2">${T.s2||L.ui.fin.s2}</div></div>
    </div>
-   <div class="endlogo">${logoHTML('armpfull')}<div class="msg">${T.msg||L.ui.fin.msg}</div><div class="url">www.armp.cd</div></div>
+   <div class="endlogo">${logoHTML('armpfull')}<div class="msg">${T.msg||L.ui.fin.msg}</div><div class="url">${(L.ui.fin.site||'armp-rdc.cd')}</div><div class="ctc">${L.ui.fin.contact||''}</div></div>
   </section>`);
   const wm=bgWM(n,'#1d4d93');
   const sl=n.querySelector('.sl'), s1=n.querySelector('.slogan1'), rb=n.querySelector('.ribbon'), s2=n.querySelector('.slogan2'), lg=n.querySelector('.endlogo');
@@ -817,17 +806,17 @@ const CUTS = {
  ], subs:[
   [0.5,6.2,'Le Congo est riche de ses ressources, de ses talents, de ses compétences et du potentiel de ses entreprises.'],
   [6.4,12.6,'Mais cette richesse doit davantage se traduire en emplois, en opportunités et en prospérité pour notre nation.'],
-  [12.8,19.6,'C’est dans cette vision que la République démocratique du Congo s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le contenu local.'],
-  [19.8,28.6,'Le contenu local, c’est promouvoir les entreprises congolaises, valoriser les compétences nationales, encourager la production locale, créer des emplois et favoriser le transfert de technologies.'],
+  [12.8,19.6,'C’est dans cette vision que la République démocratique du Congo s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le Contenu local.'],
+  [19.8,28.6,'Le Contenu local, c’est promouvoir les entreprises congolaises, valoriser les compétences nationales, encourager la production locale, créer des emplois et favoriser le transfert de technologies.'],
   [28.8,33.4,'C’est aussi faire de la commande publique un véritable moteur de développement économique.'],
   [33.6,42.0,'Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous. Formalisez vos activités, développez vos compétences et renforcez votre compétitivité.'],
-  [42.2,47.2,'Autorités contractantes, intégrez les exigences du contenu local dans la commande publique.'],
+  [42.2,47.2,'Autorités contractantes, intégrez les exigences du Contenu local dans la commande publique.'],
   [47.4,52.6,'Entreprises nationales et étrangères, respectez vos obligations et développez des partenariats durables.'],
-  [52.8,59.4,'Investisseurs, le contenu local est une invitation à investir durablement et à grandir avec le Congo.'],
-  [59.6,65.2,'À compter du 1er janvier 2027, préparons-nous à faire de cette réforme une réalité.'],
-  [65.4,72.4,'Dans le secteur public, l’ARMP assure la régulation du contenu local ; dans le secteur privé, c’est l’ARSP.'],
+  [52.8,59.4,'Investisseurs, le Contenu local est une invitation à investir durablement et à grandir avec le Congo.'],
+  [59.6,65.2,'À compter du 30 décembre 2026, préparons-nous à faire de cette réforme une réalité.'],
+  [65.4,72.4,'Dans le secteur public, l’ARMP assure la régulation du Contenu local ; dans le secteur privé, c’est l’ARSP.'],
   [72.6,77.8,'Ensemble, construisons une économie congolaise plus forte, plus inclusive et plus compétitive.'],
-  [78.0,82.4,'Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.'],
+  [78.0,82.4,'Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.'],
   [82.6,86.8,'Un message de l’Autorité de Régulation des Marchés Publics — ARMP.']
  ]},
  tv30:{dur:30, scenes:[
@@ -839,13 +828,13 @@ const CUTS = {
   ['date',21.9,'tv_date'],
   ['fin',25.7,'fin',{logoAt:2.0}]
  ], subs:[
-  [0.4,6.3,'Le contenu local, c’est produire localement, employer localement et créer davantage de valeur en RDC.'],
+  [0.4,6.3,'Le Contenu local, c’est produire localement, employer localement et créer davantage de valeur en RDC.'],
   [6.6,10.3,'C’est l’ambition de la Loi n° 26/018 du 30 juin 2026.'],
   [10.6,14.4,'Entrepreneurs congolais, préparez-vous à saisir les nouvelles opportunités.'],
-  [14.6,18.6,'Autorités contractantes, intégrez le contenu local dans la commande publique.'],
+  [14.6,18.6,'Autorités contractantes, intégrez le Contenu local dans la commande publique.'],
   [18.8,21.8,'Investisseurs, grandissez avec le Congo.'],
-  [22.0,25.6,'Dès le 1er janvier 2027, informez-vous auprès de l’ARMP et de l’ARSP.'],
-  [25.8,29.6,'Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux. Un message de l’ARMP.']
+  [22.0,25.6,'Dès le 30 décembre 2026, informez-vous auprès de l’ARMP et de l’ARSP.'],
+  [25.8,29.6,'Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux. Un message de l’ARMP.']
  ]},
  story90:{dur:90, scenes:[['photo',0,'st1']], subs:[[0,1,'']]},
  caps15:{dur:15, scenes:[
@@ -854,8 +843,8 @@ const CUTS = {
   ['fin',10.9,'fin',{logoAt:1.9}]
  ], subs:[
   [0.3,6.8,'Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous : formalisez vos activités, développez vos compétences, renforcez votre compétitivité.'],
-  [7.1,10.7,'Loi sur le contenu local : entrée en vigueur le 1er janvier 2027.'],
-  [11.0,14.7,'Le contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.']
+  [7.1,10.7,'Loi sur le Contenu local : entrée en vigueur le 30 décembre 2026.'],
+  [11.0,14.7,'Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.']
  ]}
 };
 

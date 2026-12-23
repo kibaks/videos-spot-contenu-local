@@ -75,12 +75,15 @@ const cPR=(x,y,d,bd=.45)=>circ('president.jpg',x,y,d,2.6,-.86,-.24,bd), cPM=(x,y
 const IC={factory:'<path d="M10 88V48l20 12V48l20 12V48l20 12V20h14v68z"/><path d="M10 88h80"/><path d="M26 74h8M46 74h8M66 74h8"/>',people:'<circle cx="36" cy="34" r="12"/><circle cx="68" cy="38" r="10"/><path d="M14 84c0-16 10-26 22-26s22 10 22 26"/><path d="M58 84c0-12 4-22 12-22 10 0 18 8 18 22"/>',cap:'<path d="M8 40 50 22l42 18-42 18z"/><path d="M26 48v20c14 10 34 10 48 0V48"/><path d="M88 42v24"/>',box:'<path d="M14 32 50 16l36 16v38L50 86 14 70z"/><path d="M14 32l36 16 36-16M50 48v38"/>',tech:'<rect x="14" y="20" width="72" height="48" rx="6"/><path d="M36 84h28M50 68v16"/><path d="M38 44l8 8 16-16"/>'};
 const icon=(k,c)=>`<svg viewBox="0 0 100 100" fill="none" stroke="${c}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" width="100%" height="100%">${IC[k]}</svg>`;
 const PIL=[['factory','Les entreprises congolaises','Promouvoir'],['cap','Les compétences nationales','Valoriser'],['box','La production locale','Encourager'],['people','Des emplois','Créer'],['tech','Les technologies','Transférer']];
-const PAT='Sous la vision du Président de la République, Chef de l’État', LOI='Loi n° 26/018 du 30 juin 2026', DATE='1<sup style="font-size:.55em">er</sup> janvier 2027', SLO='Pour l’émergence de la classe moyenne,<br>créons des champions locaux.';
-const law=(x,y,w,fs,al='left')=>T(x,y,w,fs,`<div style="font-weight:700;color:var(--navy)">${LOI} sur le contenu local</div><div style="font-weight:600;color:var(--red)">Entrée en vigueur : ${DATE}</div>`,'',`line-height:1.35;text-align:${al}`);
+const PAT='Sous la vision du Président de la République, Chef de l’État', LOI='Loi n° 26/018 du 30 juin 2026', DATE='30 décembre 2026', SLO='Pour l’émergence de la classe moyenne,<br>créons des champions locaux.';
+const law=(x,y,w,fs,al='left')=>T(x,y,w,fs,`<div style="font-weight:700;color:var(--navy)">${LOI} sur le Contenu local</div><div style="font-weight:600;color:var(--red)">Entrée en vigueur : ${DATE}</div>`,'',`line-height:1.35;text-align:${al}`);
 
 // ---- logique de la charte ARMP : fond blanc, en-tête officiel, « A » gris en filigrane, blocs bleus, accents rouges, QR cadre or, bande des acteurs
 const LK=(x,y,w)=>`<img class="a" src="${OFF}armp_officiel_primature.svg" style="left:${u(x)};top:${u(y)};width:${u(w)}">`; // hauteur = w/1,903
-const INST=['presidence','primature','ministere','arsp'];
+const INST=['ministere','arsp'];   // la République et la Primature figurent déjà dans l'en-tête : pas de doublon
+// pied : logos partenaires à gauche, coordonnées de l'ARMP à droite
+const CT=(x,y,w,fs,al='right',cls='')=>T(x,y,w,fs,'<b style="font-size:1.5em;color:var(--blue)">armp-rdc.cd</b><br>armpdg@armp-rdc.cd · <b>+243 891 350 000</b><br>Immeuble Crown Tower, 4<sup style="font-size:.6em">e</sup> niveau, Kinshasa-Gombe',cls,`text-align:${al};line-height:1.42;white-space:nowrap`);
+const pied=(y,h,fs,x=6)=>box(x,y,52,h,INST.map(k=>LG[k]).join(''),`--h:${u(h)};gap:${u(4)};justify-content:flex-start`,'logos')+CT(100-x-44,y+h/2-fs*2.35,44,fs);
 const LUM='background:linear-gradient(165deg,#f1f6fd 0%,#d8e4f5 100%);';      // clair teinté : en-têtes et pieds (logo couleur)
 const lum=(y,h)=>full(y,h,'',LUM), champ=(y,h)=>full(y,h,'','','blue');
 const toit=(x,base,w)=>`<img class="a" src="${AV}toit_or.png" style="left:${u(x-w*150/2050)};top:${u(base-w*1500/2050-w*150/2050)};width:${u(w*2350/2050)}">`;     // « toiture » dorée ombrée derrière le Chef de l'État
@@ -102,8 +105,7 @@ const photo=(v)=>{
   return lum(0,p0)+lum(base,HH-base)+LK(6,y0,36)+patro(51,y0,.95)+champ(p0,base-p0)
    +`<div class="full" style="top:${u(p0)};height:${u(gb-p0)};overflow:hidden;margin-top:-1px;clip-path:polygon(0 0,100% 0,100% 100%,50% ${(ga-p0)/(gb-p0)*100}%,0 100%)"><img src="${AV}${im}" style="position:absolute;width:100%;height:100%;object-fit:cover;object-position:50% 30%"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,31,67,.28) 0%,rgba(10,31,67,0) 9%,rgba(10,31,67,0) 62%,rgba(10,31,67,.55) 100%)"></div><svg viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%">${[1,2,3,4,5,6,7].map(i=>`<polygon points="0,${100-i*.75} 50,${(ga-p0)/(gb-p0)*100-i*.75} 100,${100-i*.75} 100,100 0,100" fill="#06122c" opacity=".1"/>`).join('')}</svg></div>`
    +T(6,k+(soc?1.5:0),88,2.2,ki,'kick','text-align:center')+T(0,k+(soc?5.2:4.2),100,f,ti,'h w','text-align:center;white-space:nowrap')+T(0,k+(soc?20.4:21),100,2.3,ph,'w','text-align:center')
-   +T(8,base+2.4,60,1.8,`${LOI} · <b class="r">Dès le ${DATE}</b>`,'','white-space:nowrap')+T(52,base+2.4,40,1.8,'www.armp.cd','','text-align:right;font-weight:700;color:var(--blue)')
-   +logos(8,base+(soc?7.6:9),84,4.6,INST);
+   +T(6,base+2,60,1.8,`${LOI} · <b class="r">Dès le ${DATE}</b>`,'','white-space:nowrap')+pied(base+(soc?6.6:8.2),soc?5.4:5.8,1.42);
 };
 // panneau clair arrondi qui porte l'en-tête sur les formats larges
 const volet=(x,h,r)=>`<div class="a" style="left:${u(x)};right:calc(-1*var(--b));top:calc(-1*var(--b));height:calc(${u(h)} + var(--b));${LUM}border-bottom-left-radius:${u(r)}"></div>`;
@@ -112,47 +114,47 @@ patronage(){
   const tall=HH>160, soc=WM<200, xt=tall?HH-177.8:0, y0=tall?14+xt*.3:6, p0=y0+(soc&&!tall?23.6:25), nb=8;
   const base=tall?HH-34:soc?106:118.4, z=p0+21.6, hp=Math.min(base-z-1,tall?80+xt*.4:66), pm=tall?36:soc?28:31;
   return lum(0,p0)+champ(p0,base-p0)+LK(6,y0,36)+PATL(44,y0+6.8,50,1.7)
-   +T(5.6,p0+4,94,7.95,'Le contenu local','cz w','text-transform:uppercase;white-space:nowrap')+T(6,p0+12.6,88,3.1,SLO,'w','font-weight:400;line-height:1.3;white-space:nowrap')
+   +T(5.6,p0+4,94,7.95,'Le Contenu local','cz w','text-transform:uppercase;white-space:nowrap')+T(6,p0+12.6,88,3.1,SLO,'w','font-weight:400;line-height:1.3;white-space:nowrap')
    +toit(-24,base,(hp-1)*410/300)
-   +T(50,z+(tall?12-xt*.26:6.5),44,1.9,'Entrée en vigueur','w','text-align:right;opacity:.85')+T(44,z+(tall?14.8-xt*.26:9.3),50,5,DATE,'h g','text-align:right;white-space:nowrap')+T(50,z+(tall?21.4-xt*.26:15.9),44,1.9,LOI,'w','text-align:right;opacity:.85')
+   +T(50,z+(tall?2.6-xt*.03:6.5),44,1.9,'Entrée en vigueur','w','text-align:right;opacity:.85')+T(44,z+(tall?5.2-xt*.03:9.3),50,tall?4.3:5,DATE,'h g','text-align:right;white-space:nowrap')+T(50,z+(tall?11.2-xt*.03:15.9),44,1.9,LOI,'w','text-align:right;opacity:.85')
    +PR(4,base,hp)+PMR(base,pm)+socle(base,nb)+NP(6,base+1.7,52,1.95,'w')+NM(63.5,base+1.9,36,1.55,'w')
-   +lum(base+nb,HH-base-nb)+logos(8,base+nb+(tall?8.6:soc?3.4:5),84,4.6,INST);
+   +lum(base+nb,HH-base-nb)+pied(base+nb+(tall?9:soc?2.9:4.6),soc?5.6:5.8,1.42);
 },
 opportunites(){return photo('opportunites')}, startups(){return photo('startups')},
 comprendre(){
   const p0=29.5, t0=p0+25.5, by=t0+39.5, base=HH-15;
   return full(0,HH,'','background:linear-gradient(180deg,#f1f6fd 0%,#d8e4f5 22%,#c3d5ee 100%)')+roof(26,t0-3,92,'#ffffff','#ffffff','',.38)+LK(6,6,36)+patro(51,6,.95)
-   +champ(p0,19.5)+T(6,p0+5.8,90,6.6,'Le contenu local, c’est…','h w','white-space:nowrap')
+   +champ(p0,19.5)+T(6,p0+5.8,90,6.6,'Le Contenu local, c’est…','h w','white-space:nowrap')
    +PIL.map((q,i)=>{const y=t0-1+i*7.5;return box(7,y,5.4,5.6,icon(q[0],'#1d4d93'))+T(16.5,y+.6,80,3.3,`${q[2]} <b>${q[1].charAt(0).toLowerCase()+q[1].slice(1)}</b>`,'','line-height:1.2;white-space:nowrap')}).join('')
    +champ(by,base-by)
    +cMI(7.4,by+2.8,9)+T(19.5,by+3.8,76,1.75,'<span class="g">Sous la coordination technique du</span><br><b style="font-size:1.22em">Ministre de l’Entrepreneuriat et du Développement<br>des Petites et Moyennes Entreprises</b>','w','line-height:1.35')+box(7,by+14,86,.12,'','background:rgba(255,255,255,.3)')
    +T(7,by+16,27,1.9,'<span class="g">Secteur public</span><br><b style="font-size:2.1em;line-height:1.25">ARMP</b><br>Marchés publics et partenariats public-privé','w','line-height:1.4')
    +T(37,by+16,25,1.9,'<span class="g">Secteur privé</span><br><b style="font-size:2.1em;line-height:1.25">ARSP</b><br>Sous-traitance','w','line-height:1.4')
-   +T(64,by+16,34,1.9,`<span class="g">Entrée en vigueur</span><br><b style="font-size:1.75em;line-height:1.5;white-space:nowrap">${DATE}</b><br>www.armp.cd`,'w','line-height:1.4')
-   +lum(base,HH-base)+logos(8,base+5,84,4.6,INST);
+   +T(62.5,by+16,34,1.9,`<span class="g">Entrée en vigueur</span><br><b style="font-size:1.75em;line-height:1.5;white-space:nowrap">${DATE}</b>`,'w','line-height:1.4')
+   +lum(base,HH-base)+pied(base+4.4,5.8,1.42);
 },
 panneau(){ // lecture à distance
   const base=39.4;
   return champ(0,HH)+toit(-13,base,50)+PR(4,base,36)+PM(25.4,base,17)+volet(46,15.6,3)+LK(49,1.9,21.6)
-   +T(49,18.4,50,1.08,PAT,'kick','letter-spacing:.03em;white-space:nowrap')+T(48.8,21,52,4.3,'Le contenu local','cz w','text-transform:uppercase;white-space:nowrap')+T(49,26.4,50,2.2,SLO,'w','font-weight:400;line-height:1.3;white-space:nowrap')+T(49,34,50,2.5,`Dès le ${DATE}`,'g','font-weight:700')
-   +socle(base,3.6)+NP(4,base+.75,30,.98,'w')+NM(28,base+.75,30,.98,'w')+lum(base+3.6,HH-base-3.6)+logos(5,base+5,90,4,INST);
+   +T(49,18.4,50,1.08,PAT,'kick','letter-spacing:.03em;white-space:nowrap')+T(48.8,21,52,4.3,'Le Contenu local','cz w','text-transform:uppercase;white-space:nowrap')+T(49,26.4,50,2.2,SLO,'w','font-weight:400;line-height:1.3;white-space:nowrap')+T(49,34,50,2.5,`Dès le ${DATE}`,'g','font-weight:700')
+   +socle(base,3.6)+NP(4,base+.75,30,.98,'w')+NM(28,base+.75,30,.98,'w')+lum(base+3.6,HH-base-3.6)+pied(base+4.7,4.3,.98,5);
 },
 panneau43(){
   const base=59;
   return champ(0,HH)+toit(-18,base,73)+PR(3,base,52.5)+PM(31,base,23)+volet(56,20.4,4)+LK(60,3.4,26)
-   +T(60,24.6,40,1.3,PAT2,'kick','letter-spacing:.04em')+T(59.8,29.6,42,5,'Le contenu<br>local','cz w','text-transform:uppercase;white-space:nowrap')+T(60,41.6,40,1.8,SLO,'w','font-weight:400;line-height:1.3;white-space:nowrap')+T(60,50.4,40,2.9,`Dès le ${DATE}`,'g','font-weight:700;white-space:nowrap')
-   +socle(base,5)+NP(4,base+1.1,32,1.2,'w')+NM(33,base+1.1,30,1.2,'w')+lum(base+5,HH-base-5)+logos(5,base+8.2,90,4.6,INST);
+   +T(60,24.6,40,1.3,PAT2,'kick','letter-spacing:.04em')+T(59.8,29.6,42,5,'Le Contenu<br>local','cz w','text-transform:uppercase;white-space:nowrap')+T(60,41.6,40,1.8,SLO,'w','font-weight:400;line-height:1.3;white-space:nowrap')+T(60,50.4,40,2.9,`Dès le ${DATE}`,'g','font-weight:700;white-space:nowrap')
+   +socle(base,5)+NP(4,base+1.1,32,1.2,'w')+NM(33,base+1.1,30,1.2,'w')+lum(base+5,HH-base-5)+pied(base+7.7,5.2,1.18,5);
 },
 panneau_st(){ // startups 6x3 : photo entière à gauche
   const base=43.4;
   return champ(0,HH)+`<div class="a" style="left:calc(-1*var(--b));top:calc(-1*var(--b));width:calc(${u(49)} + var(--b));height:calc(${u(base)} + var(--b));overflow:hidden"><img src="${AV}startup_fondatrice.jpg" style="position:absolute;width:100%;height:100%;object-fit:cover;object-position:50% 25%"><div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,31,67,0) 82%,rgba(10,31,67,.45) 100%)"></div></div>`
    +volet(49,15.6,0)+LK(51.6,1.9,21.6)+T(75.6,2.6,24,.86,PAT2,'kick',gd+';letter-spacing:.03em;white-space:nowrap')+cPR(76,5.6,6.6,.25)+cPM(83.6,7.4,4.6,.2)+T(89.4,6,11,.66,'<b>Félix-Antoine<br>TSHISEKEDI TSHILOMBO</b><span>Président de la République</span>','nm','white-space:nowrap')+T(89.4,9.4,11,.62,'<b>Judith SUMINWA TULUKA</b><span>Première Ministre</span>','nm','white-space:nowrap')
    +T(52,19,46,1.4,'Startups congolaises','kick')+T(52,22.4,48,3.7,'Innover au Congo,<br><span class="g">grandir</span> avec le Congo.','h w','white-space:nowrap')+T(52,33.4,46,1.7,`${LOI}`,'w','')+T(52,35.9,46,2.5,`Dès le ${DATE}`,'g','font-weight:700')
-   +lum(base,HH-base)+logos(5,base+1.5,90,3.8,INST);
+   +lum(base,HH-base)+pied(base+1.2,4.2,.98,5);
 },
 scene(){ // fond de scène : tout le texte au-dessus de la tribune
-  return champ(0,HH)+toit(-8.6,43,33.6)+lum(0,16.8)+LK(38.5,2.2,23)+logos(5,6.2,27,3.4,['presidence','primature'])+logos(68,6.2,27,3.4,['ministere','arsp'])
-   +T(15,19.4,70,1.2,PAT,'kick','text-align:center;letter-spacing:.05em')+T(18,22,64,4.7,'Le contenu local','cz w','text-align:center;text-transform:uppercase;white-space:nowrap')+T(18,27.6,64,2.2,SLO,'w','text-align:center;font-weight:400;line-height:1.3;white-space:nowrap')
+  return champ(0,HH)+toit(-8.6,43,33.6)+lum(0,16.8)+LK(38.5,2.2,23)+box(8,6,24,4.2,LG.ministere,`--h:${u(4.2)};justify-content:center`,'logos')+box(68,6,24,4.2,LG.arsp,`--h:${u(4.2)};justify-content:center`,'logos')
+   +T(15,19.4,70,1.2,PAT,'kick','text-align:center;letter-spacing:.05em')+T(18,22,64,4.7,'Le Contenu local','cz w','text-align:center;text-transform:uppercase;white-space:nowrap')+T(18,27.6,64,2.2,SLO,'w','text-align:center;font-weight:400;line-height:1.3;white-space:nowrap')
    +T(24,34.6,52,2.2,`Dès le ${DATE}`,'g','text-align:center;font-weight:700')
    +PR(3.4,43,25.4)+PMR(43,15.8)+NP(27,39.3,26,1.02,'w')+NM(51,39.3,29.5,1.02,'w','text-align:right')+socle(43,7);
 },
@@ -160,18 +162,18 @@ banderole(){
   const by=15;
   return champ(0,HH)+toit(70,by,20)+PR(76.5,by,13)+PMR(by,7.4)
    +`<div class="a" style="left:calc(-1*var(--b));top:calc(-1*var(--b));width:calc(${u(25.6)} + var(--b));height:calc(100% + 2*var(--b));${LUM}"></div>`+LK(2.6,3.4,20.6)
-   +T(28.5,1.7,44,.88,PAT,'kick','letter-spacing:.04em;white-space:nowrap')+T(28.4,3.4,50,3.8,'Le contenu local','cz w','text-transform:uppercase;white-space:nowrap')+T(28.5,7.7,44,1.62,SLO,'w','font-weight:400;line-height:1.25;white-space:nowrap')+T(28.5,12.2,40,1.5,`Dès le ${DATE}`,'g','font-weight:700')
+   +T(28.5,1.7,44,.88,PAT,'kick','letter-spacing:.04em;white-space:nowrap')+T(28.4,3.4,50,3.8,'Le Contenu local','cz w','text-transform:uppercase;white-space:nowrap')+T(28.5,7.7,44,1.62,SLO,'w','font-weight:400;line-height:1.25;white-space:nowrap')+T(28.5,12.2,40,1.5,`Dès le ${DATE}`,'g','font-weight:700')
    +`<div class="a" style="left:${u(25.6)};right:calc(-1*var(--b));top:${u(by)};bottom:calc(-1*var(--b));background:linear-gradient(180deg,#0a1f43,var(--navy) 22%)"></div>`
    +T(77,by+.9,14,.62,`<b>Félix-Antoine<br>TSHISEKEDI TSHILOMBO</b><span>Président de la République</span>`,'nm w')+T(91.8,by+.9,8,.62,`<b>Judith<br>SUMINWA TULUKA</b><span>Première Ministre</span>`,'nm w')
-   +box(28.5,by+.9,45,3.2,'',LUM+'border-radius:'+u(.4))+logos(29.6,by+1.35,42.8,2.3,INST);
+   +box(28.5,by+.9,19.6,3.2,'',LUM+'border-radius:'+u(.4))+logos(29.3,by+1.35,18,2.3,INST)+T(50.5,by+.75,24,.86,'<b class="g" style="font-size:1.45em">armp-rdc.cd</b><br>armpdg@armp-rdc.cd<br>+243 891 350 000','w','line-height:1.3;white-space:nowrap');
 },
 rollup(){ // le bas (17 cm) reste sans texte : zone de l'enrouleur
   const p0=52, base=128, tb=base+8.4;
   return full(0,HH,'','background:linear-gradient(180deg,#f1f6fd 0%,#d8e4f5 24%,#c3d5ee 100%)')+LK(20,8,60)+T(2,44.8,96,1.95,PAT,'kick',gd+';text-align:center;letter-spacing:.04em;white-space:nowrap')
    +champ(p0,base-p0)+toit(-24,base,96)+PR(4,base,68)+PMR(base,36)+socle(base,8.4)+NP(6,base+1.9,52,2,'w')+NM(62.6,base+2.1,37,1.62,'w')
-   +T(0,tb+8,100,8.1,'Le contenu local','cz','text-transform:uppercase;white-space:nowrap;text-align:center;color:var(--blue)')+T(0,tb+17.6,100,3.4,SLO,'','font-weight:400;text-align:center;line-height:1.3')
+   +T(0,tb+8,100,8.1,'Le Contenu local','cz','text-transform:uppercase;white-space:nowrap;text-align:center;color:var(--blue)')+T(0,tb+17.6,100,3.4,SLO,'','font-weight:400;text-align:center;line-height:1.3')
    +T(0,tb+31,100,2.3,'Entrée en vigueur','','text-align:center')+T(0,tb+34.4,100,6.8,DATE,'h r','text-align:center')+T(0,tb+43.6,100,2.3,LOI,'','text-align:center')
-   +logos(8,tb+57,84,4.6,INST)+T(0,tb+67,100,2.8,'www.armp.cd','','text-align:center;font-weight:700;color:var(--blue)')
+   +box(0,tb+53,100,6.4,LG.ministere+LG.arsp,`--h:${u(6.4)};justify-content:center;gap:${u(8)}`,'logos')+CT(0,tb+63.5,100,2.2,'center')
    +champ(HH-18,18);
 }};
 trim.innerHTML=G[TPL]();
