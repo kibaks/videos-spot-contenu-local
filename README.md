@@ -45,6 +45,7 @@ Sous-titres : `livrables/sous-titres/histoire_mputu_fr.srt` et `explicatif_<dur�
 | `build/spot.html` | Moteur d'animation (HTML/SVG piloté image par image) : toutes les scènes, les montages et les trois formats |
 | `build/render.js` | Rendu image par image avec Chromium (Playwright) puis encodage ffmpeg |
 | `build/i18n/` | Textes par langue (`fr`, `ln`, `sw`, `lu`, `kg`), temps de voix et montages ; `maj_langues.py` aligne les quatre langues nationales sur le français ; `xlsx_io.py` exporte/réimporte le tableau de validation des traductions |
+| `build/tts/vo_ln.py` | Voix lingala : assemblage, calage et mixage (projet, à valider par un locuteur natif). Vidéos de travail dans `livrables/langues/Lingala/videos/` ; phrases lues par [VITS-OpenBible-Lingala](https://huggingface.co/multilingual-tts/VITS-OpenBible-Lingala) (CC BY-SA 4.0) |
 | `build/tts/` | Voix off de synthèse : `vo2.py` (spots 90/30/15 s), `vo_story.py` (histoire de Mputu), dictionnaire de prononciation dans `speakable()` |
 | `build/music*.py` | Musiques originales générées : institutionnelle, rythmée (rumba), traditionnelle (likembe, ngoma) |
 | `build/story/img/`, `build/story/clips/` | Photos IA de l'histoire (Canva) et clips animés (Wan2.2 TI2V-5B, Hugging Face Jobs) |

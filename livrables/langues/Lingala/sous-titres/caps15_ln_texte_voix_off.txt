@@ -1,13 +1,13 @@
 Lingala — PROJET DE TRADUCTION À FAIRE VALIDER PAR UN TRADUCTEUR NATIF
 
-[00:00:00,350 → 00:00:04,300]
+[00:00:00,450 → 00:00:03,290]
 FR : Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous.
-LN : Bato ya mombongo ya Kongo, makoki ya sika ezali kofungwama mpo na bino.
+LN : Bato ya mombongo, bozwa makoki ya sika.
 
-[00:00:04,600 → 00:00:08,380]
+[00:00:03,820 → 00:00:08,950]
 FR : Entrée en vigueur : le 30 décembre 2026.
-LN : Mobeko ekobanda kosala: 30 sánzá ya zomi na mibale 2026.
+LN : Mobeko ekobanda mokolo ya 30 sánzá ya zomi na mibale 2026.
 
-[00:00:08,680 → 00:00:12,070]
+[00:00:09,480 → 00:00:13,740]
 FR : Pour l’émergence de la classe moyenne, créons des champions locaux.
 LN : Mpo ete classe moyenne ekola, tokela bachampions ya mboka.

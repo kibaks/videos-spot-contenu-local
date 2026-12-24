@@ -1,9 +1,19 @@
 VERSIONS EN LANGUES NATIONALES — Spot « Contenu local » (ARMP)
 ================================================================
 Lingala, Swahili, Tshiluba, Kikongo (Kikongo ya Leta) : sous-titres .srt et textes de voix off
-bilingues FR / langue des spots explicatifs 90 s, 30 s et 15 s. Les vidéos seront rendues après validation.
+bilingues FR / langue des spots explicatifs 90 s, 30 s et 15 s.
 Mise à jour du 23 décembre 2026 : textes alignés sur la version française actuelle (vision, coordination
 technique, entrée en vigueur le 30 décembre 2026, devise, coordonnées de l’ARMP).
+
+VIDÉOS EN LINGALA (24 décembre 2026) — VERSIONS DE TRAVAIL, NE PAS DIFFUSER
+  Lingala/videos/ : 90 s, 30 s et 15 s, chacune en 16:9, 9:16 et 1:1 (9 fichiers), bandeau rouge sur toute la durée.
+  Texte : resserré par rapport au français pour tenir dans les mêmes durées ; les sous-titres sont calés sur la voix.
+  La voix dit « ntuku misato, sanza ya zomi na mibale » ; l'année 2026 est affichée, non prononcée. Le n° et la date
+  de la Loi, les titres officiels, « Contenu local », « ARMP » et « ARSP » sont dits en français.
+  Voix : de synthèse (modèle libre VITS-OpenBible-Lingala, licence CC BY-SA 4.0, portée au timbre de la voix du spot
+  français, avec l'accord de son titulaire). Un locuteur natif doit écouter la prononciation, le ton et le naturel
+  avant diffusion, ou enregistrer une voix native sur les minutages des fichiers .srt.
+  Swahili, Kikongo et Tshiluba : pas encore de vidéos.
 
 IMPORTANT — PROJETS DE TRADUCTION
 Les textes sont des premières propositions, à faire relire par des traducteurs natifs
@@ -22,4 +32,5 @@ PROCÉDURE DE VALIDATION
    puis :  python3 build/i18n/maj_langues.py sorties   (régénère .srt, textes et tableau)
 3. Nouveau rendu sans bandeau : vider la valeur "draft" dans build/i18n/<code>.json, puis :
     SPOT_LANG=ln node render.js main90 16x9 sortie.mp4   (codes : ln, sw, lu, kg)
+   Pour le lingala avec la voix : SPOT_LANG=ln ./render_lot.sh "main90 16x9"   (si le texte change, refaire la voix : build/tts/vo_ln.py)
 4. Enregistrer la voix off native sur les mêmes timecodes que les sous-titres.

@@ -1,11 +1,11 @@
 1
-00:00:00,350 --> 00:00:04,300
-Bato ya mombongo ya Kongo, makoki ya sika ezali kofungwama mpo na bino.
+00:00:00,450 --> 00:00:03,290
+Bato ya mombongo, bozwa makoki ya sika.
 
 2
-00:00:04,600 --> 00:00:08,380
-Mobeko ekobanda kosala: 30 sánzá ya zomi na mibale 2026.
+00:00:03,820 --> 00:00:08,950
+Mobeko ekobanda mokolo ya 30 sánzá ya zomi na mibale 2026.
 
 3
-00:00:08,680 --> 00:00:12,070
+00:00:09,480 --> 00:00:13,740
 Mpo ete classe moyenne ekola, tokela bachampions ya mboka.

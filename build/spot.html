@@ -454,7 +454,7 @@ SCENES.loi = (T)=>{
 /* 3. Piliers du Contenu local */
 SCENES.piliers = (T)=>{
   const items=['factory','cap','box','people','tech'].map((k,i)=>[k,L.ui.pil[i]]);
-  const n=el(`<section class="scene bg-white"><div class="band"></div><div class="ptitle txt" style="width:auto"><div class="kicker">${T.kicker||''}</div><div class="title">${T.title}</div></div><div class="pillars">${items.map(it=>`<div class="pil">${icon(it[0],'#1d4d93',6)}<b>${it[1]}</b></div>`).join('')}</div></section>`);
+  const n=el(`<section class="scene bg-white"><div class="band"></div><div class="ptitle txt" style="width:auto"><div class="kicker">${T.kicker||''}</div><div class="title"${FMT==='16x9'&&L.lang!=='fr'?' style="zoom:.85"':''}>${T.title}</div></div><div class="pillars">${items.map(it=>`<div class="pil">${icon(it[0],'#1d4d93',6)}<b>${it[1]}</b></div>`).join('')}</div></section>`);
   const wm=bgWM(n,'#1d4d93');
   const o=bindText(n); const ps=[...n.querySelectorAll('.pil')];
   ps.forEach(p=>p.querySelectorAll('svg path,svg circle,svg rect').forEach(e=>e.classList.add('ip')));

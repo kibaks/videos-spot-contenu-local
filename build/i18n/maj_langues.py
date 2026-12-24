@@ -17,25 +17,25 @@ T = {}
 T['ln'] = dict(date='30 sánzá ya zomi na mibale 2026', mois='ZOMI NA MIBALE', des='Kobanda', juin='ya 30 sánzá ya motóbá 2026', na='na ntina na Contenu local', loi='Mobeko n° 26/018',
   vision='Na makanisi ya', coord='Na boyangeli ya tekiniki', inv=f'Bosalisa {h("PME ya Kongo")} na kokola.',
   dev=('Mpo ete classe moyenne ekola, tokela bachampions ya mboka.', f'Mpo ete {r("classe moyenne")} ekola,<br>tokela {r("bachampions ya mboka")}.'),
-  main90=['Kongo etondi na bozwi: biloko ya mabele, mayele mpe bakompanyi na yango.',
-   'Bozwi oyo esengeli kokoma misala, makoki mpe bolamu mpo na ekolo na biso.',
-   f'Na makanisi ya {PR},', f'oyo {PM}, azali kokokisa,',
-   'RDC ezwi Mobeko n° 26/018 ya 30 sánzá ya motóbá 2026 na ntina na Contenu local.',
-   'Contenu local ezali kotombola bakompanyi na biso, kopesa motuya na mayele na biso,',
-   'kobimisa biloko awa, kokela misala mpe kosalisa boyekoli ya tekinoloji ya sika.',
-   'Bato ya mombongo ya Kongo, makoki ya sika ezali kofungwama mpo na bino:',
-   'bosala mombongo na mibeko mpe bolendisa bokasi na bino na zando.',
-   'Bakonzi oyo basombaka mpo na Leta, bokotisa Contenu local na bosombi ya Leta.',
-   'Bakompanyi ya mboka mpe ya mikili mosusu, botosa mikumba na bino mpe bosala boyokani ya ntango molai.',
-   'Bato oyo batiaka mbongo, bosalisa bakompanyi ya mike mpe ya katikati ya Kongo na kokola.',
-   'Kobanda {D}, tomibongisa mpo ete bobongisi oyo ekoma solo.',
+  # texte resserré pour tenir dans 90, 30 et 15 s : identique à ce que dit la voix lingala (tts/vo_ln.py)
+  main90=['Kongo etondi na bozwi, na mayele mpe na bakompanyi ya makasi.',
+   'Bozwi oyo esengeli kopesa misala mpe bolamu na biso nyonso.',
+   f'Na makanisi ya {PR},', f'oyo ekokisami na {PM},',
+   'Kongo ezwi Mobeko n° 26/018 ya 30 sánzá ya motóbá 2026 na ntina na Contenu local.',
+   'Contenu local ezali kotombola bakompanyi mpe mayele na biso,', 'kobimisa biloko awa, mpe kopesa misala.',
+   'Bato ya mombongo, makoki ya sika ezali mpo na bino.', 'Bosala mombongo na mibeko.',
+   'Bakonzi oyo basombaka mpo na Leta, na bosombi na bino, bokotisa Contenu local.',
+   'Bakompanyi ya mboka mpe ya mikili mosusu, botosa mibeko, mpe bosala elongo.',
+   'Bato oyo batiaka mbongo, bosalisa bakompanyi ya mike mpe ya katikati ya Kongo.',
+   'Kobanda mokolo ya {D}, tomibongisa malamu.',
    f'Na boyangeli ya tekiniki ya {MIN}', MIN2,
-   'botambwisi ya Contenu local epesami na ARMP na eteni ya Leta, mpe na ARSP na eteni ya bakompanyi ya bato.',
-   'Elongo, totonga nkita oyo ezali makasi koleka, oyo ezwi bato nyonso mpe oyo ezali na bokasi na zando.',
+   'Contenu local ekotambwisama na ARMP na eteni ya Leta, mpe na ARSP na eteni ya bakompanyi ya bato.',
+   'Elongo, totonga nkita ya makasi mpo na bato nyonso.',
    'Contenu local: {v}', 'Liteya ya ARMP.'],
-  tv30=['Na makanisi ya Président de la République, Chef de l’État,', 'Republiki Demokratiki ya Kongo ezwi Mobeko na ntina na Contenu local.',
-   'Bato ya mombongo ya Kongo, bozwa makoki ya sika.', 9, 11, 'Kobanda {D}, bosenga sango epai ya ARMP mpe ARSP.', '{V}'],
-  caps15=['Bato ya mombongo ya Kongo, makoki ya sika ezali kofungwama mpo na bino.', 'Mobeko ekobanda kosala: {D}.', '{V}'])
+  tv30=['Na makanisi ya Président de la République, Chef de l’État,', 'Kongo ezwi Mobeko na ntina na Contenu local.',
+   'Bato ya mombongo, bozwa makoki ya sika.', 'Bakonzi ya Leta, na bosombi na bino, bokotisa Contenu local.',
+   'Bato ya mbongo, bosalisa bakompanyi ya mike mpe ya katikati.', 'Kobanda mokolo ya {D}, botuna ARMP mpe ARSP.', '{V}'],
+  caps15=['Bato ya mombongo, bozwa makoki ya sika.', 'Mobeko ekobanda mokolo ya {D}.', '{V}'])
 T['sw'] = dict(date='tarehe 30 Desemba 2026', mois='DESEMBA', des='Kuanzia', juin='ya tarehe 30 Juni 2026', na='kuhusu Contenu local', loi='Sheria N° 26/018',
   vision='Chini ya maono ya', coord='Chini ya uratibu wa kiufundi', inv=f'Changieni katika kuibuka kwa {h("PME za Kikongomani")}.',
   dev=('Kwa kuibuka kwa tabaka la kati, tuunde mabingwa wa ndani.', f'Kwa kuibuka kwa {r("tabaka la kati")},<br>tuunde {r("mabingwa wa ndani")}.'),
@@ -114,7 +114,8 @@ def textes():
         S = {c: [rep(t['main90'][s] if isinstance(s, int) else s) for s in t[c]] for c in CUTS}
         for c in CUTS: assert len(S[c]) == len(fr['subs_vo'][c]), (l, c, len(S[c]))
         o['subs'] = S
-        for k in ('durs', 'scenelist', 'scenetimes', 'sceneextra', 'subtimes'): o[k] = {c: fr[k][c] for c in CUTS if c in fr[k]}
+        if not o.get('voix'):   # une langue qui a sa propre voix garde ses minutages (tts/vo_ln.py)
+         for k in ('durs', 'scenelist', 'scenetimes', 'sceneextra', 'subtimes'): o[k] = {c: fr[k][c] for c in CUTS if c in fr[k]}
         ui['cal'] = dict(month=t['mois'], day='30', ord='', year='2026')
         ui['fin'].update(s2=t['dev'][1], site=fr['ui']['fin']['site'], contact=fr['ui']['fin']['contact'])
         tx['investisseurs']['title'] = t['inv']
@@ -127,7 +128,7 @@ def sorties():
     for l, name in xlsx_io.LG:
         o = json.load(open(f'{D}/{l}.json', encoding='utf8')); p = f'{OUT}/{name}/sous-titres'
         for c in CUTS:
-            L = list(zip(fr['subtimes'][c], fr['subs_vo'][c], o['subs'][c]))
+            L = list(zip(o['subtimes'][c], fr['subs_vo'][c], o['subs'][c]))
             open(f'{p}/{c}_{l}.srt', 'w', encoding='utf8').write('\n'.join(f'{i+1}\n{f(a)} --> {f(b)}\n{t}\n' for i, ((a, b), _, t) in enumerate(L)))
             open(f'{p}/{c}_{l}_texte_voix_off.txt', 'w', encoding='utf8').write(f'{name} — PROJET DE TRADUCTION À FAIRE VALIDER PAR UN TRADUCTEUR NATIF\n' + ''.join(f'\n[{f(a)} → {f(b)}]\nFR : {x}\n{l.upper()} : {t}\n' for (a, b), x, t in L))
     xlsx_io.export()

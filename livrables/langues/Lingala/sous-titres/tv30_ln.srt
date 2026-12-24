@@ -1,27 +1,27 @@
 1
-00:00:00,450 --> 00:00:03,700
+00:00:00,350 --> 00:00:03,440
 Na makanisi ya Président de la République, Chef de l’État,
 
 2
-00:00:03,720 --> 00:00:07,880
-Republiki Demokratiki ya Kongo ezwi Mobeko na ntina na Contenu local.
+00:00:03,460 --> 00:00:06,410
+Kongo ezwi Mobeko na ntina na Contenu local.
 
 3
-00:00:07,920 --> 00:00:11,200
-Bato ya mombongo ya Kongo, bozwa makoki ya sika.
+00:00:06,430 --> 00:00:09,120
+Bato ya mombongo, bozwa makoki ya sika.
 
 4
-00:00:11,230 --> 00:00:15,340
-Bakonzi oyo basombaka mpo na Leta, bokotisa Contenu local na bosombi ya Leta.
+00:00:09,140 --> 00:00:13,590
+Bakonzi ya Leta, na bosombi na bino, bokotisa Contenu local.
 
 5
-00:00:15,370 --> 00:00:20,150
-Bato oyo batiaka mbongo, bosalisa bakompanyi ya mike mpe ya katikati ya Kongo na kokola.
+00:00:13,610 --> 00:00:18,560
+Bato ya mbongo, bosalisa bakompanyi ya mike mpe ya katikati.
 
 6
-00:00:20,180 --> 00:00:24,950
-Kobanda 30 sánzá ya zomi na mibale 2026, bosenga sango epai ya ARMP mpe ARSP.
+00:00:18,580 --> 00:00:24,360
+Kobanda mokolo ya 30 sánzá ya zomi na mibale 2026, botuna ARMP mpe ARSP.
 
 7
-00:00:24,980 --> 00:00:28,150
+00:00:24,380 --> 00:00:28,520
 Mpo ete classe moyenne ekola, tokela bachampions ya mboka.
