@@ -1,0 +1,28 @@
+/* Version « téléphone » (9:16, ?tel=1) : textes agrandis et tout le contenu utile entre 150 px en haut et 390 px en bas,
+   zones que recouvrent les boutons et légendes de TikTok, Reels, Shorts et des Statuts WhatsApp. N'agit sur aucun autre format. */
+.tel #bug{top:140px}.tel #bug img{height:84px}
+.tel #subs{bottom:392px;max-width:940px;font-size:46px;text-wrap:balance}.tel #subs span{padding:6px 18px;line-height:1.5}
+.tel .row{padding:270px 50px 650px;gap:26px;justify-content:center}
+.tel .vis{flex:0 1 640px;width:900px;height:auto;min-height:0}.tel .txt{width:960px}
+.tel .kicker{font-size:34px;letter-spacing:.05em;margin-bottom:16px}.tel .title{font-size:68px;line-height:1.12;text-wrap:balance}.tel .lead{font-size:43px;line-height:1.3;margin-top:18px;font-weight:500}
+.tel .rule{margin-top:22px}.tel .chip{font-size:38px;padding:14px 28px}.tel .chips{gap:14px;margin-top:24px}
+.tel .steps{margin-top:22px;gap:14px}.tel .step{font-size:42px;padding:12px 28px 12px 12px}.tel .step .n{font-size:32px}
+/* cinq piliers : le titre ne touche plus les cartes */
+.tel .ptitle{top:285px;padding:0 50px}.tel .ptitle .title{font-size:62px}
+.tel .pillars{left:60px;right:60px;top:610px;gap:14px}.tel .pil{width:900px;height:120px;padding:14px 34px}.tel .pil svg{width:80px;height:80px}.tel .pil b{font-size:46px}
+/* vision : portraits et légendes */
+.tel .pat .pk{top:165px!important;font-size:39px;padding:0 50px;letter-spacing:.05em}.tel .pat .pmain{top:285px!important;padding:0 40px;gap:26px 34px}
+.tel .pat .pl1{font-size:64px}.tel .pat .pl2{font-size:54px}.tel .plr{margin:12px auto}.tel .pat .pctr{margin-bottom:0}
+.tel .pat .pc.pres,.tel .pat .pres .ph{width:560px}.tel .pat .pres .ph{height:560px}.tel .pat .pc.pm,.tel .pat .pm .ph{width:390px}.tel .pat .pm .ph{height:410px}
+.tel .pat .pres figcaption b{font-size:30px;letter-spacing:-.02em;white-space:nowrap}.tel .pat .pres figcaption span{font-size:27px;white-space:nowrap;letter-spacing:-.01em}.tel .pat .pm figcaption b{font-size:30px;letter-spacing:-.02em;white-space:nowrap}.tel .pat .pm figcaption span{font-size:27px;text-wrap:balance}
+.tel .pat figcaption span{font-weight:500;line-height:1.2}
+/* coordination : ARMP et ARSP côte à côte, au-dessus des sous-titres */
+.tel .coo .cm{left:40px;right:40px;top:140px;gap:14px}.tel .coo .cph{width:270px;height:290px}.tel .coo .ck{font-size:34px;margin-bottom:8px}.tel .coo .ct b{font-size:44px;text-wrap:balance;line-height:1.16}.tel .coo .cl{margin-top:16px}.tel .coo .cl .lg{--h:104px}
+.tel .coo .cc{top:865px;height:390px;width:485px;padding:0 14px;text-align:center}.tel .coo .c1{left:45px;right:auto}.tel .coo .c2{left:auto;right:45px;top:865px;height:390px}
+.tel .coo .cs{font-size:33px}.tel .coo .cx{font-size:28px;line-height:1.2;margin:6px 0 18px;font-weight:500}.tel .coo .afull{--w:400px}.tel .coo .cc .lg{--h:150px}
+/* histoire : légendes au-dessus des sous-titres */
+.tel .pcap{left:50px;right:50px;bottom:655px}.tel .pcap .title{font-size:70px}.tel .pshade{background:linear-gradient(to top,rgba(10,30,64,.94) 0%,rgba(10,30,64,.72) 34%,rgba(10,30,64,.3) 58%,rgba(10,30,64,0) 72%)}
+/* fin */
+.tel .slogan1{font-size:92px}.tel .slogan2{font-size:47px;padding:0 20px}.tel .endlogo .afull{--w:920px}.tel .msg{font-size:45px;line-height:1.25;padding:0 60px;font-weight:500}.tel .url{font-size:84px}.tel .ctc{font-size:43px;padding:0 30px}
+.tel .tA,.tel .tB{font-size:32px}.tel .lab text{font-size:31px}
+.tel .title .hl{white-space:nowrap}.tel .kicker,.tel .lead{text-wrap:balance}

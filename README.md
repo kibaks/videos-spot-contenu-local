@@ -80,6 +80,8 @@ python3 -m http.server 8765 &
 cd build && node render.js story90 16x9 sortie.mp4
 ```
 
+Version téléphone (9:16, textes agrandis, contenu hors des zones couvertes par les boutons des applications) : `SPOT_TEL=1 ./render_lot.sh "main90 9x16"`, mise en page dans `build/tel.css`, vidéos dans `livrables/videos_telephone/` (`_whatsapp` : copie légère 720 × 1280).
+
 Montages : `main90`, `tv30`, `caps15`, `story90` ; formats : `16x9`, `9x16`, `1x1` ; langue : variable `SPOT_LANG` (`fr`, `ln`, `sw`, `lu`, `kg`).
 Pour l'histoire de Mputu : `VOIX_CLONE=voix_clone python3 tts/vo_story.py` (voix + musique), puis `./final_story.sh` (ralentis des clips, rendu des trois formats, mixage).
 Pour les spots explicatifs avec la voix clonée : `VOIX_CLONE=voix_clone_inst python3 tts/vo2.py main90 tv30 caps15`, puis `./render_explicatifs.sh`. Les prises de voix clonée (`build/tts/voix_clone*/`) ne sont pas versionnées.

@@ -8,13 +8,13 @@ const SZ = {'16x9':[1920,1080],'9x16':[1080,1920],'1x1':[1080,1080]}[fmt];
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: SZ[0], height: SZ[1] } });
   p.on('pageerror', e => console.error('PAGEERR', e.message));
-  await p.goto(`http://localhost:8765/build/spot.html?cut=${cut}&fmt=${fmt}&lang=${process.env.SPOT_LANG||'fr'}`);
+  await p.goto(`http://localhost:8765/build/spot.html?cut=${cut}&fmt=${fmt}&lang=${process.env.SPOT_LANG||'fr'}${process.env.SPOT_TEL?'&tel=1':''}`);
   await p.waitForFunction('window.READY===true');
   await p.waitForTimeout(300);
   const dur = await p.evaluate('window.DURATION');
   const stage = await p.$('#stage');
   if (out === 'stills') {
-    for (const t of times) { await p.evaluate(t => seek(+t), t); await stage.screenshot({ path: `/tmp/st_${process.env.SPOT_LANG||'fr'}_${cut}_${fmt}_${t}.jpg`, type:'jpeg', quality: 80 }); }
+    for (const t of times) { await p.evaluate(t => seek(+t), t); await stage.screenshot({ path: `/tmp/st_${process.env.SPOT_TEL?'tel_':''}${process.env.SPOT_LANG||'fr'}_${cut}_${fmt}_${t}.jpg`, type:'jpeg', quality: 80 }); }
     await b.close(); return;
   }
   const ff = spawn('ffmpeg', ['-y','-loglevel','error','-f','image2pipe','-framerate',String(FPS),'-c:v','mjpeg','-i','-',
