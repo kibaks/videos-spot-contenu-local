@@ -40,6 +40,8 @@ Sous-titres : `livrables/sous-titres/histoire_mputu_fr.srt` et `explicatif_<dur�
 
 ## Série pédagogique avec personnages
 
+Chaque film et chaque capsule s'ouvre sur les mentions officielles : vision du Chef de l'État, matérialisation par la Première Ministre, coordination technique du Ministre de l'Entrepreneuriat (`build/pedago/officiel.html`). La voix les dit dans le film français ; elles sont écrites à l'écran, avec la musique, dans les capsules et les langues nationales. Les spots de 30 et 15 secondes existent aussi avec cette ouverture (fichiers `_ouverture`, 36 et 21 secondes) ; les versions courtes d'origine sont gardées.
+
 Dossier `livrables/pedagogie/`, réalisé à partir du document « Contenu local en RDC : ce qu'il faut retenir ».
 
 | Support | Fichiers |
