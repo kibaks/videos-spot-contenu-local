@@ -117,3 +117,7 @@ Version téléphone (9:16, textes agrandis, contenu hors des zones couvertes par
 Montages : `main90`, `tv30`, `caps15`, `story90` ; formats : `16x9`, `9x16`, `1x1` ; langue : variable `SPOT_LANG` (`fr`, `ln`, `sw`, `lu`, `kg`).
 Pour l'histoire de Mputu : `VOIX_CLONE=voix_clone python3 tts/vo_story.py` (voix + musique), puis `./final_story.sh` (ralentis des clips, rendu des trois formats, mixage).
 Pour les spots explicatifs avec la voix clonée : `VOIX_CLONE=voix_clone_inst python3 tts/vo2.py main90 tv30 caps15`, puis `./render_explicatifs.sh`. Les prises de voix clonée (`build/tts/voix_clone*/`) ne sont pas versionnées.
+
+## Logo « Contenu local »
+
+Dans `livrables/logo_contenu_local/` : versions horizontale, verticale, blanche, emblème et icône (SVG et PNG), et animation de 5 secondes en 16:9 et 9:16, sans son. Source : `build/logo/logo.py`. Proposition à valider par l’ARMP.
