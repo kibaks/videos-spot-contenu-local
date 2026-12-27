@@ -1,0 +1,330 @@
+{
+ "ln": [
+  [
+   "p00",
+   "Mbote! Nkombo na ngai Kalala. Toyekola elongo Mobeko na ntina na Contenu local.",
+   "Mbote! Nkombo na ngai {kalala}Kalala. {decouvrons}Toyekola elongo {loi}Mobeko na ntina na Kontenu lokale."
+  ],
+  [
+   "p01",
+   "Contenu local ezali kosalela liboso oyo Kongo ebimisaka: biloko na biso, misala na biso, basali na biso, tekinoloji na biso mpe mbongo na biso.",
+   "Kontenu lokale ezali kosalela liboso oyo Kongo ebimisaka: {biens}biloko na biso, {services}misala na biso, {travailleurs}basali na biso, {technologies}tekinoloji na biso mpe {capitaux}mbongo na biso."
+  ],
+  [
+   "p02",
+   "Mobeko etali bakompanyi nyonso mpe misala nyonso: ya Leta, ya bato, to ya boyokani.",
+   "Mobeko etali bakompanyi {toutes}nyonso mpe {projets}misala nyonso: ya {publics}Leta, ya {prives}bato, to ya {partenariat}boyokani."
+  ],
+  [
+   "p03",
+   "Talá Mputu. Kompanyi na ye ezali ya Kongo? Mobeko esengi makambo minei.",
+   "Talá Mputu. Kompanyi na ye ezali ya Kongo? Mobeko esengi makambo minei."
+  ],
+  [
+   "p04",
+   "Biro monene na Kongo, ata 51 % ya mbongo na maboko ya bana Kongo, bakambi mingi bana Kongo, mpe basali mingi bana Kongo.",
+   "{siege}Biro monene na Kongo, ata {capital}ntuku mitano na moko likolo ya nkama ya mbongo na maboko ya bana Kongo, {direction}bakambi mingi bana Kongo, mpe {personnel}basali mingi bana Kongo."
+  ],
+  [
+   "p05",
+   "Luzolo asombaka mpo na Leta. Abombeli bakompanyi ya Kongo eteni: 25 % na mobu ya liboso, na nsima 51 % kobanda mobu ya mibale.",
+   "Luzolo asombaka mpo na Leta. Abombeli {reserve}bakompanyi ya Kongo eteni: {vingt}ntuku mibale na mitano likolo ya nkama na mobu ya liboso, na nsima {cinquante}ntuku mitano na moko likolo ya nkama kobanda mobu ya mibale."
+  ],
+  [
+   "p06",
+   "Lokwa azali koluka mosala. Misala oyo esengi boyekoli ya sipesiale te ezali kaka mpo na bana Kongo.",
+   "Lokwa azali koluka mosala. {emplois}Misala oyo esengi boyekoli ya sipesiale te ezali {reserves}kaka mpo na bana Kongo."
+  ],
+  [
+   "p07",
+   "Mpe na mibu misato, ata 80 % ya misala ya mayele mpe ya bokambi esengeli kozala na maboko ya bana Kongo.",
+   "Mpe na mibu misato, ata {quatre}ntuku mwambe likolo ya nkama ya misala ya mayele mpe ya bokambi esengeli kozala na maboko ya bana Kongo."
+  ],
+  [
+   "p08",
+   "Mpo na kosomba, kompanyi eponi liboso biloko oyo esalemi na Kongo. Mpo na komema biloko ya mikili mosusu, esengeli ndingisa.",
+   "Mpo na kosomba, kompanyi eponi liboso {produits}biloko oyo esalemi na Kongo. Mpo na {importer}komema biloko ya mikili mosusu, esengeli {derogation}ndingisa."
+  ],
+  [
+   "p09",
+   "Bahati akambi kompanyi monene. Asengeli kopesa mwango ya mibu misato, na mikano, bilembo ya komeka, manaka mpe mbongo.",
+   "Bahati akambi kompanyi monene. Asengeli kopesa {plan}mwango ya mibu misato, na {cibles}mikano, {indicateurs}bilembo ya komeka, {calendrier}manaka mpe {budget}mbongo."
+  ],
+  [
+   "p10",
+   "Afungoli mpe mbongo ya kompanyi: eteni mpo na bana Kongo, kolandana na mosala, mpe 5 % mpo na basali na ye ya Kongo.",
+   "Afungoli mpe mbongo ya kompanyi: {part}eteni mpo na bana Kongo, kolandana na {secteur}mosala, mpe {cinq}mitano likolo ya nkama mpo na basali na ye ya Kongo."
+  ],
+  [
+   "p11",
+   "Soki moto atosi mobeko te? Liboso, bakokebisa ye na mokanda; na nsima, bitumbu oyo ekoki kokoma miliare 2 ya falanga ya Kongo.",
+   "Soki moto atosi mobeko te? Liboso, {demeure}bakokebisa ye na mokanda; na nsima, {sanctions}bitumbu oyo ekoki kokoma miliare mibale ya falanga ya Kongo."
+  ],
+  [
+   "p12",
+   "Mpo na mombongo ya Leta, botuna ARMP. Mpo na bakompanyi ya bato, botuna ARSP.",
+   "Mpo na {marches}mombongo ya Leta, botuna Arempe. Mpo na {secteur}bakompanyi ya bato, botuna Aresepe."
+  ],
+  [
+   "p13",
+   "Mobeko ebandi kosala mokolo ya 30 sánzá ya zomi na mibale 2026. Bomibongisa sikoyo!",
+   "Mobeko ebandi kosala mokolo ya {trente}ntuku misato, sanza ya zomi na mibale. {preparez}Bomibongisa sikoyo!"
+  ],
+  [
+   "f1",
+   "Contenu local: mpo ete classe moyenne ekola, tokela bachampions ya mboka.",
+   "Kontenu lokale: mpo ete klase muayene ekola, tokela bashampio ya mboka."
+  ],
+  [
+   "f2",
+   "Liteya ya ARMP.",
+   "Liteya ya Arempe."
+  ]
+ ],
+ "sw": [
+  [
+   "p00",
+   "Habari! Mimi ni Kalala. Tujifunze pamoja Sheria kuhusu Contenu local.",
+   "Habari! Mimi ni {kalala}Kalala. {decouvrons}Tujifunze pamoja {loi}Sheria kuhusu Kontenu lokale."
+  ],
+  [
+   "p01",
+   "Contenu local ni kutumia kwanza kile Kongo inachozalisha: bidhaa zetu, huduma zetu, wafanyakazi wetu, teknolojia zetu na mitaji yetu.",
+   "Kontenu lokale ni kutumia kwanza kile Kongo inachozalisha: {biens}bidhaa zetu, {services}huduma zetu, {travailleurs}wafanyakazi wetu, {technologies}teknolojia zetu na {capitaux}mitaji yetu."
+  ],
+  [
+   "p02",
+   "Sheria inahusu makampuni yote na miradi yote: ya umma, ya binafsi au ya ubia.",
+   "Sheria inahusu makampuni {toutes}yote na {projets}miradi yote: ya {publics}umma, ya {prives}binafsi au ya {partenariat}ubia."
+  ],
+  [
+   "p03",
+   "Huyu ni Mputu. Je, kampuni yake ni ya Kikongomani? Sheria inaweka masharti manne.",
+   "Huyu ni Mputu. Je, kampuni yake ni ya Kikongomani? Sheria inaweka masharti manne."
+  ],
+  [
+   "p04",
+   "Makao makuu nchini Kongo, angalau 51 % ya mtaji kwa Wakongomani, uongozi wenye Wakongomani wengi, na wafanyakazi ambao kimsingi ni Wakongomani.",
+   "{siege}Makao makuu nchini Kongo, angalau {capital}asilimia hamsini na moja ya mtaji kwa Wakongomani, {direction}uongozi wenye Wakongomani wengi, na {personnel}wafanyakazi ambao kimsingi ni Wakongomani."
+  ],
+  [
+   "p05",
+   "Luzolo anasimamia zabuni za umma. Anatenga sehemu kwa makampuni ya Kikongomani: 25 % mwaka wa kwanza, kisha 51 % kuanzia mwaka wa pili.",
+   "Luzolo anasimamia zabuni za umma. Anatenga {reserve}sehemu kwa makampuni ya Kikongomani: {vingt}asilimia ishirini na tano mwaka wa kwanza, kisha {cinquante}asilimia hamsini na moja kuanzia mwaka wa pili."
+  ],
+  [
+   "p06",
+   "Lokwa anatafuta kazi. Kazi zisizohitaji ujuzi maalum zimetengwa kwa Wakongomani.",
+   "Lokwa anatafuta kazi. {emplois}Kazi zisizohitaji ujuzi maalum {reserves}zimetengwa kwa Wakongomani."
+  ],
+  [
+   "p07",
+   "Na katika miaka mitatu, angalau 80 % ya kazi za ujuzi na nafasi za uongozi zitashikwa na Wakongomani.",
+   "Na katika miaka mitatu, angalau {quatre}asilimia themanini ya kazi za ujuzi na nafasi za uongozi zitashikwa na Wakongomani."
+  ],
+  [
+   "p08",
+   "Katika ununuzi wake, kampuni huchagua kwanza bidhaa zinazotengenezwa Kongo. Ili kuagiza kutoka nje, lazima kupata ruhusa maalum.",
+   "Katika ununuzi wake, kampuni huchagua kwanza {produits}bidhaa zinazotengenezwa Kongo. Ili {importer}kuagiza kutoka nje, lazima kupata {derogation}ruhusa maalum."
+  ],
+  [
+   "p09",
+   "Bahati anaongoza kampuni kubwa. Lazima awasilishe mpango wa miaka mitatu, wenye malengo, viashiria, ratiba na bajeti.",
+   "Bahati anaongoza kampuni kubwa. Lazima awasilishe {plan}mpango wa miaka mitatu, wenye {cibles}malengo, {indicateurs}viashiria, {calendrier}ratiba na {budget}bajeti."
+  ],
+  [
+   "p10",
+   "Pia anafungua mtaji wake: sehemu kwa Wakongomani, kulingana na sekta, na 5 % kwa wafanyakazi wake Wakongomani.",
+   "Pia anafungua mtaji wake: {part}sehemu kwa Wakongomani, kulingana na {secteur}sekta, na {cinq}asilimia tano kwa wafanyakazi wake Wakongomani."
+  ],
+  [
+   "p11",
+   "Na tusipoheshimu sheria? Kwanza onyo la maandishi, kisha adhabu zinazoweza kufikia faranga za Kongo bilioni 2.",
+   "Na tusipoheshimu sheria? Kwanza {demeure}onyo la maandishi, kisha {sanctions}adhabu zinazoweza kufikia faranga za Kongo bilioni mbili."
+  ],
+  [
+   "p12",
+   "Kwa zabuni za umma, wasiliana na ARMP. Kwa sekta binafsi, wasiliana na ARSP.",
+   "Kwa {marches}zabuni za umma, wasiliana na Arempe. Kwa {secteur}sekta binafsi, wasiliana na Aresepe."
+  ],
+  [
+   "p13",
+   "Sheria inaanza kutumika tarehe 30 Desemba 2026. Jiandaeni sasa!",
+   "Sheria inaanza kutumika tarehe {trente}thelathini Desemba, elfu mbili ishirini na sita. {preparez}Jiandaeni sasa!"
+  ],
+  [
+   "f1",
+   "Contenu local: kwa kuibuka kwa tabaka la kati, tuunde mabingwa wa ndani.",
+   "Kontenu lokale: kwa kuibuka kwa tabaka la kati, tuunde mabingwa wa ndani."
+  ],
+  [
+   "f2",
+   "Ujumbe kutoka ARMP.",
+   "Ujumbe kutoka Arempe."
+  ]
+ ],
+ "kg": [
+  [
+   "p00",
+   "Mbote! Zina na mono Kalala. Beto longuka kintwadi Nsiku sambu na Contenu local.",
+   "Mbote! Zina na mono {kalala}Kalala. {decouvrons}Beto longuka kintwadi {loi}Nsiku sambu na Kontenu lokale."
+  ],
+  [
+   "p01",
+   "Contenu local kele kusadila ntete mambu yina Kongo ke salaka: bima na beto, bisalu na beto, bansadi na beto, teknoloji na beto mpi mbongo na beto.",
+   "Kontenu lokale kele kusadila ntete mambu yina Kongo ke salaka: {biens}bima na beto, {services}bisalu na beto, {travailleurs}bansadi na beto, {technologies}teknoloji na beto mpi {capitaux}mbongo na beto."
+  ],
+  [
+   "p02",
+   "Nsiku ke tala bakompani yonso mpi bisalu yonso: ya Leta, ya bantu, to ya kuwakana.",
+   "Nsiku ke tala bakompani {toutes}yonso mpi {projets}bisalu yonso: ya {publics}Leta, ya {prives}bantu, to ya {partenariat}kuwakana."
+  ],
+  [
+   "p03",
+   "Tala Mputu. Kompani na yandi kele ya Kongo? Nsiku ke lomba mambu iya.",
+   "Tala Mputu. Kompani na yandi kele ya Kongo? Nsiku ke lomba mambu iya."
+  ],
+  [
+   "p04",
+   "Biro ya nene na Kongo, ata 51 % ya mbongo na maboko ya bana ya Kongo, bantwadisi mingi bana ya Kongo, mpi bansadi mingi bana ya Kongo.",
+   "{siege}Biro ya nene na Kongo, ata {capital}makumi tanu na mosi na zulu ya nkama ya mbongo na maboko ya bana ya Kongo, {direction}bantwadisi mingi bana ya Kongo, mpi {personnel}bansadi mingi bana ya Kongo."
+  ],
+  [
+   "p05",
+   "Luzolo ke sumbaka sambu na Leta. Yandi ke bumbila bakompani ya Kongo kitini: 25 % na mvula ya ntete, na nima 51 % banda mvula ya zole.",
+   "Luzolo ke sumbaka sambu na Leta. Yandi ke bumbila {reserve}bakompani ya Kongo kitini: {vingt}makumi zole na tanu na zulu ya nkama na mvula ya ntete, na nima {cinquante}makumi tanu na mosi na zulu ya nkama banda mvula ya zole."
+  ],
+  [
+   "p06",
+   "Lokwa ke sosa kisalu. Bisalu yina ke lombaka ve kulonguka ya sipesiale kele kaka sambu na bana ya Kongo.",
+   "Lokwa ke sosa kisalu. {emplois}Bisalu yina ke lombaka ve kulonguka ya sipesiale kele {reserves}kaka sambu na bana ya Kongo."
+  ],
+  [
+   "p07",
+   "Mpi na bamvula tatu, ata 80 % ya bisalu ya mayele mpi ya lutwadisu fwete vanda na maboko ya bana ya Kongo.",
+   "Mpi na bamvula tatu, ata {quatre}makumi nana na zulu ya nkama ya bisalu ya mayele mpi ya lutwadisu fwete vanda na maboko ya bana ya Kongo."
+  ],
+  [
+   "p08",
+   "Sambu na kusumba, kompani ke pona ntete bima yina me salama na Kongo. Sambu na kukotisa bima ya bansi ya nkaka, yo ke lomba nswa.",
+   "Sambu na kusumba, kompani ke pona ntete {produits}bima yina me salama na Kongo. Sambu na {importer}kukotisa bima ya bansi ya nkaka, yo ke lomba {derogation}nswa."
+  ],
+  [
+   "p09",
+   "Bahati ke twadisa kompani ya nene. Yandi fwete pesa mwango ya bamvula tatu, ti balukanu, bidimbu ya kumeka, manaka mpi mbongo.",
+   "Bahati ke twadisa kompani ya nene. Yandi fwete pesa {plan}mwango ya bamvula tatu, ti {cibles}balukanu, {indicateurs}bidimbu ya kumeka, {calendrier}manaka mpi {budget}mbongo."
+  ],
+  [
+   "p10",
+   "Yandi ke kangula mpi mbongo ya kompani: kitini sambu na bana ya Kongo, na kutadila kisalu, mpi 5 % sambu na bansadi na yandi ya Kongo.",
+   "Yandi ke kangula mpi mbongo ya kompani: {part}kitini sambu na bana ya Kongo, na kutadila {secteur}kisalu, mpi {cinq}tanu na zulu ya nkama sambu na bansadi na yandi ya Kongo."
+  ],
+  [
+   "p11",
+   "Kana muntu me lemfuka ve na nsiku? Ntete, bo ke kebisa yandi na mukanda; na nima, bitumbu yina lenda kuma bamiliare 2 ya bafalanga ya Kongo.",
+   "Kana muntu me lemfuka ve na nsiku? Ntete, bo ke {demeure}kebisa yandi na mukanda; na nima, {sanctions}bitumbu yina lenda kuma bamiliare zole ya bafalanga ya Kongo."
+  ],
+  [
+   "p12",
+   "Sambu na bamarché ya Leta, beno yula ARMP. Sambu na bakompani ya bantu, beno yula ARSP.",
+   "Sambu na {marches}bamarshe ya Leta, beno yula Arempe. Sambu na {secteur}bakompani ya bantu, beno yula Aresepe."
+  ],
+  [
+   "p13",
+   "Nsiku ke yantika kusala na 30 ngonda ya kumi na zole 2026. Beno kudibongisa ntangu yai!",
+   "Nsiku ke yantika kusala na {trente}makumi tatu, ngonda ya kumi na zole. {preparez}Beno kudibongisa ntangu yai!"
+  ],
+  [
+   "f1",
+   "Contenu local: sambu classe moyenne kukula, beto basisa bachampions ya nsi.",
+   "Kontenu lokale: sambu klase muayene kukula, beto basisa bashampio ya nsi."
+  ],
+  [
+   "f2",
+   "Nsangu ya ARMP.",
+   "Nsangu ya Arempe."
+  ]
+ ],
+ "lu": [
+  [
+   "p00",
+   "Moyo! Dina dianyi Kalala. Tulongayi pamue Mukenji bua Contenu local.",
+   "Moyo! Dina dianyi {kalala}Kalala. {decouvrons}Tulongayi pamue {loi}Mukenji bua Kontenu lokale."
+  ],
+  [
+   "p01",
+   "Contenu local ndi kudianjila kukuata mudimu ne bidi Kongo wenza: bintu bietu, midimu yetu, bena mudimu betu, teknoloji wetu ne makuta etu.",
+   "Kontenu lokale ndi kudianjila kukuata mudimu ne bidi Kongo wenza: {biens}bintu bietu, {services}midimu yetu, {travailleurs}bena mudimu betu, {technologies}teknoloji wetu ne {capitaux}makuta etu."
+  ],
+  [
+   "p02",
+   "Mukenji udi utangila bakompanyi bonso ne midimu yonso: ya Mbulamatadi, ya bantu, peshi ya diumvuangana.",
+   "Mukenji udi utangila bakompanyi {toutes}bonso ne {projets}midimu yonso: ya {publics}Mbulamatadi, ya {prives}bantu, peshi ya {partenariat}diumvuangana."
+  ],
+  [
+   "p03",
+   "Tangilayi Mputu. Kompanyi wende udi wa Kongo? Mukenji udi ulomba malu anayi.",
+   "Tangilayi Mputu. Kompanyi wende udi wa Kongo? Mukenji udi ulomba malu anayi."
+  ],
+  [
+   "p04",
+   "Biro munene mu Kongo, 51 % wa makuta mu bianza bia bena Kongo, bamfumu ba bungi bena Kongo, ne bena mudimu ba bungi bena Kongo.",
+   "{siege}Biro munene mu Kongo, {capital}makumi atanu ne umue pa lukama wa makuta mu bianza bia bena Kongo, {direction}bamfumu ba bungi bena Kongo, ne {personnel}bena mudimu ba bungi bena Kongo."
+  ],
+  [
+   "p05",
+   "Luzolo udi usumbila Mbulamatadi. Udi ulamina bakompanyi ba Kongo tshitupa: 25 % mu tshidimu tshia kumpala, pashishe 51 % kubangila ku tshidimu tshibidi.",
+   "Luzolo udi usumbila Mbulamatadi. Udi ulamina {reserve}bakompanyi ba Kongo tshitupa: {vingt}makumi abidi ne atanu pa lukama mu tshidimu tshia kumpala, pashishe {cinquante}makumi atanu ne umue pa lukama kubangila ku tshidimu tshibidi."
+  ],
+  [
+   "p06",
+   "Lokwa udi ukeba mudimu. Midimu idi kayiyi ilomba dilonga dia pa buayo idi anu bua bena Kongo.",
+   "Lokwa udi ukeba mudimu. {emplois}Midimu idi kayiyi ilomba dilonga dia pa buayo idi {reserves}anu bua bena Kongo."
+  ],
+  [
+   "p07",
+   "Ne mu bidimu bisatu, 80 % wa midimu ya meji ne ya bulombodi neikale mu bianza bia bena Kongo.",
+   "Ne mu bidimu bisatu, {quatre}makumi muanda mukulu pa lukama wa midimu ya meji ne ya bulombodi neikale mu bianza bia bena Kongo."
+  ],
+  [
+   "p08",
+   "Bua kusumba, kompanyi udi udianjila kusungula bintu bidi bienzela mu Kongo. Bua kubueja bintu bia ku matunga makuabu, bidi bikengela dianyisha.",
+   "Bua kusumba, kompanyi udi udianjila kusungula {produits}bintu bidi bienzela mu Kongo. Bua {importer}kubueja bintu bia ku matunga makuabu, bidi bikengela {derogation}dianyisha."
+  ],
+  [
+   "p09",
+   "Bahati udi mulombodi wa kompanyi munene. Udi ne bua kufila ndongoluelu wa bidimu bisatu, ne bipatshila, bimanyinu, kalandrie ne makuta.",
+   "Bahati udi mulombodi wa kompanyi munene. Udi ne bua kufila {plan}ndongoluelu wa bidimu bisatu, ne {cibles}bipatshila, {indicateurs}bimanyinu, {calendrier}kalandrie ne {budget}makuta."
+  ],
+  [
+   "p10",
+   "Udi wunzulula kabidi makuta a kompanyi: tshitupa bua bena Kongo, bilondeshile mudimu, ne 5 % bua bena mudimu bende ba Kongo.",
+   "Udi wunzulula kabidi makuta a kompanyi: {part}tshitupa bua bena Kongo, bilondeshile {secteur}mudimu, ne {cinq}atanu pa lukama bua bena mudimu bende ba Kongo."
+  ],
+  [
+   "p11",
+   "Kadi muntu yeye kayi mutumikile mukenji? Kumpala, nebamudimuije ku mukanda; pashishe, manyoka adi mua kufika ku miliyare 2 ya falanga wa Kongo.",
+   "Kadi muntu yeye kayi mutumikile mukenji? Kumpala, {demeure}nebamudimuije ku mukanda; pashishe, {sanctions}manyoka adi mua kufika ku miliyare ibidi ya falanga wa Kongo."
+  ],
+  [
+   "p12",
+   "Bua marchés publics, konkayi ARMP. Bua bakompanyi ba bantu, konkayi ARSP.",
+   "Bua {marches}marshe pibliki, konkayi Arempe. Bua {secteur}bakompanyi ba bantu, konkayi Aresepe."
+  ],
+  [
+   "p13",
+   "Mukenji udi utuadija mu 30 ngondo wa dikumi ne ibidi 2026. Dilongololayi mpindieu!",
+   "Mukenji udi utuadija mu {trente}makumi asatu, ngondo wa dikumi ne ibidi. {preparez}Dilongololayi mpindieu!"
+  ],
+  [
+   "f1",
+   "Contenu local: bua classe moyenne ikole, tufuke bachampions ba mu ditunga.",
+   "Kontenu lokale: bua klase muayene ikole, tufuke bashampio ba mu ditunga."
+  ],
+  [
+   "f2",
+   "Muyuki wa ARMP.",
+   "Muyuki wa Arempe."
+  ]
+ ]
+}

@@ -56,6 +56,16 @@ Les chiffres et les articles viennent du document fourni ; ils sont à valider p
 
 Sources dans `build/pedago/` (serveur web à la racine du dépôt, port 8765) : `film.html` + `rendu.js` (vidéos), `voix_film.py` (montage sur la voix, mixage), `affiches.html` + `affiches.js` (affiches), `ppt_images.js` + `ppt.js` (présentation), `figures.js` (jeu des personnages), `levres.js` (lèvres de Kalala calées sur la voix, à partir de `levres_temps.json` et de la planche `assets/pedago/kalala_levres.webp`, construite par `levres_planche.py`). Images dans `assets/pedago/`. Les prises de voix ne sont pas versionnées.
 
+### La même série en langues nationales (projets à valider)
+
+Lingala, Swahili, Kikongo et Tshiluba, dans `livrables/langues/<Langue>/` : `videos_pedagogiques/` (film 16:9 et 9:16, cinq capsules), `affiches/` (huit JPG) et `Contenu_local_presentation_<code>.pptx`. Une mention rouge rappelle qu'il s'agit de versions de travail.
+
+Les traductions ont été écrites par intelligence artificielle et **n'ont pas été relues par des locuteurs natifs**. Le fichier `livrables/langues/Relecture_serie_pedagogique.xlsx` contient chaque phrase, avec une colonne pour l'avis et une pour la correction. Rien ne doit être diffusé ni imprimé avant cette relecture.
+
+Voix de synthèse : Swahili dit avec le timbre du titulaire (accord donné) ; Lingala, Kikongo et Tshiluba lus par [VITS-OpenBible-Lingala](https://huggingface.co/multilingual-tts/VITS-OpenBible-Lingala) (CC BY-SA 4.0), puis portés à ce timbre. L'accent est donc approximatif en Kikongo et en Tshiluba.
+
+Refaire une langue (`LG` = `ln`, `sw`, `kg` ou `lu`) : textes à l'écran dans `build/pedago/langues.json` et `langues_ppt.json` ; `LG=ln node affiches.js <dossier>`, `LG=ln node ppt.js …`, `LG=ln node rendu.js film 16x9 sortie.mp4`, et `LG=ln` devant chaque étape de `voix_film.py`.
+
 ## Contenu du dépôt
 
 | Dossier | Contenu |
