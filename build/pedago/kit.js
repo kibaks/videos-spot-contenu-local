@@ -15,7 +15,10 @@
     return out;
   }
   /* texte : x,y = haut du bloc ; o = {w graisse, max, a ancre, lh, c couleur, hl accent, fam, ls, o opacité} */
+  // autres langues : TR[texte français] = traduction ; la taille baisse si la ligne devient trop longue
+  const TR = {}, AJ = { min: 282, k: 1.12 }, trad = s => TR[s] ?? s, nu = s => s.replace(/\*/g, '');
   function txt(x, y, sz, s, o = {}) {
+    if (TR[s] != null) { const g = q => Math.max(...nu(q).split('|').map(l => larg(l, sz, o.w || 400, o.fam))), s2 = TR[s]; if (o.max) { const n = Math.max(lignes(s, sz, o.w || 400, o.max, o.fam).length, s2.split('|').length); let k = 1; while (k > .6 && lignes(s2, sz * k, o.w || 400, o.max, o.fam).length > n) k -= .03; y += sz * (1 - k) * .35; sz *= k; } else { const lim = o.mx || Math.max(g(s) * AJ.k, AJ.min), w2 = g(s2); if (w2 > lim) { const k = Math.max(.62, lim / w2); y += sz * (1 - k) * .45; sz *= k; } } s = s2; }
     const w = o.w || 400, fam = o.fam || 'Poppins', L = lignes(s, sz, w, o.max, fam), lh = (o.lh || 1.22) * sz; let on = false;
     const t = L.map((l, i) => `<tspan x="${f(x)}" y="${f(y + sz * .8 + i * lh)}">${l.split('*').map((p, j) => { if (j) on = !on; return p ? (on ? `<tspan fill="${o.hl || R}">${p}</tspan>` : p) : ''; }).join('')}</tspan>`).join('');
     return `<text xml:space="preserve" font-family="${fam}" font-weight="${w}" font-size="${f(sz)}" fill="${o.c || N}" text-anchor="${{ c: 'middle', r: 'end' }[o.a] || 'start'}"${o.ls ? ` letter-spacing="${o.ls}"` : ''}${o.o != null ? ` opacity="${f(o.o * 100) / 100}"` : ''}>${t}</text>`;
@@ -66,5 +69,5 @@
   }
   // seuils de capital par secteur (chiffres du document source)
   const SECTEURS = [['Hydrocarbures', 8], ['Industrie, BTP, santé, transport aérien', 20], ['Agroalimentaire, commerce, transport terrestre', 25], ['Énergie, eau, tourisme, matériaux', 26], ['Exploitation agricole, artisanat', 30], ['Forêt, pêche, élevage, médias', 51], ['Petit commerce', 100]];
-  window.KIT = { txt, haut, larg, lignes, ic, IC, pastille, carte, coche, at, D, conteneur, bonhomme, quota, SECTEURS, palmier, f };
+  window.KIT = { TR, AJ, trad, txt, haut, larg, lignes, ic, IC, pastille, carte, coche, at, D, conteneur, bonhomme, quota, SECTEURS, palmier, f };
 })();

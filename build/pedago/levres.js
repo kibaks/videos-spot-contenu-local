@@ -4,7 +4,9 @@
   const RG = [[/^(eaux|eau|aux|au)/, '6'], [/^(oui)/, '72'], [/^(oi)/, '73'], [/^(ou)/, '7'], [/^(oeu|eu)/, '6'], [/^(on|om)(?![aeiouy])/, '6'], [/^(an|am|en|em)(?![aeiouynm])/, '3'], [/^(ien)(?![aeiouynm])/, '23'], [/^(ain|ein|in|im|un)(?![aeiouynm])/, '3'],
     [/^(ai|ei)/, '3'], [/^(e)(?=(ss|tt|ll|rr|x|r[^aeiouy]|s[^aeiouy]|c[^aeiouyhlr]))/, '3'], [/^(qu|gu)(?=[eiy])/, 'c'], [/^(ph)/, '8'], [/^[fv]+/, '8'], [/^[mbp]+/, '1'], [/^(ch|gn|th)/, 'c'], [/^(ui)/, '72'], [/^u/, '7'], [/^o/, '6'], [/^a/, '3'], [/^[eiy]/, '2'], [/^h/, ''], [/^[cdgjklnqrstxzw]/, 'c']];
   // découpe un mot (sans accents) en sons : [forme, rang de la lettre]
+  const RB = [[/^(ng|ny|nk|nt|nd|ns|nz)/, 'c'], [/^(mb|mp)/, '1'], [/^(mv|mf)/, '8'], [/^[fv]+/, '8'], [/^[mbp]+/, '1'], [/^[uw]/, '7'], [/^o/, '6'], [/^a/, '3'], [/^e/, '2'], [/^[iy]/, '2'], [/^h/, ''], [/^[a-z]/, 'c']]; let BA = 0;   // langues bantoues : écriture régulière
   function sons(mot) {
+    if (BA) { const r = []; let i = 0; while (i < mot.length) for (const [e, v] of RB) { const q = mot.slice(i).match(e); if (q) { if (v) r.push([v, i]); i += q[0].length; break; } } return r.length ? r : [['c', 0]]; }
     if (mot.length === 1) return [[{ a: '3', o: '6' }[mot] || 'c', 0]]; if (mot === 'armp') return [['3', 0], ['c', 1], ['1', 2], ['2', 3]];
     const n = mot.length, m = mot.replace(/(.{2,})ent$/, (x, r) => /(devr|occup|respect)/.test(mot) ? r : x).replace(/([^aeiou])es?$/, '$1').replace(/(.{2,}?)[stdxpz]+$/, '$1'), r = []; let i = 0;
     while (i < m.length) { let k = 0; for (const [e, v] of RG) { const q = m.slice(i).match(e); if (q) { [...v].forEach((c, z) => r.push([c, Math.min(i + (z ? q[0].length - 1 : 0), n - 1)])); i += q[0].length; k = 1; break; } } if (!k) i++; } return r.length ? r : [['c', 0]];
@@ -21,5 +23,5 @@
     const P = piste(id); let i = P.length - 1; while (i > 0 && u < P[i][0] - .05) i--; const b = P[i][1], a = i ? P[i - 1][1] : '1', q = Math.max(0, Math.min(1, (u - P[i][0] + .05) / .11)); let k = Math.round(q * 4) / 4;
     if (k === 0) return a + a + 0; if (k === 1 || a === b) return b + b + 0; return a < b ? a + b + k * 100 : b + a + (1 - k) * 100;
   }
-  window.LEV = { prepare: async d => { D = d; LT = await (await fetch('levres_temps.json')).json(); }, brut: (d, l) => { D = d; LT = l; }, sons, piste, a: (t, items) => { for (const x of items) if (t >= x.v0 && t <= x.v1 + .1 && x.id !== 'f2') return cle(x.id, t - x.v0) || '110'; return '110'; } };
+  window.LEV = { prepare: async (d, lg = 'fr') => { D = d; BA = lg !== 'fr'; LT = await (await fetch(`levres_temps${BA ? '_' + lg : ''}.json`)).json(); }, brut: (d, l) => { D = d; LT = l; }, sons, piste, a: (t, items) => { for (const x of items) if (t >= x.v0 && t <= x.v1 + .1 && x.id !== 'f2') return cle(x.id, t - x.v0) || '110'; return '110'; } };
 })();

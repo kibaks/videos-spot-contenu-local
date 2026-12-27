@@ -19,12 +19,12 @@ svg{display:block}
 </style></head><body><div id="sheet"></div>
 <script src="persos.js"></script><script src="kit.js"></script><script src="figures.js"></script>
 <script>
-const O='../../assets/officiel/', {txt,haut,ic,pastille,carte,coche,at,D,conteneur,bonhomme,quota,SECTEURS,larg}=KIT, {perso,CAST,POSES,C}=PERSO, {B,N,G,G3,R}=C;
+const LG=new URLSearchParams(location.search).get('lang')||'fr', O='../../assets/officiel/', {txt,haut,ic,pastille,carte,coche,at,D,conteneur,bonhomme,quota,SECTEURS,larg,TR,trad}=KIT, {perso,CAST,POSES,C}=PERSO, {B,N,G,G3,R}=C;
 const circ=(im,x,y,d,k,dx,dy,bd)=>`<div class="circ" style="left:${x}px;top:${y}px;width:${d}px;height:${d}px;box-shadow:0 0 0 ${bd}px ${G},0 ${d*.06}px ${d*.12}px ${bd}px rgba(8,20,48,.38)"><img src="${O}${im}" style="width:${k*100}%;left:${dx*100}%;top:${dy*100}%"></div>`;
 const entete=()=>`<img class="a" src="${O}armp_officiel_primature.svg" style="left:60px;top:46px;width:330px">
- <div class="a kick" style="left:520px;top:42px;font-size:13px">Sous la vision du Président<br>de la République, Chef de l’État</div>${circ('president.jpg',526,96,112,2.6,-.86,-.24,4)}${circ('premiere_ministre.jpg',658,130,78,1.75,-.38,-.1,3.4)}
+ <div class="a kick" style="left:520px;top:42px;font-size:13px">${trad('SOUS LA VISION DU PRÉSIDENT|DE LA RÉPUBLIQUE, CHEF DE L’ÉTAT').replace('|','<br>')}</div>${circ('president.jpg',526,96,112,2.6,-.86,-.24,4)}${circ('premiere_ministre.jpg',658,130,78,1.75,-.38,-.1,3.4)}
  <div class="a nm" style="left:758px;top:104px;font-size:12.4px"><b>Félix-Antoine<br>TSHISEKEDI TSHILOMBO</b><span>Président de la République</span></div><div class="a nm" style="left:758px;top:164px;font-size:11.4px"><b>Judith SUMINWA TULUKA</b><span>Première Ministre</span></div>`;
-const pied=ref=>`<div class="a" style="left:60px;top:1278px;font-size:18px;white-space:nowrap">Loi n° 26/018 du 30 juin 2026${ref?', '+ref:''} · <b style="color:${R}">Dès le 30 décembre 2026</b></div>
+const pied=ref=>`<div class="a" style="left:60px;top:1278px;font-size:18px;white-space:nowrap">${trad('Loi n° 26/018 du 30 juin 2026')}${ref?', '+ref:''} · <b style="color:${R}">${({ln:'Kobanda 30 sánzá ya 12, 2026',sw:'Kuanzia tarehe 30 Desemba 2026',kg:'Banda 30 ngonda ya 12, 2026',lu:'Kubangila ku 30 ngondo wa 12, 2026'})[LG]||'Dès le 30 décembre 2026'}</b></div>
  <div class="a" style="left:60px;top:1326px;display:flex;gap:36px"><div class="lg"><div class="seal"><img src="${O}gouvernement_anneau.svg"><img src="${O}gouvernement_armoiries.svg"></div><div class="tri"><i style="background:#009fe2"></i><i style="background:#ffed00"></i><i style="background:#e30613"></i></div><div class="gtx">MINISTÈRE DE L’ENTREPRENEURIAT<br>ET DÉVELOPPEMENT DES PETITES ET<br>MOYENNES ENTREPRISES</div></div><img src="${O}arsp.svg" style="height:58px"></div>
  <div class="a" style="right:60px;top:1318px;text-align:right;font-size:14.2px;line-height:1.42;white-space:nowrap"><b style="font-size:21px;color:${B}">armp-rdc.cd</b><br>armpdg@armp-rdc.cd · <b>+243 891 350 000</b><br>Immeuble Crown Tower, 4<sup style="font-size:.6em">e</sup> niveau, Kinshasa-Gombe</div>`;
 // corps : fond bleu (sombre) ou clair ; sol ; le décor est posé derrière le personnage
@@ -52,7 +52,7 @@ marches:{ref:'art. 14 et 38',f(){ return corps(tete('Marchés publics','Une part
    +carte(496,780,444,166,{f:'#153a74'})+pastille('boite',560,863,40,G,N)+txt(622,818,23,'Grands projets : *divisés en|lots*, pour que les PME|puissent participer',{w:600,c:'#fff',hl:G,lh:1.32})) }},
 emploi:{ref:'art. 15',f(){ return corps(tete('Emploi','Les Congolais|*d’abord*',{sz:78})
    +scene(60,284,400,662,'chantier',.95,60,FIG.fixe('lokwa_pouce',262,946,640),{sol:40,apres:nom(258,864,'lokwa')})
-   +carte(496,284,444,250)+txt(526,310,21,'Emplois non qualifiés',{w:600})+txt(526,344,96,'100 %',{w:800,c:R})+txt(526,452,21,'réservés aux Congolais, en priorité|aux habitants de la communauté',{lh:1.35})
+   +carte(496,284,444,250)+txt(526,310,21,'Emplois non qualifiés',{w:600,mx:392})+txt(526,344,96,'100 %',{w:800,c:R})+txt(526,452,21,'réservés aux Congolais, en priorité|aux habitants de la communauté',{lh:1.35})
    +carte(496,558,444,388)+txt(526,584,21,'Emplois qualifiés et direction',{w:600})+txt(526,618,96,'80 %',{w:800,c:B})+txt(526,726,21,'au moins occupés par des Congolais,|dans un délai de *3 ans*',{lh:1.35})+Array.from({length:10},(_,i)=>bonhomme(546+i*38.5,890,.62,i<8?B:'#c3d2eb')).join('')) }},
 achats:{ref:'art. 13',f(){ const et=[['loupe','Je cherche d’abord|un produit *fabriqué ou*|*transformé en RDC*'],['alerte','Introuvable ici ?|Je dois le *prouver*'],['tampon','Pour importer, j’obtiens|une *dérogation*']];
   return corps(tete('Achats et fournitures','Achetons *congolais*',{sz:78})
@@ -61,9 +61,9 @@ achats:{ref:'art. 13',f(){ const et=[['loupe','Je cherche d’abord|un produit *
 plan:{ref:'art. 8 à 12',f(){ const it=[['cible','Des cibles','pour chaque année'],['barres','Des indicateurs','chiffrés, vérifiables'],['cal','Un calendrier','avec des échéances'],['monnaie','Un budget','réservé au plan']];
   return corps(tete('Entreprises','Mon plan de Contenu local|sur *3 ans*',{sz:62})
    +scene(60,264,372,470,'bureau',.98,120,FIG.fixe('bahati_tablette',246,734,452),{sol:10})
-   +it.map((c,i)=>{const y=264+i*120; return carte(464,y,476,106,{s:6})+pastille(c[0],524,y+53,36,B)+txt(582,y+24,25,c[1],{w:700})+txt(582,y+57,20,c[2])}).join('')
+   +it.map((c,i)=>{const y=264+i*120; return carte(464,y,476,106,{s:6})+pastille(c[0],524,y+53,36,B)+txt(582,y+24,25,c[1],{w:700,mx:345})+txt(582,y+57,20,c[2],{mx:345})}).join('')
    +carte(60,764,880,182,{f:'#153a74'})+`<path d="M190 822H810" stroke="${G}" stroke-width="5" stroke-dasharray="3 13" stroke-linecap="round"/>`
-   +[['Je dépose','avant fin juin'],['L’Autorité étudie','45 jours ouvrables'],['J’applique','et je rends compte|chaque année']].map((c,i)=>{const x=190+i*310; return `<circle cx="${x}" cy="822" r="27" fill="${G}"/>`+txt(x,806,31,String(i+1),{w:800,a:'c'})+txt(x,862,22,c[0],{w:700,a:'c',c:'#fff'})+txt(x,892,17.5,c[1],{a:'c',c:'#dbe7fa',lh:1.25})}).join('')) }},
+   +[['Je dépose','avant fin juin'],['L’Autorité étudie','45 jours ouvrables'],['J’applique','et je rends compte|chaque année']].map((c,i)=>{const x=190+i*310; return `<circle cx="${x}" cy="822" r="27" fill="${G}"/>`+txt(x,806,31,String(i+1),{w:800,a:'c'})+txt(x,862,22,c[0],{w:700,a:'c',c:'#fff',mx:290})+txt(x,892,17.5,c[1],{a:'c',c:'#dbe7fa',lh:1.25,mx:280})}).join('')) }},
 capital:{ref:'art. 22 à 24',f(){ return corps(tete('Capital des entreprises','Le capital s’ouvre|aux *Congolais*',{sz:70})
    +carte(60,264,560,682)+txt(92,290,23,'Part minimale des Congolais, par secteur',{w:700})
    +SECTEURS.map((s,i)=>{const y=346+i*84,w=370*s[1]/100; return txt(92,y,17.5,s[0],{w:400})+`<rect x="92" y="${y+27}" width="370" height="26" rx="8" fill="#dfe9f7"/><rect x="92" y="${y+27}" width="${w}" height="26" rx="8" fill="${s[1]>=51?R:B}"/>`+txt(482,y+27,27,s[1]+' %',{w:800,c:s[1]>=51?R:B})}).join('')
@@ -78,6 +78,7 @@ sanctions:{ref:'art. 31 et 35',f(){ const st=[['courrier','Mise en demeure','L�
 };
 window.IDS=Object.keys(A); const p=new URLSearchParams(location.search).get('p');
 (async()=>{ await Promise.all(['400 20px Poppins','600 20px Poppins','700 20px Poppins','800 20px Poppins','700 20px Cinzel','900 20px Cinzel','600 20px RC'].map(x=>document.fonts.load(x,'Aé1')));
- if(A[p]) sheet.innerHTML=entete()+A[p].f()+pied(A[p].ref);
+ KIT.AJ.min=150; KIT.AJ.k=1.05; if(LG!=='fr'){ const d=await (await fetch('langues.json')).json(); for(const k in d) TR[k]=d[k][LG]; for(const k in CAST) CAST[k].role=trad(CAST[k].role); }
+ if(A[p]) sheet.innerHTML=entete()+A[p].f()+pied(A[p].ref)+(LG!=='fr'?`<div class="a" style="left:0;top:0;width:1000px;height:26px;background:${R};color:#fff;font:700 13px/26px Poppins;text-align:center">PROJET · TRADUCTION À VALIDER AVANT IMPRESSION</div>`:'');
  await Promise.all([...document.images].map(i=>i.decode().catch(()=>{}))); window.READY=true; })();
 </script></body></html>

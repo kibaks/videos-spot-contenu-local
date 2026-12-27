@@ -3,7 +3,7 @@ const { chromium } = require('playwright'), { spawn } = require('child_process')
 const [, , cut, fmt, out, ...a] = process.argv, FPS = 25, [W, H] = fmt === '9x16' ? [1080, 1920] : [1920, 1080];
 (async () => {
   const b = await chromium.launch(), p = await b.newPage({ viewport: { width: W, height: H } }); p.on('pageerror', e => console.error('ERREUR', e.message));
-  await p.goto(`http://localhost:8765/build/pedago/film.html?cut=${cut}&fmt=${fmt}`); await p.waitForFunction('window.READY', null, { timeout: 30000 });
+  await p.goto(`http://localhost:8765/build/pedago/film.html?cut=${cut}&fmt=${fmt}${process.env.LG ? '&lang=' + process.env.LG : ''}`); await p.waitForFunction('window.READY', null, { timeout: 30000 });
   const m = await p.evaluate('MANQUE'); if (m.length) console.log('mots non trouvés :', m.join(' '));
   const st = await p.$('#stage'), dur = await p.evaluate('DURATION');
   if (out === 'images') { const sc = await p.evaluate('SCENES'); const ts = a.length > 1 ? a.slice(1).map(Number) : sc.map((s, i) => (sc[i + 1] ? sc[i + 1].t0 : dur) - .55); for (const t of ts) { await p.evaluate(t => seek(t), t); await p.waitForTimeout(40); await st.screenshot({ path: `${a[0]}/${cut}_${fmt}_${t.toFixed(1).padStart(5, '0')}.jpg`, type: 'jpeg', quality: 85 }); } }

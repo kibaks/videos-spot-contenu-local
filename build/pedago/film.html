@@ -11,8 +11,8 @@
 </style></head><body><div id="stage"><svg id="fond"></svg><canvas id="jeu"></canvas><svg id="mid"></svg><img id="bug"><img id="l1" src="../../assets/officiel/armp_officiel_primature.svg"><img id="l2" src="../../assets/officiel/arsp.svg"><img id="l3" src="../../assets/officiel/armp_officiel_primature.svg"><svg id="dessus"></svg></div>
 <script src="persos.js"></script><script src="kit.js"></script><script src="figures.js"></script><script src="levres.js"></script>
 <script>
-const Q=new URLSearchParams(location.search), V=Q.get('fmt')==='9x16', W=V?1080:1920, H=V?1920:1080, CUT=Q.get('cut')||'film';
-const {txt,haut,ic,pastille,carte,coche,at,D,conteneur,bonhomme,quota,SECTEURS,larg,lignes,f}=KIT, {perso,CAST,POSES,C,lt,dk}=PERSO, {B,N,G,G3,R}=C;
+const Q=new URLSearchParams(location.search), V=Q.get('fmt')==='9x16', W=V?1080:1920, H=V?1920:1080, CUT=Q.get('cut')||'film', LG=Q.get('lang')||'fr', SUF=LG==='fr'?'':'_'+LG;
+const {TR,trad,txt,haut,ic,pastille,carte,coche,at,D,conteneur,bonhomme,quota,SECTEURS,larg,lignes,f}=KIT, {perso,CAST,POSES,C,lt,dk}=PERSO, {B,N,G,G3,R}=C;
 stage.style.cssText=`width:${W}px;height:${H}px`; for(const s of [fond,mid,dessus]){s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.setAttribute('width',W);s.setAttribute('height',H)}
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), pr=(t,a,d=.5)=>cl((t-a)/d), eo=x=>1-(1-x)**3, eb=x=>x<=0?0:x>=1?1:1+2.4*(x-1)**3+1.4*(x-1)**2, io=x=>x<.5?4*x*x*x:1-(-2*x+2)**3/2, lp=(a,b,k)=>a+(b-a)*k;
 // cadres : personnage, titre, panneau (contenu dessiné en 1000 × 580, mêmes schémas dans les deux formats)
@@ -20,7 +20,7 @@ const F=V?{px:540,ph:905,sol:1580,ds:1.22,tx:60,ty:236,tw:960,tz:64,kx:28,gx:60,
 let DATA, CU, POPS=[]; window.CUES=POPS;
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9%]/g,'');
 // instant absolu où la voix dit un mot de la phrase id ; n = occurrence
-function mot(id,m,n=1){ const L=CU.items.find(i=>i.id===id); if(!L) return 1e9; const ws=DATA.mots[id]||[]; let k=0; for(const w of ws) if(norm(w[0]).startsWith(norm(m))&&++k===n) return L.v0+Math.max(0,w[1]-.12); if(!mot.w) mot.w=new Set(); mot.w.add(id+':'+m); return L.v0+.5; }
+function mot(id,m,n=1){ const L=CU.items.find(i=>i.id===id); if(!L) return 1e9; if(DATA.cues){ const c=(DATA.cues[id]||{})[m]; if(c!=null) return L.v0+Math.max(0,c-.12); } const ws=DATA.mots[id]||[]; let k=0; for(const w of ws) if(norm(w[0]).startsWith(norm(m))&&++k===n) return L.v0+Math.max(0,w[1]-.12); if(!mot.w) mot.w=new Set(); mot.w.add(id+':'+m); return L.v0+.5; }
 const V0=id=>(CU.items.find(i=>i.id===id)||{v0:0}).v0, V1=id=>(CU.items.find(i=>i.id===id)||{v1:0}).v1;
 const parle=t=>{ for(const L of CU.items) if(t>=L.v0&&t<=L.v1){ const e=DATA.env[L.id]; return e?(e[Math.floor((t-L.v0)*25)]||0):0 } return 0 };
 const REP=new Set(); window.reperes=()=>{ REP.clear(); for(const s of CU.scenes) seek(s.t0+.01); return [...REP].filter(x=>x<CU.dur).sort((a,b)=>a-b) };
@@ -43,7 +43,7 @@ const OBJ={}; function objet(n,t,a,x,y,w){ const k=eb(pr(t,a+.12,.45)), im=OBJ[n
 const DEC={luzolo_montre:-80,bahati_montre:-90,lokwa_salut:-10,mputu_montre:-20};
 const etiq=(nom,t,a)=>{ const c=CAST[nom], z=V?1.5:1.35; let L=[c.role]; if(V&&larg(c.role,15.5,400)>170){ const m=c.role.split(' '); let b=1e9; for(let i=1;i<m.length;i++){ const u=[m.slice(0,i).join(' '),m.slice(i).join(' ')], g=Math.max(...u.map(x=>larg(x,15.5,400))); if(g<b){b=g;L=u} } }
   const w=(Math.max(larg(c.nom,24,700),...L.map(x=>larg(x,15.5,400)))+40)*z, h=64+20*(L.length-1), x=V?48+w/2:F.px, y=V?1042:792; ETQ+=mon(t,a,at(x,y,z,carte(-w/z/2,0,w/z,h,{r:18,s:5})+txt(0,11,24,c.nom,{w:700,a:'c',c:B})+L.map((l,i)=>txt(0,39+i*20,15.5,l,{a:'c'})).join(''))); return '' };
-const titre=(t,a,ki,ti,b)=>mon(t,a,txt(F.tx,F.ty,F.kx,ki.toUpperCase(),{w:700,fam:'Cinzel',c:b?G:'#a8750c',ls:1.6}))+mon(t,a+.12,txt(F.tx,F.ty+F.kx*1.7,F.tz,ti,{w:800,c:b?'#fff':N,hl:b?G:R,lh:1.12,max:F.tw}));
+const titre=(t,a,ki,ti,b)=>mon(t,a,txt(F.tx,F.ty,F.kx,trad(ki).toUpperCase(),{w:700,fam:'Cinzel',c:b?G:'#a8750c',ls:1.6}))+mon(t,a+.12,txt(F.tx,F.ty+F.kx*1.7,F.tz,ti,{w:800,c:b?'#fff':N,hl:b?G:R,lh:1.12,max:F.tw}));
 const pan=g=>`<g transform="translate(${F.gx},${F.gy}) scale(${F.gs})">${g}</g>`;
 // fond clair avec décor, ou fond bleu
 const clair=(dec,t,a,dx=0,dsc=1)=>`<rect width="${W}" height="${H}" fill="url(#fc)"/>${at(F.px+dx-(t-a)*3,F.sol,F.ds*dsc,D[dec](),' opacity=".78"')}<rect y="${F.sol}" width="${W}" height="${H-F.sol}" fill="#b4c8e6"/>${V?`<rect width="${W}" height="1130" fill="url(#fw)"/>`:`<rect x="${F.gx-200}" width="${W-F.gx+200}" height="${H}" fill="url(#fv)"/>`}`;
@@ -116,16 +116,16 @@ function seek(t){ let i=0; while(i<CU.scenes.length-1&&t>=CU.scenes[i+1].t0) i++
   for(const m of [l1,l2,l3]) m.style.opacity=0;
   for(const [m,k,x,y,w] of LOGO){ const q=eb(pr(t,k+.05,.42)); m.style.opacity=pr(t,k,.2); if(m===l3){ const ww=V?680:520; m.style.cssText+=`;left:${(W-ww)/2}px;top:${V?560:120}px;width:${ww}px;transform:scale(${.8+.2*q})` } else m.style.cssText+=`;left:${F.gx+x*F.gs}px;top:${F.gy+y*F.gs}px;width:${w*F.gs}px;transform:scale(${.6+.4*q})` }
   const bl=['intro','sanctions','date'].includes(s.n); bug.style.display=s.n==='fin'?'none':''; const src='../../assets/officiel/'+(bl?'armp_blanc_charte.svg':'armp_couleur_bug.svg'); if(bug.dataset.s!==src){ bug.dataset.s=src; bug.src=BUGS[src] }
-  dessus.innerHTML=soustitre(t)+volet(t); }
+  dessus.innerHTML=soustitre(t)+volet(t)+(SUF?`<rect width="${W}" height="${V?46:34}" fill="${R}"/>`+txt(W/2,V?11:8,V?23:18,'VERSION DE TRAVAIL · TRADUCTION À VALIDER',{w:700,a:'c',c:'#fff'}):''); }
 const BUGS={};
 (async()=>{ await Promise.all(['400','600','700','800'].map(w=>document.fonts.load(w+' 20px Poppins','Aé1')).concat(['700','900'].map(w=>document.fonts.load(w+' 20px Cinzel','Aé1'))));
- DATA=await (await fetch('film.json')).json(); CU=DATA.cuts[CUT]; sousTitres();
+ DATA=await (await fetch(`film${SUF}.json`)).json(); if(SUF){ const d=await (await fetch('langues.json')).json(); for(const k in d) TR[k]=d[k][LG]; for(const k in CAST) CAST[k].role=trad(CAST[k].role); } CU=DATA.cuts[CUT]; sousTitres();
  // logo discret : version couleur assemblée (sceau + mot), version blanche de la charte
  const u=async p=>'data:image/svg+xml;base64,'+btoa(unescape(encodeURIComponent(await (await fetch(p)).text())));
  const [sc,mo,bc]=await Promise.all(['armp_sceau','armp_mot','armp_blanc_charte'].map(n=>u('../../assets/officiel/'+n+'.svg')));
  BUGS['../../assets/officiel/armp_blanc_charte.svg']=bc; BUGS['../../assets/officiel/armp_couleur_bug.svg']='data:image/svg+xml;base64,'+btoa(`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 290 100"><image href="${sc}" width="100" height="100"/><image href="${mo}" x="112" y="18" width="178" height="64"/></svg>`);
  bug.style.cssText=V?'left:50%;top:128px;height:84px;transform:translateX(-50%)':'left:56px;top:44px;height:78px';
- await LEV.prepare(DATA); await FIG.charge(); await FIG.parlant(); for(const n of ['panier','conteneur']){ const i=new Image(); i.src='../../assets/pedago/'+n+'.webp'; await i.decode(); OBJ[n]=i } await Promise.all([...document.images].map(i=>i.decode().catch(()=>{}))); window.DURATION=CU.dur;
+ await LEV.prepare(DATA,LG); await FIG.charge(); await FIG.parlant(); for(const n of ['panier','conteneur']){ const i=new Image(); i.src='../../assets/pedago/'+n+'.webp'; await i.decode(); OBJ[n]=i } await Promise.all([...document.images].map(i=>i.decode().catch(()=>{}))); window.DURATION=CU.dur;
  // repères sonores : relevés en parcourant les apparitions
  window.SCENES=CU.scenes; seek(0); for(const s of CU.scenes) seek(s.t0+.01); window.MANQUE=[...(mot.w||[])]; seek(0); window.READY=true; })();
 </script></body></html>

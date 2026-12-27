@@ -1,0 +1,818 @@
+{
+"SOUS LA VISION DU PRÉSIDENT|DE LA RÉPUBLIQUE, CHEF DE L’ÉTAT": {
+"ln": "NA MAKANISI YA PRÉSIDENT|DE LA RÉPUBLIQUE, CHEF DE L’ÉTAT",
+"sw": "CHINI YA MAONO YA PRÉSIDENT|DE LA RÉPUBLIQUE, CHEF DE L’ÉTAT",
+"kg": "NA LUKANU YA PRÉSIDENT|DE LA RÉPUBLIQUE, CHEF DE L’ÉTAT",
+"lu": "BILONDESHILE MEJI A PRÉSIDENT|DE LA RÉPUBLIQUE, CHEF DE L’ÉTAT"
+},
+"Le Contenu|local": {
+"ln": "Contenu|local",
+"sw": "Contenu|local",
+"kg": "Contenu|local",
+"lu": "Contenu|local"
+},
+"Le Contenu local": {
+"ln": "Contenu local",
+"sw": "Contenu local",
+"kg": "Contenu local",
+"lu": "Contenu local"
+},
+"expliqué par ceux *qui le vivent*": {
+"ln": "balimboli yango *na bomoi ya mokolo*",
+"sw": "inavyoelezwa na *wanaoiishi*",
+"kg": "bo ke tendula yo *na luzingu na bo*",
+"lu": "diumvuija kudi *badi bayikumbaja*"
+},
+"Loi n° 26/018 du 30 juin 2026": {
+"ln": "Mobeko n° 26/018 ya 30 juin 2026",
+"sw": "Sheria N° 26/018 ya 30 Juni 2026",
+"kg": "Nsiku N° 26/018 ya 30 juin 2026",
+"lu": "Mukenji N° 26/018 wa 30 juin 2026"
+},
+"Définition": {
+"ln": "Ndimbola",
+"sw": "Maana",
+"kg": "Ntendula",
+"lu": "Diumvuija"
+},
+"C’est quoi, le|*Contenu local* ?": {
+"ln": "Contenu local|*ezali nini?*",
+"sw": "Contenu local|*ni nini?*",
+"kg": "Contenu local|*kele nki?*",
+"lu": "Contenu local|*ntshinyi?*"
+},
+"Biens": {
+"ln": "Biloko",
+"sw": "Bidhaa",
+"kg": "Bima",
+"lu": "Bintu"
+},
+"Services": {
+"ln": "Misala",
+"sw": "Huduma",
+"kg": "Bisalu",
+"lu": "Midimu"
+},
+"Travailleurs": {
+"ln": "Basali",
+"sw": "Wafanyakazi",
+"kg": "Bansadi",
+"lu": "Bena mudimu"
+},
+"Technologies": {
+"ln": "Tekinoloji",
+"sw": "Teknolojia",
+"kg": "Teknoloji",
+"lu": "Teknoloji"
+},
+"Capitaux": {
+"ln": "Mbongo",
+"sw": "Mitaji",
+"kg": "Mbongo",
+"lu": "Makuta"
+},
+"Champ d’application": {
+"ln": "Oyo mobeko etali",
+"sw": "Inahusu nani",
+"kg": "Yina nsiku ke tala",
+"lu": "Badi mukenji utangila"
+},
+"Qui est|*concerné* ?": {
+"ln": "Mobeko etali|*nani?*",
+"sw": "Sheria inamhusu|*nani?*",
+"kg": "Nsiku ke tala|*nani?*",
+"lu": "Mukenji utangila|*nganyi?*"
+},
+"Projets|publics": {
+"ln": "Misala|ya Leta",
+"sw": "Miradi|ya umma",
+"kg": "Bisalu|ya Leta",
+"lu": "Midimu ya|Mbulamatadi"
+},
+"Projets|privés": {
+"ln": "Misala|ya bato",
+"sw": "Miradi|binafsi",
+"kg": "Bisalu|ya bantu",
+"lu": "Midimu|ya bantu"
+},
+"Partenariat|public-privé": {
+"ln": "Boyokani Leta|na bato",
+"sw": "Ubia umma|na binafsi",
+"kg": "Kuwakana Leta|ti bantu",
+"lu": "Diumvuangana|(PPP)"
+},
+"Toutes les entreprises": {
+"ln": "Bakompanyi nyonso",
+"sw": "Makampuni yote",
+"kg": "Bakompani yonso",
+"lu": "Bakompanyi bonso"
+},
+"quel que soit leur secteur": {
+"ln": "ata basalaka mosala nini",
+"sw": "bila kujali sekta yao",
+"kg": "ata bo ke sala nki kisalu",
+"lu": "nansha benza mudimu kayi"
+},
+"Quatre conditions": {
+"ln": "Masengi minei",
+"sw": "Masharti manne",
+"kg": "Mambu iya",
+"lu": "Malu anayi"
+},
+"Mon entreprise est-elle|*congolaise* ?": {
+"ln": "Kompanyi na ngai ezali|*ya Kongo?*",
+"sw": "Je, kampuni yangu ni|*ya Kikongomani?*",
+"kg": "Kompani na mono kele|*ya Kongo?*",
+"lu": "Kompanyi wanyi udi|*wa Kongo?*"
+},
+"Un siège social en RDC": {
+"ln": "Biro monene na RDC",
+"sw": "Makao makuu nchini DRC",
+"kg": "Biro ya nene na RDC",
+"lu": "Biro munene mu RDC"
+},
+"*51 %* du capital au moins aux Congolais": {
+"ln": "Ata *51 %* ya mbongo ya bana Kongo",
+"sw": "Angalau *51 %* ya mtaji kwa Wakongomani",
+"kg": "Ata *51 %* ya mbongo ya bana ya Kongo",
+"lu": "*51 %* wa makuta kudi bena Kongo"
+},
+"Une direction en majorité congolaise": {
+"ln": "Bakambi mingi bana Kongo",
+"sw": "Uongozi wenye Wakongomani wengi",
+"kg": "Bantwadisi mingi bana ya Kongo",
+"lu": "Bamfumu ba bungi bena Kongo"
+},
+"Un personnel essentiellement congolais": {
+"ln": "Basali mingi bana Kongo",
+"sw": "Wafanyakazi hasa ni Wakongomani",
+"kg": "Bansadi mingi bana ya Kongo",
+"lu": "Bena mudimu ba bungi bena Kongo"
+},
+"Marchés publics": {
+"ln": "Mombongo ya Leta",
+"sw": "Zabuni za umma",
+"kg": "Bamarché ya Leta",
+"lu": "Marchés publics"
+},
+"Une *part réservée* aux|entreprises congolaises": {
+"ln": "*Eteni ebombami* mpo na|bakompanyi ya Kongo",
+"sw": "*Sehemu maalum* kwa|makampuni ya Kikongomani",
+"kg": "*Kitini ya kubumba* sambu na|bakompani ya Kongo",
+"lu": "*Tshitupa tshilamina*|bakompanyi ba Kongo"
+},
+"en montant|et en nombre|de marchés": {
+"ln": "na motuya mpe|na motango|ya mombongo",
+"sw": "kwa thamani|na kwa idadi|ya zabuni",
+"kg": "na ntalu mpi|na ntalu ya|bamarché",
+"lu": "mu mushinga ne|mu bungi bua|marchés"
+},
+"Grands projets|divisés en lots|pour les PME": {
+"ln": "Misala minene|ekabolami mpo|na ba PME",
+"sw": "Miradi mikubwa|inagawanywa|kwa PME",
+"kg": "Bisalu ya nene|me kabulwa|sambu na PME",
+"lu": "Midimu minene|mikosolola|bua ba PME"
+},
+"1re année": {
+"ln": "Mobu ya 1",
+"sw": "Mwaka wa 1",
+"kg": "Mvula ya 1",
+"lu": "Tshidimu tsha 1"
+},
+"2e année": {
+"ln": "Mobu ya 2",
+"sw": "Mwaka wa 2",
+"kg": "Mvula ya 2",
+"lu": "Tshidimu tshibidi"
+},
+"Emploi": {
+"ln": "Mosala",
+"sw": "Ajira",
+"kg": "Kisalu",
+"lu": "Mudimu"
+},
+"Les Congolais|*d’abord*": {
+"ln": "Bana Kongo|*liboso*",
+"sw": "Wakongomani|*kwanza*",
+"kg": "Bana ya Kongo|*ntete*",
+"lu": "Bena Kongo|*kumpala*"
+},
+"Emplois non qualifiés": {
+"ln": "Misala oyo esengi boyekoli ya sipesiale te",
+"sw": "Kazi zisizohitaji ujuzi maalum",
+"kg": "Bisalu ya kukonda kulonguka ya sipesiale",
+"lu": "Midimu kayiyi ilomba dilonga dia pa buayo"
+},
+"réservés|aux Congolais": {
+"ln": "kaka mpo na|bana Kongo",
+"sw": "kwa Wakongomani|pekee",
+"kg": "kaka sambu na|bana ya Kongo",
+"lu": "anu bua|bena Kongo"
+},
+"Emplois qualifiés et postes de direction": {
+"ln": "Misala ya mayele mpe ya bokambi",
+"sw": "Kazi za ujuzi na nafasi za uongozi",
+"kg": "Bisalu ya mayele mpi ya lutwadisu",
+"lu": "Midimu ya meji ne ya bulombodi"
+},
+"au moins, en *3 ans*": {
+"ln": "to koleka, na *mibu 3*",
+"sw": "au zaidi, katika *miaka 3*",
+"kg": "to kuluta, na *bamvula 3*",
+"lu": "anyi kupita, mu *bidimu 3*"
+},
+"Achats": {
+"ln": "Bosombi",
+"sw": "Ununuzi",
+"kg": "Kusumba",
+"lu": "Disumba"
+},
+"Acheter *congolais*|d’abord": {
+"ln": "Kosomba *ya Kongo*|liboso",
+"sw": "Nunua *vya Kongo*|kwanza",
+"kg": "Kusumba *ya Kongo*|ntete",
+"lu": "Kusumba *bia Kongo*|kumpala"
+},
+"Produit au Congo": {
+"ln": "Esalemi na Kongo",
+"sw": "Imezalishwa Kongo",
+"kg": "Me salama na Kongo",
+"lu": "Bienzela mu Kongo"
+},
+"fabriqué ou|transformé en RDC": {
+"ln": "esalemi to|ebongolami na RDC",
+"sw": "imetengenezwa au|kusindikwa DRC",
+"kg": "me salama to|me sobama na RDC",
+"lu": "bienza peshi|bikudimuna mu RDC"
+},
+"Produit importé": {
+"ln": "Euti mikili mosusu",
+"sw": "Kutoka nje ya nchi",
+"kg": "Me katuka bansi",
+"lu": "Bia ku matunga"
+},
+"introuvable ici ?|Il faut le prouver": {
+"ln": "ezali awa te?|Lakisá yango",
+"sw": "haipatikani hapa?|Thibitisha",
+"kg": "yo kele awa ve?|Songa yo",
+"lu": "kabiyi muaba eu?|Bileja"
+},
+"DÉROGATION": {
+"ln": "NDINGISA",
+"sw": "RUHUSA",
+"kg": "NSWA",
+"lu": "DIANYISHA"
+},
+"Grandes entreprises": {
+"ln": "Bakompanyi minene",
+"sw": "Makampuni makubwa",
+"kg": "Bakompani ya nene",
+"lu": "Bakompanyi banene"
+},
+"Un plan de Contenu|local sur *3 ans*": {
+"ln": "Mwango ya Contenu|local ya *mibu 3*",
+"sw": "Mpango wa Contenu|local wa *miaka 3*",
+"kg": "Mwango ya Contenu|local ya *bamvula 3*",
+"lu": "Ndongoluelu wa Contenu|local wa *bidimu 3*"
+},
+"Des cibles": {
+"ln": "Mikano",
+"sw": "Malengo",
+"kg": "Balukanu",
+"lu": "Bipatshila"
+},
+"chaque année": {
+"ln": "mobu na mobu",
+"sw": "kila mwaka",
+"kg": "konso mvula",
+"lu": "tshidimu tshionso"
+},
+"Des indicateurs": {
+"ln": "Bilembo",
+"sw": "Viashiria",
+"kg": "Bidimbu",
+"lu": "Bimanyinu"
+},
+"chiffrés": {
+"ln": "na mituya",
+"sw": "vyenye namba",
+"kg": "ti ntalu",
+"lu": "ne nomba"
+},
+"Un calendrier": {
+"ln": "Manaka",
+"sw": "Ratiba",
+"kg": "Manaka",
+"lu": "Kalandrie"
+},
+"avec des échéances": {
+"ln": "na badati",
+"sw": "yenye tarehe",
+"kg": "ti badati",
+"lu": "ne matuku"
+},
+"Un budget": {
+"ln": "Mbongo",
+"sw": "Bajeti",
+"kg": "Mbongo",
+"lu": "Makuta"
+},
+"réservé au plan": {
+"ln": "ya mwango",
+"sw": "ya mpango",
+"kg": "ya mwango",
+"lu": "a ndongoluelu"
+},
+"Année 1": {
+"ln": "Mobu 1",
+"sw": "Mwaka 1",
+"kg": "Mvula 1",
+"lu": "Tshidimu 1"
+},
+"Année 2": {
+"ln": "Mobu 2",
+"sw": "Mwaka 2",
+"kg": "Mvula 2",
+"lu": "Tshidimu 2"
+},
+"Année 3": {
+"ln": "Mobu 3",
+"sw": "Mwaka 3",
+"kg": "Mvula 3",
+"lu": "Tshidimu 3"
+},
+"Capital des entreprises": {
+"ln": "Mbongo ya bakompanyi",
+"sw": "Mtaji wa makampuni",
+"kg": "Mbongo ya bakompani",
+"lu": "Makuta a bakompanyi"
+},
+"Le capital s’ouvre|aux *Congolais*": {
+"ln": "Mbongo efungwami|na *bana Kongo*",
+"sw": "Mtaji unafunguliwa|kwa *Wakongomani*",
+"kg": "Mbongo me kangukila|*bana ya Kongo*",
+"lu": "Makuta mmunzuluka|kudi *bena Kongo*"
+},
+"Part minimale selon le secteur": {
+"ln": "Eteni ya moke, na mosala na mosala",
+"sw": "Kiwango cha chini kwa sekta",
+"kg": "Kitini ya fioti na konso kisalu",
+"lu": "Tshitupa tshikese bilondeshile mudimu"
+},
+"Hydrocarbures": {
+"ln": "Petrole na gaz",
+"sw": "Mafuta na gesi",
+"kg": "Petrole ti gaz",
+"lu": "Petrole ne gaz"
+},
+"Industrie, BTP, santé": {
+"ln": "Izini, botongi, kolongono",
+"sw": "Viwanda, ujenzi, afya",
+"kg": "Izini, kutunga, mavimpi",
+"lu": "Izini, dibaka, makanda"
+},
+"Énergie, eau, tourisme": {
+"ln": "Mwinda, mai, botamboli",
+"sw": "Nishati, maji, utalii",
+"kg": "Mwinda, masa, kutambula",
+"lu": "Mwinya, mayi, luendu"
+},
+"Forêt, pêche, médias": {
+"ln": "Zamba, mbisi, bapanzi-sango",
+"sw": "Misitu, uvuvi, habari",
+"kg": "Mfinda, mbisi, nsangu",
+"lu": "Mitshi, mishipa, ngumu"
+},
+"Petit commerce": {
+"ln": "Mombongo ya moke",
+"sw": "Biashara ndogo",
+"kg": "Mumbongo ya fioti",
+"lu": "Mushinga mukese"
+},
+"pour les|travailleurs|congolais de|l’entreprise": {
+"ln": "mpo na basali|ya Kongo ya|kompanyi",
+"sw": "kwa wafanyakazi|Wakongomani wa|kampuni",
+"kg": "sambu na bansadi|ya Kongo ya|kompani",
+"lu": "bua bena mudimu|ba Kongo ba|kompanyi"
+},
+"Contrôle": {
+"ln": "Botali",
+"sw": "Udhibiti",
+"kg": "Kutala",
+"lu": "Dikontolola"
+},
+"Et si on ne *respecte*|pas la loi ?": {
+"ln": "Soki moto *atosi*|mobeko te?",
+"sw": "Na *tusipoheshimu*|sheria?",
+"kg": "Kana muntu me *lemfuka*|ve na nsiku?",
+"lu": "Kadi muntu yeye|*kayi mutumikile*?"
+},
+"Mise en demeure": {
+"ln": "Likebisi na mokanda",
+"sw": "Onyo la maandishi",
+"kg": "Lukebisu na mukanda",
+"lu": "Didimuija ku mukanda"
+},
+"L’Autorité demande de corriger": {
+"ln": "Bakonzi basengi kobongisa",
+"sw": "Mamlaka inadai marekebisho",
+"kg": "Bamfumu ke lomba kubongisa",
+"lu": "Bakokeshi balomba bua kulongolola"
+},
+"15 jours ouvrables": {
+"ln": "Mikolo 15 ya mosala",
+"sw": "Siku 15 za kazi",
+"kg": "Bilumbu 15 ya kisalu",
+"lu": "Matuku 15 a mudimu"
+},
+"pour se mettre en règle": {
+"ln": "mpo na kotosa mobeko",
+"sw": "ili kutii sheria",
+"kg": "sambu na kulemfuka na nsiku",
+"lu": "bua kutumikila mukenji"
+},
+"Sanctions": {
+"ln": "Bitumbu",
+"sw": "Adhabu",
+"kg": "Bitumbu",
+"lu": "Manyoka"
+},
+"jusqu’à *2 milliards* de francs congolais": {
+"ln": "kino *miliare 2* ya falanga ya Kongo",
+"sw": "hadi *bilioni 2* za faranga za Kongo",
+"kg": "tii *bamiliare 2* ya bafalanga ya Kongo",
+"lu": "too ne ku *miliyare 2* ya falanga wa Kongo"
+},
+"Renseignements": {
+"ln": "Koyeba makambo",
+"sw": "Taarifa",
+"kg": "Kuzaba mambu",
+"lu": "Bua kumanya"
+},
+"À qui|*s’adresser* ?": {
+"ln": "Kotuna|*nani?*",
+"sw": "Uwasiliane|*na nani?*",
+"kg": "Kuyula|*nani?*",
+"lu": "Kukonka|*nganyi?*"
+},
+"et partenariats|public-privé": {
+"ln": "mpe boyokani|Leta na bato",
+"sw": "na ubia|umma na binafsi",
+"kg": "mpi kuwakana|Leta ti bantu",
+"lu": "ne diumvuangana|(PPP)"
+},
+"Secteur privé": {
+"ln": "Bakompanyi ya bato",
+"sw": "Sekta binafsi",
+"kg": "Bakompani ya bantu",
+"lu": "Bakompanyi ba bantu"
+},
+"entreprises et|sous-traitance": {
+"ln": "mpe|sous-traitance",
+"sw": "makampuni na|ukandarasi mdogo",
+"kg": "mpi|sous-traitance",
+"lu": "ne|sous-traitance"
+},
+"Préparez-vous|*dès maintenant*": {
+"ln": "Bomibongisa|*sikoyo*",
+"sw": "Jiandaeni|*sasa*",
+"kg": "Beno kudibongisa|*ntangu yai*",
+"lu": "Dilongololayi|*mpindieu*"
+},
+"DÉCEMBRE": {
+"ln": "SANZA YA 12",
+"sw": "DESEMBA",
+"kg": "NGONDA YA 12",
+"lu": "NGONDO WA 12"
+},
+"Pour l’*émergence* de la classe moyenne,|créons des *champions locaux*.": {
+"ln": "Mpo ete *classe moyenne* ekola,|tokela *bachampions ya mboka*.",
+"sw": "Kwa kuibuka kwa *tabaka la kati*,|tuunde *mabingwa wa ndani*.",
+"kg": "Sambu *classe moyenne* kukula,|beto basisa *bachampions ya nsi*.",
+"lu": "Bua *classe moyenne* ikole,|tufuke *bachampions ba mu ditunga*."
+},
+"Votre guide": {
+"ln": "Motambwisi na bino",
+"sw": "Kiongozi wenu",
+"kg": "Ntwadisi na beno",
+"lu": "Mulombodi wenu"
+},
+"Menuisière, cheffe d’entreprise": {
+"ln": "Kabinda, mokambi ya kompanyi",
+"sw": "Seremala, mkuu wa kampuni",
+"kg": "Kabinda, mfumu ya kompani",
+"lu": "Kabinda, mfumu wa kompanyi"
+},
+"Responsable des marchés publics": {
+"ln": "Mokambi ya mombongo ya Leta",
+"sw": "Mkuu wa zabuni za umma",
+"kg": "Mfumu ya bamarché ya Leta",
+"lu": "Mulombodi wa marchés publics"
+},
+"Jeune technicien": {
+"ln": "Elenge teknisien",
+"sw": "Fundi kijana",
+"kg": "Leke teknisien",
+"lu": "Nsonga teknisien"
+},
+"Chef d’une grande entreprise": {
+"ln": "Mokambi ya kompanyi monene",
+"sw": "Mkuu wa kampuni kubwa",
+"kg": "Mfumu ya kompani ya nene",
+"lu": "Mfumu wa kompanyi munene"
+},
+"CE QU’IL FAUT RETENIR": {
+"ln": "OYO ESENGELI KOKANGA NA MOTO",
+"sw": "YA KUKUMBUKA",
+"kg": "YINA YA KUSIMBA",
+"lu": "BIA KULAMA MU MUTSHIMA"
+},
+"Le Contenu local|en *4 chiffres*": {
+"ln": "Contenu local|na *mituya 4*",
+"sw": "Contenu local|kwa *takwimu 4*",
+"kg": "Contenu local|na *ntalu 4*",
+"lu": "Contenu local|mu *nomba 4*"
+},
+"des marchés publics aux|entreprises congolaises": {
+"ln": "ya mombongo ya Leta mpo|na bakompanyi ya Kongo",
+"sw": "ya zabuni za umma kwa|makampuni ya Kikongomani",
+"kg": "ya bamarché ya Leta sambu|na bakompani ya Kongo",
+"lu": "ya marchés publics bua|bakompanyi ba Kongo"
+},
+"des emplois qualifiés|aux Congolais, en 3 ans": {
+"ln": "ya misala ya mayele mpo na|bana Kongo, na mibu 3",
+"sw": "ya kazi za ujuzi kwa|Wakongomani, miaka 3",
+"kg": "ya bisalu ya mayele sambu na|bana ya Kongo, bamvula 3",
+"lu": "ya midimu ya meji bua|bena Kongo, bidimu 3"
+},
+"3 ans": {
+"ln": "mibu 3",
+"sw": "miaka 3",
+"kg": "bamvula 3",
+"lu": "bidimu 3"
+},
+"un plan de Contenu local|dans chaque entreprise": {
+"ln": "mwango ya Contenu local|na kompanyi nyonso",
+"sw": "mpango wa Contenu local|kwa kila kampuni",
+"kg": "mwango ya Contenu local|na konso kompani",
+"lu": "ndongoluelu wa Contenu|local mu kompanyi yonso"
+},
+"du capital aux|travailleurs congolais": {
+"ln": "ya mbongo mpo na|basali ya Kongo",
+"sw": "ya mtaji kwa wafanyakazi|Wakongomani",
+"kg": "ya mbongo sambu na|bansadi ya Kongo",
+"lu": "ya makuta bua bena|mudimu ba Kongo"
+},
+"SUIS-JE CONCERNÉE ?": {
+"ln": "ETALI NGAI?",
+"sw": "INANIHUSU?",
+"kg": "YO KE TALA MONO?",
+"lu": "BIDI BINTANGILA?"
+},
+"La loi pose *4 conditions*, toutes obligatoires :": {
+"ln": "Mobeko esengi *makambo 4*, nyonso esengeli:",
+"sw": "Sheria inaweka *masharti 4*, yote ni ya lazima:",
+"kg": "Nsiku ke lomba *mambu 4*, yonso ya mfunu:",
+"lu": "Mukenji udi ulomba *malu 4*, onso adi akengela:"
+},
+"*51 %* du capital au moins|détenu par des Congolais": {
+"ln": "Ata *51 %* ya mbongo na|maboko ya bana Kongo",
+"sw": "Angalau *51 %* ya mtaji|mikononi mwa Wakongomani",
+"kg": "Ata *51 %* ya mbongo na|maboko ya bana ya Kongo",
+"lu": "*51 %* wa makuta mu|bianza bia bena Kongo"
+},
+"Une direction composée|en majorité de Congolais": {
+"ln": "Bakambi mingi|bana Kongo",
+"sw": "Uongozi wenye|Wakongomani wengi",
+"kg": "Bantwadisi mingi|bana ya Kongo",
+"lu": "Bamfumu ba bungi|bena Kongo"
+},
+"Un personnel|essentiellement congolais": {
+"ln": "Basali mingi|bana Kongo",
+"sw": "Wafanyakazi hasa|ni Wakongomani",
+"kg": "Bansadi mingi|bana ya Kongo",
+"lu": "Bena mudimu ba|bungi bena Kongo"
+},
+"MARCHÉS PUBLICS": {
+"ln": "MOMBONGO YA LETA",
+"sw": "ZABUNI ZA UMMA",
+"kg": "BAMARCHÉ YA LETA",
+"lu": "MARCHÉS PUBLICS"
+},
+"Une part réservée aux|*entreprises congolaises*": {
+"ln": "Eteni ebombami mpo na|*bakompanyi ya Kongo*",
+"sw": "Sehemu maalum kwa|*makampuni ya Kikongomani*",
+"kg": "Kitini ya kubumba sambu na|*bakompani ya Kongo*",
+"lu": "Tshitupa tshilamina|*bakompanyi ba Kongo*"
+},
+"Part minimale des marchés, en|montant *et* en nombre": {
+"ln": "Eteni ya moke ya mombongo, na|motuya *mpe* na motango",
+"sw": "Kiwango cha chini cha zabuni, kwa|thamani *na* kwa idadi",
+"kg": "Kitini ya fioti ya bamarché, na|mbongo *mpi* na ntalu",
+"lu": "Tshitupa tshikese, mu mushinga|*ne* mu bungi"
+},
+"Grands projets : *divisés en|lots*, pour que les PME|puissent participer": {
+"ln": "Misala minene: *ekabolami*|mpo ete ba PME|bazwa mpe esika",
+"sw": "Miradi mikubwa: *inagawanywa*|ili PME ziweze|kushiriki",
+"kg": "Bisalu ya nene: *me kabulwa*|sambu ba PME|kukota mpi",
+"lu": "Midimu minene: *mikosolola*|bua ba PME|babuele pabu"
+},
+"EMPLOI": {
+"ln": "MOSALA",
+"sw": "AJIRA",
+"kg": "KISALU",
+"lu": "MUDIMU"
+},
+"réservés aux Congolais, en priorité|aux habitants de la communauté": {
+"ln": "kaka mpo na bana Kongo, liboso|bato ya esika yango",
+"sw": "kwa Wakongomani pekee, kwanza|wakazi wa eneo husika",
+"kg": "kaka sambu na bana ya Kongo, ntete|bantu ya kisika yina",
+"lu": "anu bua bena Kongo, kumpala|bena muaba au"
+},
+"Emplois qualifiés et direction": {
+"ln": "Misala ya mayele mpe bokambi",
+"sw": "Kazi za ujuzi na uongozi",
+"kg": "Bisalu ya mayele mpi lutwadisu",
+"lu": "Midimu ya meji ne bulombodi"
+},
+"au moins occupés par des Congolais,|dans un délai de *3 ans*": {
+"ln": "to koleka, na maboko ya bana Kongo,|na *mibu 3*",
+"sw": "au zaidi zishikwe na Wakongomani,|katika *miaka 3*",
+"kg": "to kuluta, na maboko ya bana ya Kongo,|na *bamvula 3*",
+"lu": "anyi kupita, mu bianza bia bena Kongo,|mu *bidimu 3*"
+},
+"ACHATS ET FOURNITURES": {
+"ln": "BOSOMBI",
+"sw": "UNUNUZI",
+"kg": "KUSUMBA",
+"lu": "DISUMBA"
+},
+"Achetons *congolais*": {
+"ln": "Tosomba *ya Kongo*",
+"sw": "Tununue *vya Kongo*",
+"kg": "Beto sumba *ya Kongo*",
+"lu": "Tusumbayi *bia Kongo*"
+},
+"Je cherche d’abord|un produit *fabriqué ou*|*transformé en RDC*": {
+"ln": "Naluka liboso|eloko *esalemi to*|*ebongolami na RDC*",
+"sw": "Natafuta kwanza|bidhaa *iliyotengenezwa*|*DRC*",
+"kg": "Mu ke sosa ntete|kima *me salama to*|*me sobama na RDC*",
+"lu": "Ndi ndianjila kukeba|tshintu *tshienza*|*mu RDC*"
+},
+"Introuvable ici ?|Je dois le *prouver*": {
+"ln": "Ezali awa te?|Nasengeli *kolakisa*",
+"sw": "Haipatikani hapa?|Lazima *nithibitishe*",
+"kg": "Yo kele awa ve?|Mu fwete *songa yo*",
+"lu": "Katshiyi muaba eu?|Ndi ne bua *kutshileja*"
+},
+"Pour importer, j’obtiens|une *dérogation*": {
+"ln": "Mpo na kokotisa,|nazwa *ndingisa*",
+"sw": "Ili kuagiza nje,|napata *ruhusa*",
+"kg": "Sambu na kukotisa,|mu baka *nswa*",
+"lu": "Bua kubueja,|ndi ngangata *dianyisha*"
+},
+"ENTREPRISES": {
+"ln": "BAKOMPANYI",
+"sw": "MAKAMPUNI",
+"kg": "BAKOMPANI",
+"lu": "BAKOMPANYI"
+},
+"Mon plan de Contenu local|sur *3 ans*": {
+"ln": "Mwango na ngai ya Contenu|local ya *mibu 3*",
+"sw": "Mpango wangu wa Contenu|local wa *miaka 3*",
+"kg": "Mwango na mono ya Contenu|local ya *bamvula 3*",
+"lu": "Ndongoluelu wanyi wa Contenu|local wa *bidimu 3*"
+},
+"pour chaque année": {
+"ln": "mpo na mobu nyonso",
+"sw": "kwa kila mwaka",
+"kg": "sambu na konso mvula",
+"lu": "bua tshidimu tshionso"
+},
+"chiffrés, vérifiables": {
+"ln": "na mituya, oyo ekoki kotalama",
+"sw": "vyenye namba, vinavyothibitika",
+"kg": "ti ntalu, yina bo lenda tala",
+"lu": "ne nomba, bidi mua kukontololibua"
+},
+"Je dépose": {
+"ln": "Natindi",
+"sw": "Nawasilisha",
+"kg": "Mu ke tinda",
+"lu": "Ndi ntuma"
+},
+"avant fin juin": {
+"ln": "liboso ya nsuka ya juin",
+"sw": "kabla ya mwisho wa Juni",
+"kg": "na ntwala ya nsuka ya juin",
+"lu": "kumpala kua ndekelu wa juin"
+},
+"L’Autorité étudie": {
+"ln": "Bakonzi batali",
+"sw": "Mamlaka inachunguza",
+"kg": "Bamfumu ke tala",
+"lu": "Bakokeshi bakonkonona"
+},
+"45 jours ouvrables": {
+"ln": "mikolo 45 ya mosala",
+"sw": "siku 45 za kazi",
+"kg": "bilumbu 45 ya kisalu",
+"lu": "matuku 45 a mudimu"
+},
+"J’applique": {
+"ln": "Nasaleli",
+"sw": "Natekeleza",
+"kg": "Mu ke sadila",
+"lu": "Ndi ntumikila"
+},
+"et je rends compte|chaque année": {
+"ln": "mpe napesi rapport|mobu na mobu",
+"sw": "na kutoa ripoti|kila mwaka",
+"kg": "mpi mu ke pesa rapport|konso mvula",
+"lu": "ne mfila luapolo|tshidimu tshionso"
+},
+"CAPITAL DES ENTREPRISES": {
+"ln": "MBONGO YA BAKOMPANYI",
+"sw": "MTAJI WA MAKAMPUNI",
+"kg": "MBONGO YA BAKOMPANI",
+"lu": "MAKUTA A BAKOMPANYI"
+},
+"Part minimale des Congolais, par secteur": {
+"ln": "Eteni ya moke ya bana Kongo, na mosala",
+"sw": "Kiwango cha chini cha Wakongomani, kwa sekta",
+"kg": "Kitini ya fioti ya bana ya Kongo, na kisalu",
+"lu": "Tshitupa tshikese tshia bena Kongo, ku mudimu"
+},
+"Industrie, BTP, santé, transport aérien": {
+"ln": "Izini, botongi, kolongono, mpepo",
+"sw": "Viwanda, ujenzi, afya, usafiri wa anga",
+"kg": "Izini, kutunga, mavimpi, avion",
+"lu": "Izini, dibaka, makanda, ndeke"
+},
+"Agroalimentaire, commerce, transport terrestre": {
+"ln": "Bilei, mombongo, mituka",
+"sw": "Vyakula, biashara, usafiri wa ardhini",
+"kg": "Madia, mumbongo, bakaminyo",
+"lu": "Biakudia, mushinga, mashinyi"
+},
+"Énergie, eau, tourisme, matériaux": {
+"ln": "Mwinda, mai, botamboli, biloko ya kotonga",
+"sw": "Nishati, maji, utalii, vifaa vya ujenzi",
+"kg": "Mwinda, masa, kutambula, bima ya kutunga",
+"lu": "Mwinya, mayi, luendu, bintu bia kuibaka"
+},
+"Exploitation agricole, artisanat": {
+"ln": "Bilanga, misala ya maboko",
+"sw": "Kilimo, ufundi",
+"kg": "Bilanga, bisalu ya maboko",
+"lu": "Budimi, midimu ya bianza"
+},
+"Forêt, pêche, élevage, médias": {
+"ln": "Zamba, mbisi, bibwele, bapanzi-sango",
+"sw": "Misitu, uvuvi, ufugaji, habari",
+"kg": "Mfinda, mbisi, bitwisi, nsangu",
+"lu": "Mitshi, mishipa, nyama, ngumu"
+},
+"du capital pour les|travailleurs congolais|de l’entreprise": {
+"ln": "ya mbongo mpo na|basali ya Kongo|ya kompanyi",
+"sw": "ya mtaji kwa|wafanyakazi|Wakongomani",
+"kg": "ya mbongo sambu na|bansadi ya Kongo|ya kompani",
+"lu": "wa makuta bua bena|mudimu ba Kongo|ba kompanyi"
+},
+"CONTRÔLE ET SANCTIONS": {
+"ln": "BOTALI MPE BITUMBU",
+"sw": "UDHIBITI NA ADHABU",
+"kg": "KUTALA MPI BITUMBU",
+"lu": "DIKONTOLOLA NE MANYOKA"
+},
+"Je respecte la loi,|je *protège* mon entreprise": {
+"ln": "Natosi mobeko,|*nabateli* kompanyi na ngai",
+"sw": "Naheshimu sheria,|*nalinda* kampuni yangu",
+"kg": "Mu ke lemfuka na nsiku,|*mu ke tanina* kompani",
+"lu": "Ndi ntumikila mukenji,|*ndama* kompanyi wanyi"
+},
+"L’Autorité écrit à l’entreprise|et demande de corriger": {
+"ln": "Bakonzi bakomeli kompanyi|mpe basengi kobongisa",
+"sw": "Mamlaka inaiandikia kampuni|na kudai marekebisho",
+"kg": "Bamfumu ke sonikila kompani|mpi ke lomba kubongisa",
+"lu": "Bakokeshi bafundila kompanyi|ne balomba bua kulongolola"
+},
+"jusqu’à *2 milliards* de francs|congolais": {
+"ln": "kino *miliare 2* ya falanga|ya Kongo",
+"sw": "hadi *bilioni 2* za faranga|za Kongo",
+"kg": "tii *bamiliare 2* ya|bafalanga ya Kongo",
+"lu": "too ne ku *miliyare 2* ya|falanga wa Kongo"
+},
+"Responsables publics": {
+"ln": "Bakambi ya Leta",
+"sw": "Viongozi wa umma",
+"kg": "Bamfumu ya Leta",
+"lu": "Bakokeshi ba Mbulamatadi"
+},
+"Ne pas respecter le quota de 51 % expose à|un avertissement, une suspension, voire|une révocation.": {
+"ln": "Soki batosi 51 % te: likebisi,|kotelemisama na mosala, to mpe|kolongolama na mosala.",
+"sw": "Kutoheshimu 51 % kunaweza kuleta|onyo, kusimamishwa kazi, au hata|kufukuzwa kazi.",
+"kg": "Kana bo me zitisa 51 % ve: lukebisu,|kutelama na kisalu, to mpi|kukatuka na kisalu.",
+"lu": "Bobo kabayi batumikile 51 %: didimuija,|diimanyika ku mudimu, anyi mene|diumbushibua ku mudimu."
+}
+}
