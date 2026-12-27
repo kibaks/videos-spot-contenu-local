@@ -46,6 +46,8 @@ Dossier `livrables/pedagogie/`, réalisé à partir du document « Contenu local
 |---|---|
 | Film d'environ 2 minutes | `videos/film_pedagogique_16x9.mp4` et `_9x16.mp4` |
 | 5 capsules téléphone (9:16) | `videos/capsule_entreprise`, `_marches`, `_emploi`, `_achats`, `_plan` |
+| Film et 5 capsules, tablette (4:3) | `videos/*_tablette_4x3.mp4` |
+| 5 capsules, ordinateur (16:9) | `videos/capsule_*_ordinateur_16x9.mp4` |
 | Copies légères pour WhatsApp | fichiers `_whatsapp.mp4` |
 | 8 affiches A2 (PDF d'impression + JPG) | `affiches/` |
 | Présentation PowerPoint (22 diapositives, notes pour l'orateur, quiz) | `Contenu_local_presentation_pedagogique.pptx` |

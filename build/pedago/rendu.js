@@ -1,6 +1,6 @@
-// node rendu.js <montage> <16x9|9x16> <sortie.mp4 | images dossier t1 t2 … | reperes sortie.json>   (serveur web à la racine, port 8765)
+// node rendu.js <montage> <16x9|9x16|4x3> <sortie.mp4 | images dossier t1 t2 … | reperes sortie.json>   (serveur web à la racine, port 8765)
 const { chromium } = require('playwright'), { spawn } = require('child_process'), fs = require('fs');
-const [, , cut, fmt, out, ...a] = process.argv, FPS = 25, [W, H] = fmt === '9x16' ? [1080, 1920] : [1920, 1080];
+const [, , cut, fmt, out, ...a] = process.argv, FPS = 25, [W, H] = { '9x16': [1080, 1920], '4x3': [1440, 1080] }[fmt] || [1920, 1080];
 (async () => {
   const b = await chromium.launch(), p = await b.newPage({ viewport: { width: W, height: H } }); p.on('pageerror', e => console.error('ERREUR', e.message));
   await p.goto(`http://localhost:8765/build/pedago/film.html?cut=${cut}&fmt=${fmt}${process.env.LG ? '&lang=' + process.env.LG : ''}`); await p.waitForFunction('window.READY', null, { timeout: 30000 });
