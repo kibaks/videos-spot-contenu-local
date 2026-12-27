@@ -16,6 +16,7 @@ livrables/videos*/*
 !livrables/videos_histoire/*.mp4
 !livrables/videos_explicatifs/*.mp4
 !livrables/videos_telephone/*.mp4
+!livrables/pedagogie/videos/*.mp4
 livrables/langues/*/videos/*
 !livrables/langues/Lingala/videos/*.mp4
 # Secrets

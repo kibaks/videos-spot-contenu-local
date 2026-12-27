@@ -1,0 +1,83 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Affiches pédagogiques Contenu local — ARMP</title>
+<!-- ?p=<id> : affiche A2 (420 × 594 mm). En-tête et pied : charte ARMP, repris de ../visuels/visuels.html. Corps : 1000 × 978 unités SVG. -->
+<style>
+@font-face{font-family:Poppins;font-weight:400;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-400-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:700;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-700-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:800;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2)}
+@font-face{font-family:Cinzel;font-weight:700;src:url(../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2)}
+@font-face{font-family:Cinzel;font-weight:900;src:url(../node_modules/@fontsource/cinzel/files/cinzel-latin-900-normal.woff2)}
+@font-face{font-family:RC;font-weight:100 900;src:url(../../assets/fonts/RobotoCondensed-latin.woff2)}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+#sheet{position:relative;width:1000px;height:1414px;overflow:hidden;font-family:Poppins;color:#0f2c5c;background:linear-gradient(165deg,#f1f6fd,#d8e4f5)}
+.a{position:absolute}.kick{font-family:Cinzel;font-weight:700;text-transform:uppercase;color:#b37e10;letter-spacing:.03em;line-height:1.3;white-space:nowrap}
+.circ{position:absolute;border-radius:50%;overflow:hidden;background:#1d4d93}.circ img{position:absolute;max-width:none}
+.nm b,.nm span{display:block;line-height:1.25}
+.lg{display:flex;align-items:center;gap:7px;height:58px}.seal{position:relative;width:58px;height:58px;flex:none}.seal img{position:absolute;inset:0;width:100%;height:100%}
+.tri{display:flex;flex-direction:column;width:2.4px;height:53px}.tri i{flex:1}.gtx{font-family:RC;font-weight:600;font-size:11px;line-height:1.18;color:#1d1d1b;white-space:nowrap}
+svg{display:block}
+</style></head><body><div id="sheet"></div>
+<script src="persos.js"></script><script src="kit.js"></script><script src="figures.js"></script>
+<script>
+const O='../../assets/officiel/', {txt,haut,ic,pastille,carte,coche,at,D,conteneur,bonhomme,quota,SECTEURS,larg}=KIT, {perso,CAST,POSES,C}=PERSO, {B,N,G,G3,R}=C;
+const circ=(im,x,y,d,k,dx,dy,bd)=>`<div class="circ" style="left:${x}px;top:${y}px;width:${d}px;height:${d}px;box-shadow:0 0 0 ${bd}px ${G},0 ${d*.06}px ${d*.12}px ${bd}px rgba(8,20,48,.38)"><img src="${O}${im}" style="width:${k*100}%;left:${dx*100}%;top:${dy*100}%"></div>`;
+const entete=()=>`<img class="a" src="${O}armp_officiel_primature.svg" style="left:60px;top:46px;width:330px">
+ <div class="a kick" style="left:520px;top:42px;font-size:13px">Sous la vision du Président<br>de la République, Chef de l’État</div>${circ('president.jpg',526,96,112,2.6,-.86,-.24,4)}${circ('premiere_ministre.jpg',658,130,78,1.75,-.38,-.1,3.4)}
+ <div class="a nm" style="left:758px;top:104px;font-size:12.4px"><b>Félix-Antoine<br>TSHISEKEDI TSHILOMBO</b><span>Président de la République</span></div><div class="a nm" style="left:758px;top:164px;font-size:11.4px"><b>Judith SUMINWA TULUKA</b><span>Première Ministre</span></div>`;
+const pied=ref=>`<div class="a" style="left:60px;top:1278px;font-size:18px;white-space:nowrap">Loi n° 26/018 du 30 juin 2026${ref?', '+ref:''} · <b style="color:${R}">Dès le 30 décembre 2026</b></div>
+ <div class="a" style="left:60px;top:1326px;display:flex;gap:36px"><div class="lg"><div class="seal"><img src="${O}gouvernement_anneau.svg"><img src="${O}gouvernement_armoiries.svg"></div><div class="tri"><i style="background:#009fe2"></i><i style="background:#ffed00"></i><i style="background:#e30613"></i></div><div class="gtx">MINISTÈRE DE L’ENTREPRENEURIAT<br>ET DÉVELOPPEMENT DES PETITES ET<br>MOYENNES ENTREPRISES</div></div><img src="${O}arsp.svg" style="height:58px"></div>
+ <div class="a" style="right:60px;top:1318px;text-align:right;font-size:14.2px;line-height:1.42;white-space:nowrap"><b style="font-size:21px;color:${B}">armp-rdc.cd</b><br>armpdg@armp-rdc.cd · <b>+243 891 350 000</b><br>Immeuble Crown Tower, 4<sup style="font-size:.6em">e</sup> niveau, Kinshasa-Gombe</div>`;
+// corps : fond bleu (sombre) ou clair ; sol ; le décor est posé derrière le personnage
+const X0=60, corps=(g,o={})=>`<svg class="a" style="left:0;top:252px" width="1000" height="1006" viewBox="0 0 1000 1006"><defs><radialGradient id="bl" cx=".35" cy=".2" r="1.1"><stop offset="0" stop-color="#2a63b5"/><stop offset=".5" stop-color="${B}"/><stop offset="1" stop-color="${N}"/></radialGradient><linearGradient id="ck" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe0f7"/><stop offset="1" stop-color="#eaf2fc"/></linearGradient></defs>
+ <rect width="1000" height="1006" fill="url(#bl)"/>${g}</svg>`;
+const tete=(ki,ti,o={})=>txt(X0,46,21,ki.toUpperCase(),{w:700,fam:'Cinzel',c:G,ls:1.6})+txt(X0,82,o.sz||66,ti,{w:800,c:'#fff',hl:G,lh:1.1,max:o.max??880});
+// fenêtre illustrée : panneau clair arrondi, sol, décor et personnages (qui peuvent dépasser en haut)
+let ci=0; const scene=(x,y,w,h,decor,ds,dx,per,o={})=>{const id='sc'+ci++; return `<clipPath id="${id}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="30"/></clipPath><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="30" fill="url(#ck)"/><g clip-path="url(#${id})"><g opacity="${o.op||.9}">${at(x+w/2+dx,y+h-(o.sol||64),ds,D[decor]())}</g><rect x="${x}" y="${y+h-(o.sol||64)}" width="${w}" height="${o.sol||64}" fill="#b4c8e6"/></g>${o.avant||''}<clipPath id="${id}p"><rect x="-200" y="-200" width="1400" height="${200+y+h}"/><rect x="${x}" y="0" width="${w}" height="${y+h}" rx="30"/></clipPath><g clip-path="url(#${id}p)">${per}</g>${o.apres||''}`};
+const nom=(x,y,k)=>{const c=CAST[k],w=Math.max(larg(c.nom,24,700),larg(c.role,15.5,400))+44; return carte(x-w/2,y,w,64,{r:18,s:5})+txt(x,y+11,24,c.nom,{w:700,a:'c',c:B})+txt(x,y+39,15.5,c.role,{a:'c'})};
+const A={
+essentiel:{ref:'',f(){
+  const ch=[['51 %','des marchés publics aux|entreprises congolaises'],['80 %','des emplois qualifiés|aux Congolais, en 3 ans'],['3 ans','un plan de Contenu local|dans chaque entreprise'],['5 %','du capital aux|travailleurs congolais']];
+  return corps(tete('Ce qu’il faut retenir','Le Contenu local|en *4 chiffres*',{sz:74})
+   +ch.map((c,i)=>{const x=60+(i%2)*448,y=290+(i>>1)*142; return carte(x,y,432,124,{s:7})+txt(x+24,y+36,50,c[0],{w:800,c:i%2?B:R})+txt(x+188,y+39,17,c[1],{w:600,lh:1.35})}).join('')
+   +`<rect y="884" width="1000" height="122" fill="#0b2450"/><g opacity=".22">${at(500,884,.56,D.ville())}</g>`
+   +[['kavira_pose',204,432],['kisembo_pose',596,420],['kasongo_pose',786,434],['luzolo_doigt',104,376],['lokwa_pouce',882,372],['mputu_pouce',304,384],['bahati_tablette',692,384],['kalala_montre',490,408]].map(p=>FIG.fixe(p[0],p[1],1010,p[2])).join('')) }},
+entreprise:{ref:'art. 3',f(){ const it=[['siege','Un siège social en RDC'],['camembert','*51 %* du capital au moins|détenu par des Congolais'],['direction','Une direction composée|en majorité de Congolais'],['gens','Un personnel|essentiellement congolais']];
+  return corps(tete('Suis-je concernée ?','Mon entreprise est-elle|*congolaise* ?',{sz:70})
+   +scene(60,276,372,670,'atelier',1,170,FIG.fixe('mputu_pouce',240,946,612),{sol:40,apres:nom(246,864,'mputu')})
+   +txt(470,284,27,'La loi pose *4 conditions*, toutes obligatoires :',{w:600,c:'#fff',hl:G,max:470})
+   +it.map((c,i)=>{const y=372+i*146; return carte(470,y,470,128,{s:7})+pastille(c[0],536,y+64,41,[B,R,B,B][i])+txt(594,y+(c[1].includes('|')?39:52),19.6,c[1],{w:600,lh:1.28})+coche(886,y+48,32)}).join('')) }},
+marches:{ref:'art. 14 et 38',f(){ return corps(tete('Marchés publics','Une part réservée aux|*entreprises congolaises*',{sz:63,max:0})
+   +scene(60,276,400,670,'bureau',.98,120,FIG.fixe('luzolo_doigt',244,946,640),{sol:40,apres:nom(258,864,'luzolo')})
+   +carte(496,276,444,480)+txt(718,302,23,'Part minimale des marchés, en|montant *et* en nombre',{w:600,a:'c',lh:1.3})+quota(520,374,396,300)
+   +carte(496,780,444,166,{f:'#153a74'})+pastille('boite',560,863,40,G,N)+txt(622,818,23,'Grands projets : *divisés en|lots*, pour que les PME|puissent participer',{w:600,c:'#fff',hl:G,lh:1.32})) }},
+emploi:{ref:'art. 15',f(){ return corps(tete('Emploi','Les Congolais|*d’abord*',{sz:78})
+   +scene(60,284,400,662,'chantier',.95,60,FIG.fixe('lokwa_pouce',262,946,640),{sol:40,apres:nom(258,864,'lokwa')})
+   +carte(496,284,444,250)+txt(526,310,21,'Emplois non qualifiés',{w:600})+txt(526,344,96,'100 %',{w:800,c:R})+txt(526,452,21,'réservés aux Congolais, en priorité|aux habitants de la communauté',{lh:1.35})
+   +carte(496,558,444,388)+txt(526,584,21,'Emplois qualifiés et direction',{w:600})+txt(526,618,96,'80 %',{w:800,c:B})+txt(526,726,21,'au moins occupés par des Congolais,|dans un délai de *3 ans*',{lh:1.35})+Array.from({length:10},(_,i)=>bonhomme(546+i*38.5,890,.62,i<8?B:'#c3d2eb')).join('')) }},
+achats:{ref:'art. 13',f(){ const et=[['loupe','Je cherche d’abord|un produit *fabriqué ou*|*transformé en RDC*'],['alerte','Introuvable ici ?|Je dois le *prouver*'],['tampon','Pour importer, j’obtiens|une *dérogation*']];
+  return corps(tete('Achats et fournitures','Achetons *congolais*',{sz:78})
+   +scene(60,196,880,470,'marche',.72,150,FIG.fixe('mputu_panier',236,666,470),{sol:30})
+   +et.map((c,i)=>{const x=60+i*300; return carte(x,692,280,254)+pastille(c[0],x+52,692+54,33,[B,G3,R][i],i===1?N:'#fff')+txt(x+246,716,58,String(i+1),{w:800,a:'r',c:'#d3e0f4'})+txt(x+24,804,20.5,c[1],{w:600,lh:1.38})}).join('')) }},
+plan:{ref:'art. 8 à 12',f(){ const it=[['cible','Des cibles','pour chaque année'],['barres','Des indicateurs','chiffrés, vérifiables'],['cal','Un calendrier','avec des échéances'],['monnaie','Un budget','réservé au plan']];
+  return corps(tete('Entreprises','Mon plan de Contenu local|sur *3 ans*',{sz:62})
+   +scene(60,264,372,470,'bureau',.98,120,FIG.fixe('bahati_tablette',246,734,452),{sol:10})
+   +it.map((c,i)=>{const y=264+i*120; return carte(464,y,476,106,{s:6})+pastille(c[0],524,y+53,36,B)+txt(582,y+24,25,c[1],{w:700})+txt(582,y+57,20,c[2])}).join('')
+   +carte(60,764,880,182,{f:'#153a74'})+`<path d="M190 822H810" stroke="${G}" stroke-width="5" stroke-dasharray="3 13" stroke-linecap="round"/>`
+   +[['Je dépose','avant fin juin'],['L’Autorité étudie','45 jours ouvrables'],['J’applique','et je rends compte|chaque année']].map((c,i)=>{const x=190+i*310; return `<circle cx="${x}" cy="822" r="27" fill="${G}"/>`+txt(x,806,31,String(i+1),{w:800,a:'c'})+txt(x,862,22,c[0],{w:700,a:'c',c:'#fff'})+txt(x,892,17.5,c[1],{a:'c',c:'#dbe7fa',lh:1.25})}).join('')) }},
+capital:{ref:'art. 22 à 24',f(){ return corps(tete('Capital des entreprises','Le capital s’ouvre|aux *Congolais*',{sz:70})
+   +carte(60,264,560,682)+txt(92,290,23,'Part minimale des Congolais, par secteur',{w:700})
+   +SECTEURS.map((s,i)=>{const y=346+i*84,w=370*s[1]/100; return txt(92,y,17.5,s[0],{w:400})+`<rect x="92" y="${y+27}" width="370" height="26" rx="8" fill="#dfe9f7"/><rect x="92" y="${y+27}" width="${w}" height="26" rx="8" fill="${s[1]>=51?R:B}"/>`+txt(482,y+27,27,s[1]+' %',{w:800,c:s[1]>=51?R:B})}).join('')
+   +scene(650,264,290,420,'bureau',.8,120,FIG.fixe('lokwa_salut',812,684,400),{sol:10})
+   +carte(650,710,290,236,{f:'#153a74'})+txt(795,726,84,'5 %',{w:800,a:'c',c:G})+txt(795,828,21,'du capital pour les|travailleurs congolais|de l’entreprise',{w:600,a:'c',c:'#fff',lh:1.35})) }},
+sanctions:{ref:'art. 31 et 35',f(){ const st=[['courrier','Mise en demeure','L’Autorité écrit à l’entreprise|et demande de corriger',B,'#fff'],['sablier','15 jours ouvrables','pour se mettre en règle',G3,N],['marteau','Sanctions','jusqu’à *2 milliards* de francs|congolais',R,'#fff']];
+  return corps(tete('Contrôle et sanctions','Je respecte la loi,|je *protège* mon entreprise',{sz:63})
+   +scene(60,276,372,670,'bureau',.98,120,FIG.fixe('kalala_doigt',236,946,640),{sol:40,apres:nom(246,864,'kalala')})
+   +`<path d="M530 350V800" stroke="${G}" stroke-width="5" stroke-dasharray="3 13" stroke-linecap="round"/>`
+   +st.map((c,i)=>{const y=276+i*168; return carte(470,y,470,148,{s:7})+pastille(c[0],530,y+74,40,c[3],c[4])+txt(592,y+30,27,c[1],{w:800})+txt(592,y+68,19.5,c[2],{lh:1.35})}).join('')
+   +carte(470,780,470,166,{f:'#153a74'})+txt(498,804,22,'Responsables publics',{w:700,c:G})+txt(498,838,18.5,'Ne pas respecter le quota de 51 % expose à|un avertissement, une suspension, voire|une révocation.',{c:'#fff',lh:1.4})) }}
+};
+window.IDS=Object.keys(A); const p=new URLSearchParams(location.search).get('p');
+(async()=>{ await Promise.all(['400 20px Poppins','600 20px Poppins','700 20px Poppins','800 20px Poppins','700 20px Cinzel','900 20px Cinzel','600 20px RC'].map(x=>document.fonts.load(x,'Aé1')));
+ if(A[p]) sheet.innerHTML=entete()+A[p].f()+pied(A[p].ref);
+ await Promise.all([...document.images].map(i=>i.decode().catch(()=>{}))); window.READY=true; })();
+</script></body></html>

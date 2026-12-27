@@ -38,6 +38,24 @@ Régénération : serveur `python3 -m http.server 8765` à la racine, puis dans 
 
 Sous-titres : `livrables/sous-titres/histoire_mputu_fr.srt` et `explicatif_<durée>_fr.srt`. Les autres fichiers de ce dossier (`main90_fr…`, `tv30_fr…`, `caps15_fr…`) correspondent à d'anciennes voix remplacées et portent l'ancienne date : ne pas les utiliser. Les noms propres (Mputu, Tshisekedi Tshilombo, ARMP « larèmpé », ARSP) sont contrôlés phrase par phrase par transcription automatique.
 
+## Série pédagogique avec personnages
+
+Dossier `livrables/pedagogie/`, réalisé à partir du document « Contenu local en RDC : ce qu'il faut retenir ».
+
+| Support | Fichiers |
+|---|---|
+| Film d'environ 2 minutes | `videos/film_pedagogique_16x9.mp4` et `_9x16.mp4` |
+| 5 capsules téléphone (9:16) | `videos/capsule_entreprise`, `_marches`, `_emploi`, `_achats`, `_plan` |
+| Copies légères pour WhatsApp | fichiers `_whatsapp.mp4` |
+| 8 affiches A2 (PDF d'impression + JPG) | `affiches/` |
+| Présentation PowerPoint (22 diapositives, notes pour l'orateur, quiz) | `Contenu_local_presentation_pedagogique.pptx` |
+
+Les personnages sont **fictifs** ; leurs images sont des illustrations créées par intelligence artificielle. Les noms sont choisis dans plusieurs contrées et langues du pays : Kalala (Tshiluba, guide), Mputu (Bandundu, menuisière), Luzolo (Kikongo, marchés publics), Lokwa (Équateur, technicien), Bahati (Swahili, dirigeant), Kavira (Nord-Kivu, cultivatrice), Kasongo (Katanga et Maniema, transporteur), Kisembo (Ituri, laborantine).
+
+Les chiffres et les articles viennent du document fourni ; ils sont à valider par le service juridique de l'ARMP. Plusieurs décrets d'application restent à publier.
+
+Sources dans `build/pedago/` (serveur web à la racine du dépôt, port 8765) : `film.html` + `rendu.js` (vidéos), `voix_film.py` (montage sur la voix, mixage), `affiches.html` + `affiches.js` (affiches), `ppt_images.js` + `ppt.js` (présentation), `figures.js` (jeu des personnages). Images dans `assets/pedago/`. Les prises de voix ne sont pas versionnées.
+
 ## Contenu du dépôt
 
 | Dossier | Contenu |
