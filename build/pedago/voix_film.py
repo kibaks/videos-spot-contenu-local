@@ -1,6 +1,7 @@
 # Film pédagogique : montage calé sur la voix, minutage des mots, amplitude (bouche de Kalala), musique et mixage.
 #   PED=<dossier de travail : textes.json, voix/*.wav> python3 voix_film.py mots     → mots.json (transcription, contrôle du texte)
 #   PED=… python3 voix_film.py montage                                               → film.json
+#   PED=… ALIGNEUR=<modèle mms-300m-1130-forced-aligner> python voix_film.py lettres   → levres_temps.json (lèvres de Kalala)
 #   PED=… python3 voix_film.py mix                                                   → <PED>/mix_<montage>.wav
 # Les prises de voix (titulaire d'accord) ne sont jamais versionnées.
 import json, os, re, subprocess, sys, unicodedata, numpy as np, soundfile as sf
@@ -55,6 +56,17 @@ if sys.argv[1] == 'montage':
             t += {'fin': 2.2, 'date': .9, 'entreprise': .9}.get(s, .6)
         cuts[c] = dict(dur=round(np.ceil(t * 25) / 25, 2), scenes=scenes, items=items); print(c, cuts[c]['dur'], 's')
     json.dump(dict(cuts=cuts, env=env, mots=mots), open(OUT, 'w', encoding='utf8'), ensure_ascii=False)
+if sys.argv[1] == 'lettres':      # place chaque lettre sur le son (alignement CTC, modèle MMS multilingue) → levres_temps.json
+    import torch, torchaudio; from transformers import Wav2Vec2ForCTC
+    torch.set_num_threads(4); A = os.environ['ALIGNEUR']; m = Wav2Vec2ForCTC.from_pretrained(A).eval(); VO = json.load(open(A + '/vocab.json')); O = {}; dit = {k: s for k, _, s in T}
+    for k in TX:
+        y, _ = voix(k); x = np.interp(np.arange(0, len(y), SR / 16000), np.arange(len(y)), y).astype(np.float32); x = (x - x.mean()) / (x.std() + 1e-7); mots = norm(dit.get(k, TX[k])).split(); L = [c for w in mots for c in w]
+        with torch.inference_mode(): e = torch.log_softmax(m(torch.from_numpy(x)[None]).logits, -1)
+        ali, sc = torchaudio.functional.forced_align(e, torch.tensor([[VO[c] for c in L]], dtype=torch.int32), blank=0); sp = torchaudio.functional.merge_tokens(ali[0], sc[0].exp()); r = len(x) / 16000 / e.shape[1]; assert len(sp) == len(L), k
+        i = 0; W = []
+        for w in mots: W.append([w, [round((s.start + s.end) / 2 * r, 3) for s in sp[i:i + len(w)]]]); i += len(w)
+        O[k] = W; print(k, round(float(np.mean([s.score for s in sp])), 2), W[0], W[-1], flush=True)
+    json.dump(O, open(os.path.join(HERE, 'levres_temps.json'), 'w'), ensure_ascii=False)
 if sys.argv[1] == 'mix':
     J = json.load(open(OUT, encoding='utf8')); PO = json.load(open(f'{D}/reperes.json')) if os.path.exists(f'{D}/reperes.json') else {}
     for c in sys.argv[2:] or CUTS:

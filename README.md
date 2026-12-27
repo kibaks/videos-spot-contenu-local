@@ -54,7 +54,7 @@ Les personnages sont **fictifs** ; leurs images sont des illustrations créées 
 
 Les chiffres et les articles viennent du document fourni ; ils sont à valider par le service juridique de l'ARMP. Plusieurs décrets d'application restent à publier.
 
-Sources dans `build/pedago/` (serveur web à la racine du dépôt, port 8765) : `film.html` + `rendu.js` (vidéos), `voix_film.py` (montage sur la voix, mixage), `affiches.html` + `affiches.js` (affiches), `ppt_images.js` + `ppt.js` (présentation), `figures.js` (jeu des personnages). Images dans `assets/pedago/`. Les prises de voix ne sont pas versionnées.
+Sources dans `build/pedago/` (serveur web à la racine du dépôt, port 8765) : `film.html` + `rendu.js` (vidéos), `voix_film.py` (montage sur la voix, mixage), `affiches.html` + `affiches.js` (affiches), `ppt_images.js` + `ppt.js` (présentation), `figures.js` (jeu des personnages), `levres.js` (lèvres de Kalala calées sur la voix, à partir de `levres_temps.json` et de la planche `assets/pedago/kalala_levres.webp`, construite par `levres_planche.py`). Images dans `assets/pedago/`. Les prises de voix ne sont pas versionnées.
 
 ## Contenu du dépôt
 
