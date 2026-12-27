@@ -58,7 +58,7 @@ Sources dans `build/pedago/` (serveur web à la racine du dépôt, port 8765) : 
 
 ### La même série en langues nationales (projets à valider)
 
-Lingala, Swahili, Kikongo et Tshiluba, dans `livrables/langues/<Langue>/` : `videos_pedagogiques/` (film 16:9 et 9:16, cinq capsules), `affiches/` (huit JPG) et `Contenu_local_presentation_<code>.pptx`. Une mention rouge rappelle qu'il s'agit de versions de travail.
+Lingala, Swahili, Kikongo et Tshiluba, dans `livrables/langues/<Langue>/` : `videos_pedagogiques/` (film 16:9 et 9:16, cinq capsules, en copies légères), `affiches/` (huit JPG) et `Contenu_local_presentation_<code>.pptx`. Une mention rouge rappelle qu'il s'agit de versions de travail.
 
 Les traductions ont été écrites par intelligence artificielle et **n'ont pas été relues par des locuteurs natifs**. Le fichier `livrables/langues/Relecture_serie_pedagogique.xlsx` contient chaque phrase, avec une colonne pour l'avis et une pour la correction. Rien ne doit être diffusé ni imprimé avant cette relecture.
 
