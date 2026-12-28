@@ -16,6 +16,10 @@ recadrées en 16:9, agrandies (Real-ESRGAN) puis animées (Wan2.2, image vers vi
 - Scènes de Grâce, de l'atelier, de la radio et de la classe : images Canva IA et clips Wan2.2 (texte ou image vers vidéo).
 - Aucune personne réelle n'est représentée.
 
+## Images de produits (film « obligations »)
+
+`assets/pedago/prod_*.webp` : générées par IA dans Figma, objets fictifs, puis détourées.
+
 ## Logos et portraits officiels (scènes « vision » et « coordination technique »)
 
 | Élément | Source | Traitement |

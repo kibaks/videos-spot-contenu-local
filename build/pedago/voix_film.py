@@ -19,6 +19,13 @@ SC = {'intro': ['p00'], 'def': ['p01'], 'qui': ['p02'], 'entreprise': ['p03', 'p
 CUTS = {'film': list(SC), 'cap_entreprise': ['entreprise', 'date', 'fin'], 'cap_marches': ['marches', 'date', 'fin'], 'cap_emploi': ['emploi', 'date', 'fin'],
         'cap_achats': ['achats', 'date', 'fin'], 'cap_plan': ['plan', 'capital', 'date', 'fin']}
 
+# FILM=v3 : film organisé par obligations, avec les articles de la loi (film_v3.json, scenes_v3.js)
+if os.environ.get('FILM') == 'v3':
+    OUT = os.path.join(HERE, 'film_v3.json'); TEMPS = os.path.join(HERE, 'levres_temps_v3.json')
+    SC = {'intro': ['p00'], 'def3': ['q01'], 'qui': ['p02'], 'autorite': ['q03'], 'regul': ['q04'], 'sommaire': ['q05'], 'national': ['q06'], 'triennal': ['q07'], 'achats': ['p08'], 'marches': ['p05'], 'entreprise': ['p03', 'p04'], 'elig': ['q12'], 'emploi': ['p06', 'p07'],
+          'techno': ['q14'], 'capital': ['p10'], 'accomp': ['q16'], 'sanctions': ['p11'], 'pratique': ['q18'], 'date': ['p13'], 'fin': ['f1', 'f2']}
+    CUTS = {'film': list(SC)}
+
 def chemin(k):
     if LG: return next(p for p in (f'{D}/lang/vc/{LG}_{k}.wav', f'{D}/lang/{LG}/{k}_{PRISE.get(LG + k, 0)}.wav') if os.path.exists(p))
     return f'{INST}/main90_{ {"f1": 11, "f2": 12}[k]}.wav' if k[0] == 'f' else f'{D}/voix/{k}_{PRISE.get(k, 0)}.wav'

@@ -9,7 +9,7 @@
   let UID = 0;
 
   const CAST = {
-    kalala: { nom: 'Kalala', role: 'Votre guide', peau: '#7a4a2e', carr: 80, tenue: 'blazer', c1: B, c2: '#f4f7fc', bas: '#26334d', cheveux: 'court', hc: '#1b1413', barbe: 1, lunettes: 1 },
+    kalala: { nom: 'Paki', role: 'Votre guide', peau: '#7a4a2e', carr: 80, tenue: 'blazer', c1: B, c2: '#f4f7fc', bas: '#26334d', cheveux: 'court', hc: '#1b1413', barbe: 1, lunettes: 1 },
     mputu: { nom: 'Mputu', role: 'Menuisière, cheffe d’entreprise', peau: '#8a5433', carr: 66, f: 1, tenue: 'tablier', c1: G3, c2: '#23406f', bas: '#2f5597', cheveux: 'foulard', hc: '#1b1413' },
     luzolo: { nom: 'Luzolo', role: 'Responsable des marchés publics', peau: '#6b3f27', carr: 64, f: 1, tenue: 'wax', c1: '#b3122a', c2: G, bas: '#1c2740', cheveux: 'chignon', hc: '#17100f' },
     lokwa: { nom: 'Lokwa', role: 'Jeune technicien', peau: '#5c3622', carr: 76, tenue: 'gilet', c1: '#3b78c4', c2: G3, bas: '#35415c', cheveux: 'casque', hc: '#17100f' },

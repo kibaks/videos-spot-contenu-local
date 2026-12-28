@@ -23,5 +23,5 @@
     const P = piste(id); let i = P.length - 1; while (i > 0 && u < P[i][0] - .05) i--; const b = P[i][1], a = i ? P[i - 1][1] : '1', q = Math.max(0, Math.min(1, (u - P[i][0] + .05) / .11)); let k = Math.round(q * 4) / 4;
     if (k === 0) return a + a + 0; if (k === 1 || a === b) return b + b + 0; return a < b ? a + b + k * 100 : b + a + (1 - k) * 100;
   }
-  window.LEV = { prepare: async (d, lg = 'fr') => { D = d; BA = lg !== 'fr'; LT = await (await fetch(`levres_temps${BA ? '_' + lg : ''}.json`)).json(); }, brut: (d, l) => { D = d; LT = l; }, sons, piste, a: (t, items) => { for (const x of items) if (t >= x.v0 && t <= x.v1 + .1 && x.id !== 'f2') return cle(x.id, t - x.v0) || '110'; return '110'; } };
+  window.LEV = { prepare: async (d, lg = 'fr', v = '') => { D = d; BA = lg !== 'fr'; LT = await (await fetch(`levres_temps${BA ? '_' + lg : ''}${v}.json`)).json(); }, brut: (d, l) => { D = d; LT = l; }, sons, piste, a: (t, items) => { for (const x of items) if (t >= x.v0 && t <= x.v1 + .1 && x.id !== 'f2') return cle(x.id, t - x.v0) || '110'; return '110'; } };
 })();
