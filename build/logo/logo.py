@@ -1,9 +1,10 @@
-# Logo « Contenu local ». python3 logo.py <police Poppins SemiBold.ttf> <dossier de sortie> [index.html de l'application]
+# Logo « Contenu local ». python3 logo.py <police Cinzel 700, la police à empattements de la charte> <dossier de sortie> [index.html de l'application]
 # L'anneau : 51 % en or (part réservée dès la deuxième année), le reste en bleu. Au centre, la RDC et l'étoile du drapeau.
 import json, math, re, sys, os
 from fontTools.ttLib import TTFont; from fontTools.pens.svgPathPen import SVGPathPen; from fontTools.pens.transformPen import TransformPen
+# ORF : or foncé, lisible sur fond blanc
 ICI = os.path.dirname(os.path.abspath(__file__)); POL, OUT = sys.argv[1:3]; APP = sys.argv[3] if len(sys.argv) > 3 else None
-BLEU, NUIT, OR, ROUGE = '#1d4d93', '#0a2350', '#f2bd35', '#e1000d'; R, E, FIN, JEU = 104, 15, 360 * .51, 5.5
+BLEU, NUIT, OR, ROUGE, ORF = '#1d4d93', '#0a2350', '#f2bd35', '#e1000d', '#b07a0c'; R, E, FIN, JEU = 104, 15, 360 * .51, 5.5
 pts = [[float(v) for v in p.split(',')] for p in re.findall(r'[-\d.]+,[-\d.]+', json.load(open(f'{ICI}/../../assets/rdc.json'))['d'].split('Z')[0])]
 def rdp(P, e):
     if len(P) < 3: return P
@@ -27,21 +28,21 @@ def mot(s, x, y, t, c, ls=0, cl=None):
         x += G[g].width * t / U + ls
     return (''.join(f'<path{(" class=%s style=--i:%d" % (cl, i)) if cl else ""} d="{d}"/>' for i, d in enumerate(o)) if cl else f'<path fill="{c}" d="{"".join(o)}"/>'), x
 svg = lambda w, h, c, vb=None: f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb or f"0 0 {w} {h}"}" role="img" aria-label="Contenu local">{c}</svg>\n'
-def horizontal(c1, c2, ct, cs): a, x1 = mot('Contenu', 268, 112, 88, ct, -1.5); b, x2 = mot('local', 268, 190, 88, ct, -1.5); return svg(round(max(x1, x2) + 8), 240, emb(c1, c2) + a + b)
-def vertical(c1, c2, ct): a, x = mot('Contenu local', 0, 0, 62, ct, -1); w = x + 1; a, _ = mot('Contenu local', 230 - w / 2, 318, 62, ct, -1); return svg(460, 350, f'<g transform="translate(110 4)">{emb(c1, c2)}</g>' + a)
+def horizontal(c1, c2, ct, cs): a, x1 = mot('Contenu', 268, 112, 90, ct, .5); b, x2 = mot('local', 268, 198, 90, ct, .5); return svg(round(max(x1, x2) + 8), 240, emb(c1, c2) + a + b)
+def vertical(c1, c2, ct): a, x = mot('Contenu local', 0, 0, 49, ct, .5); a, _ = mot('Contenu local', 230 - x / 2, 312, 49, ct, .5); return svg(460, 350, f'<g transform="translate(110 4)">{emb(c1, c2)}</g>' + a)
 def petit():  # onglet du navigateur : sans la carte, illisible à cette taille
     a = lambda x, y: f'M{f(pol(x, 92))}A92 92 0 {int(y - x > 180)} 1 {f(pol(y, 92))}'; e = 'M' + 'L'.join(f((120 + (54 if i % 2 == 0 else 23) * math.sin(math.pi * i / 5), 124 - (54 if i % 2 == 0 else 23) * math.cos(math.pi * i / 5))) for i in range(10)) + 'Z'
     return svg(240, 240, f'<path d="{a(FIN + 12, 348)}" fill="none" stroke="{BLEU}" stroke-width="36"/><path d="{a(0, FIN)}" fill="none" stroke="{OR}" stroke-width="36"/><path d="{e}" fill="{BLEU}" stroke="{BLEU}" stroke-width="6" stroke-linejoin="round"/>')
-os.makedirs(OUT, exist_ok=True); S = {'contenu_local_horizontal': horizontal(BLEU, BLEU, NUIT, BLEU), 'contenu_local_horizontal_blanc': horizontal('#ffffff', '#ffffff', '#ffffff', '#fff').replace(f'class="cl-e" d="{ETOILE}" fill="{OR}" stroke="{OR}"', f'class="cl-e" d="{ETOILE}" fill="{BLEU}" stroke="{BLEU}"'), 'contenu_local_vertical': vertical(BLEU, BLEU, NUIT), 'contenu_local_vertical_blanc': vertical('#ffffff', '#ffffff', '#ffffff').replace(f'class="cl-e" d="{ETOILE}" fill="{OR}" stroke="{OR}"', f'class="cl-e" d="{ETOILE}" fill="{BLEU}" stroke="{BLEU}"'), 'contenu_local_icone': petit(), 'contenu_local_embleme': svg(240, 240, emb(BLEU, BLEU))}
+os.makedirs(OUT, exist_ok=True); S = {'contenu_local_horizontal': horizontal(BLEU, BLEU, ORF, BLEU), 'contenu_local_horizontal_blanc': horizontal('#ffffff', '#ffffff', OR, '#fff').replace(f'class="cl-e" d="{ETOILE}" fill="{OR}" stroke="{OR}"', f'class="cl-e" d="{ETOILE}" fill="{BLEU}" stroke="{BLEU}"'), 'contenu_local_vertical': vertical(BLEU, BLEU, ORF), 'contenu_local_vertical_blanc': vertical('#ffffff', '#ffffff', OR).replace(f'class="cl-e" d="{ETOILE}" fill="{OR}" stroke="{OR}"', f'class="cl-e" d="{ETOILE}" fill="{BLEU}" stroke="{BLEU}"'), 'contenu_local_icone': petit(), 'contenu_local_embleme': svg(240, 240, emb(BLEU, BLEU))}
 for nom, s in S.items(): open(f'{OUT}/{nom}.svg', 'w', encoding='utf8').write(re.sub(r' (class="cl-\w"|pathLength="100")', '', s))
 # --- Chargement animé : tout en CSS, visible avant même que l'application arrive.
-tour = FIN; let, xe = mot('Contenu local', 0, 0, 62, '', -1); l2, _ = mot('Contenu local', 230 - xe / 2, 318, 62, '', -1, 'cl-l')
+tour = FIN; let, xe = mot('Contenu local', 0, 0, 49, '', .5); l2, _ = mot('Contenu local', 230 - xe / 2, 312, 49, '', .5, 'cl-l')
 CSS = f"""#chargement{{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:radial-gradient(circle at 50% 42%,#2a63bd,#1d4d93 42%,#0a2350);transition:opacity .5s,visibility .5s}}#chargement svg{{width:min(23rem,72vw);overflow:visible}}#chargement.fini{{opacity:0;visibility:hidden}}#chargement.fini svg{{scale:1.12;transition:scale .5s ease-in}}
 .cl-o,.cl-b{{stroke-dasharray:100 200;animation:cl-t 1.15s cubic-bezier(.6,0,.25,1) both}}.cl-b{{animation-delay:.95s;animation-duration:.75s}}@keyframes cl-t{{from{{stroke-dashoffset:100;opacity:0}}1%{{opacity:1}}to{{stroke-dashoffset:0}}}}
 .cl-p{{transform-origin:120px 120px;animation:cl-r 1.15s cubic-bezier(.6,0,.25,1) both}}@keyframes cl-r{{from{{transform:rotate(-{tour - JEU:.1f}deg)}}}}.cl-p circle{{transform-box:fill-box;transform-origin:center;animation:cl-z .3s ease-out both,cl-b 1.5s 2.7s ease-in-out infinite}}@keyframes cl-z{{from{{scale:0}}}}@keyframes cl-b{{50%{{scale:1.28}}}}
 .cl-c{{stroke-dasharray:100;animation:cl-c 1.2s .35s ease-in-out both,cl-f .5s 1.35s ease-out both}}@keyframes cl-c{{from{{stroke-dashoffset:100}}to{{stroke-dashoffset:0}}}}@keyframes cl-f{{from{{fill-opacity:0}}}}
 .cl-e{{transform-box:fill-box;transform-origin:center;animation:cl-e .7s 1.6s cubic-bezier(.2,1.7,.4,1) both}}@keyframes cl-e{{from{{transform:scale(0) rotate(-144deg)}}}}.cl-h{{transform-origin:120px 120px;animation:cl-h 1.1s 1.75s ease-out both}}@keyframes cl-h{{0%{{transform:scale(.6);opacity:0}}8%{{opacity:.6}}to{{transform:scale(1.42);opacity:0}}}}
-.cl-l{{fill:#fff;animation:cl-l .55s calc(1.45s + var(--i)*.045s) cubic-bezier(.2,.8,.2,1) both}}@keyframes cl-l{{from{{transform:translateY(34px);opacity:0}}}}@media(prefers-reduced-motion:reduce){{#chargement *{{animation:none!important}}.cl-h{{opacity:0}}}}"""
+.cl-l{{fill:#f2bd35;animation:cl-l .55s calc(1.45s + var(--i)*.045s) cubic-bezier(.2,.8,.2,1) both}}@keyframes cl-l{{from{{transform:translateY(34px);opacity:0}}}}@media(prefers-reduced-motion:reduce){{#chargement *{{animation:none!important}}.cl-h{{opacity:0}}}}"""
 corps = emb('#ffffff', '#ffffff', BLEU); ANIM = f'<svg viewBox="0 0 460 350" aria-hidden="true"><g transform="translate(110 4)"><circle class="cl-h" cx="120" cy="120" r="104" fill="none" stroke="{OR}" stroke-width="4"/>{corps}</g>{l2}</svg>'
 BLOC = f'<!--chargement--><style>{CSS}</style><div id="chargement" role="status" aria-label="Chargement en cours">{ANIM}</div><noscript><style>#chargement{{display:none}}</style></noscript><!--/chargement-->'
 open(f'{ICI}/chargement.html', 'w', encoding='utf8').write(f'<!doctype html><html lang="fr"><meta charset="utf-8"><title>Contenu local</title><body style="margin:0">{BLOC}</body></html>')

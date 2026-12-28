@@ -120,7 +120,7 @@ Pour les spots explicatifs avec la voix clonée : `VOIX_CLONE=voix_clone_inst py
 
 ## Logo « Contenu local »
 
-Dans `livrables/logo_contenu_local/` : versions horizontale, verticale, blanche, emblème et icône (SVG et PNG), et animation de 5 secondes en 16:9 et 9:16, sans son. Source : `build/logo/logo.py`. Proposition à valider par l’ARMP.
+Dans `livrables/logo_contenu_local/` : versions horizontale, verticale, blanche, emblème et icône (SVG et PNG), et animation de 5 secondes en 16:9 et 9:16, sans son. Nom en Cinzel, la police à empattements de la charte, en or. Source : `build/logo/logo.py`. Proposition à valider par l’ARMP.
 
 ## Régulation : formulation retenue (28 décembre 2026)
 
