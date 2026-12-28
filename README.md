@@ -47,9 +47,9 @@ Dossier `livrables/pedagogie/`, réalisé à partir du document « Contenu local
 | Support | Fichiers |
 |---|---|
 | Film d'environ 5 minutes, organisé par obligations avec les articles de la loi | `videos/film_pedagogique_16x9.mp4`, `_9x16.mp4` et `_tablette_4x3.mp4` |
-| 5 capsules téléphone (9:16) | `videos/capsule_entreprise`, `_marches`, `_emploi`, `_achats`, `_plan` |
-| Film et 5 capsules, tablette (4:3) | `videos/*_tablette_4x3.mp4` |
-| 5 capsules, ordinateur (16:9) | `videos/capsule_*_ordinateur_16x9.mp4` |
+| 9 capsules téléphone (9:16) | `videos/capsule_definition`, `_plan`, `_achats`, `_marches`, `_entreprise`, `_emploi`, `_technologies`, `_capital`, `_pratique` |
+| Film et 9 capsules, tablette (4:3) | `videos/*_tablette_4x3.mp4` |
+| 9 capsules, ordinateur (16:9) | `videos/capsule_*_ordinateur_16x9.mp4` |
 | Copies légères pour WhatsApp | fichiers `_whatsapp.mp4` |
 | 8 affiches A2 (PDF d'impression + JPG) | `affiches/` |
 | Présentation PowerPoint par obligations (30 diapositives, notes pour l’orateur, quiz) ; source `build/pedago/ppt_v3.js` | `Contenu_local_presentation_pedagogique.pptx` |
