@@ -52,7 +52,7 @@ Dossier `livrables/pedagogie/`, réalisé à partir du document « Contenu local
 | 5 capsules, ordinateur (16:9) | `videos/capsule_*_ordinateur_16x9.mp4` |
 | Copies légères pour WhatsApp | fichiers `_whatsapp.mp4` |
 | 8 affiches A2 (PDF d'impression + JPG) | `affiches/` |
-| Présentation PowerPoint (22 diapositives, notes pour l'orateur, quiz) | `Contenu_local_presentation_pedagogique.pptx` |
+| Présentation PowerPoint par obligations (30 diapositives, notes pour l’orateur, quiz) ; source `build/pedago/ppt_v3.js` | `Contenu_local_presentation_pedagogique.pptx` |
 
 Les personnages sont **fictifs** ; leurs images sont des illustrations créées par intelligence artificielle. Les noms sont choisis dans plusieurs contrées et langues du pays : Kalala (Tshiluba, guide), Mputu (Bandundu, menuisière), Luzolo (Kikongo, marchés publics), Lokwa (Équateur, technicien), Bahati (Swahili, dirigeant), Kavira (Nord-Kivu, cultivatrice), Kasongo (Katanga et Maniema, transporteur), Kisembo (Ituri, laborantine).
 
