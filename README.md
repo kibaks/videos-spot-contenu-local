@@ -125,3 +125,7 @@ Dans `livrables/logo_contenu_local/` : versions horizontale, verticale, blanche,
 ## Régulation : formulation retenue (28 décembre 2026)
 
 D'après les articles 4 (troisième tiret) et 5 (alinéa 2) de la loi : **dans le secteur public**, notamment les marchés publics, les partenariats public-privé, les conventions et tout projet relevant du secteur public, la régulation revient à l'**ARMP** ; **dans le secteur privé**, pour tout ce qui en relève, à l'**ARSP**. Écrire « partenariat public-privé » en toutes lettres. Corrigé dans les films et spots français, le PowerPoint, le dossier de production et l'application. Les versions en langues nationales gardent l'ancienne formule et restent à corriger.
+
+## Vérification au Journal officiel (n° spécial du 8 juillet 2026)
+
+Texte lu sur le site de l'ARMP. Conformes : siège, 51 % du capital, organes de gestion « majoritairement » congolais et personnel « essentiellement » congolais (art. 3, point 16) ; 25 % puis 51 % (art. 38) ; 80 % des emplois qualifiés en 3 ans (art. 15) ; 5 % aux travailleurs (art. 22) ; jusqu'à 2 milliards de francs (art. 36) ; entrée en vigueur six mois après le 30 juin 2026 (art. 40). L'article 5 écrit « Dans le secteur public, en l'occurrence les marchés publics et le partenariat public-privé » ; l'extension aux conventions et aux autres projets publics vient de la relecture juridique, avec l'article 4.
