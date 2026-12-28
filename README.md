@@ -121,3 +121,7 @@ Pour les spots explicatifs avec la voix clonée : `VOIX_CLONE=voix_clone_inst py
 ## Logo « Contenu local »
 
 Dans `livrables/logo_contenu_local/` : versions horizontale, verticale, blanche, emblème et icône (SVG et PNG), et animation de 5 secondes en 16:9 et 9:16, sans son. Source : `build/logo/logo.py`. Proposition à valider par l’ARMP.
+
+## Régulation : formulation retenue (28 décembre 2026)
+
+D'après les articles 4 (troisième tiret) et 5 (alinéa 2) de la loi : **dans le secteur public**, notamment les marchés publics, les partenariats public-privé, les conventions et tout projet relevant du secteur public, la régulation revient à l'**ARMP** ; **dans le secteur privé**, pour tout ce qui en relève, à l'**ARSP**. Écrire « partenariat public-privé » en toutes lettres. Corrigé dans les films et spots français, le PowerPoint, le dossier de production et l'application. Les versions en langues nationales gardent l'ancienne formule et restent à corriger.

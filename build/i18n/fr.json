@@ -26,7 +26,7 @@
   ],
   "aut": {
    "h1": "Commande publique",
-   "h2": "Marchés publics · PPP",
+   "h2": "Secteur public",
    "req": "EXIGENCES DU CONTENU LOCAL",
    "items": [
     "Entreprises congolaises",
@@ -53,10 +53,10 @@
   },
   "reg": {
    "pub": "Secteur public",
-   "pubScope": "Marchés publics · Partenariats public-privé",
+   "pubScope": "Marchés publics, partenariats <span style='white-space:nowrap'>public-privé</span>, conventions et tout projet du secteur public",
    "pubFull": "Autorité de Régulation<br>des Marchés Publics",
    "priv": "Secteur privé",
-   "privScope": "Sous-traitance dans le secteur privé",
+   "privScope": "Tout ce qui relève du secteur privé",
    "privFull": "Autorité de Régulation de la<br>Sous-traitance dans le secteur Privé"
   },
   "fin": {

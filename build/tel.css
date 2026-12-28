@@ -19,7 +19,7 @@
 /* coordination : ARMP et ARSP côte à côte, au-dessus des sous-titres */
 .tel .coo .cm{left:40px;right:40px;top:140px;gap:14px}.tel .coo .cph{width:270px;height:290px}.tel .coo .ck{font-size:34px;margin-bottom:8px}.tel .coo .ct b{font-size:44px;text-wrap:balance;line-height:1.16}.tel .coo .cl{margin-top:16px}.tel .coo .cl .lg{--h:104px}
 .tel .coo .cc{top:865px;height:390px;width:485px;padding:0 14px;text-align:center}.tel .coo .c1{left:45px;right:auto}.tel .coo .c2{left:auto;right:45px;top:865px;height:390px}
-.tel .coo .cs{font-size:33px}.tel .coo .cx{font-size:28px;line-height:1.2;margin:6px 0 18px;font-weight:500}.tel .coo .afull{--w:400px}.tel .coo .cc .lg{--h:150px}
+.tel .coo .cs{font-size:33px}.tel .coo .cx{font-size:27px;line-height:1.2;margin:4px 0 12px;padding:0 14px;font-weight:500}.tel .coo .afull{--w:310px}.tel .coo .cc .lg{--h:150px}
 /* histoire : légendes au-dessus des sous-titres */
 .tel .pcap{left:50px;right:50px;bottom:655px}.tel .pcap .title{font-size:70px}.tel .pshade{background:linear-gradient(to top,rgba(10,30,64,.94) 0%,rgba(10,30,64,.72) 34%,rgba(10,30,64,.3) 58%,rgba(10,30,64,0) 72%)}
 /* fin */
