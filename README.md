@@ -46,7 +46,7 @@ Dossier `livrables/pedagogie/`, réalisé à partir du document « Contenu local
 
 | Support | Fichiers |
 |---|---|
-| Film d'environ 2 minutes | `videos/film_pedagogique_16x9.mp4` et `_9x16.mp4` |
+| Film d'environ 5 minutes, organisé par obligations avec les articles de la loi | `videos/film_pedagogique_16x9.mp4`, `_9x16.mp4` et `_tablette_4x3.mp4` |
 | 5 capsules téléphone (9:16) | `videos/capsule_entreprise`, `_marches`, `_emploi`, `_achats`, `_plan` |
 | Film et 5 capsules, tablette (4:3) | `videos/*_tablette_4x3.mp4` |
 | 5 capsules, ordinateur (16:9) | `videos/capsule_*_ordinateur_16x9.mp4` |
@@ -129,3 +129,7 @@ D'après les articles 4 (troisième tiret) et 5 (alinéa 2) de la loi : **dans l
 ## Vérification au Journal officiel (n° spécial du 8 juillet 2026)
 
 Texte lu sur le site de l'ARMP. Conformes : siège, 51 % du capital, organes de gestion « majoritairement » congolais et personnel « essentiellement » congolais (art. 3, point 16) ; 25 % puis 51 % (art. 38) ; 80 % des emplois qualifiés en 3 ans (art. 15) ; 5 % aux travailleurs (art. 22) ; jusqu'à 2 milliards de francs (art. 36) ; entrée en vigueur six mois après le 30 juin 2026 (art. 40). L'article 5 écrit « Dans le secteur public, en l'occurrence les marchés publics et le partenariat public-privé » ; l'extension aux conventions et aux autres projets publics vient de la relecture juridique, avec l'article 4.
+
+## Film par obligations
+
+Scènes dans `build/pedago/scenes_v3.js`, montage dans `film_v3.json`. Recréer : `FILM=v3 PED=… python3 voix_film.py mots|montage|lettres|mix`, puis `V3=1 node rendu.js film 16x9 sortie.mp4`. Le présentateur s'appelle Paki. Les versions en langues nationales gardent l'ancien plan.

@@ -22,7 +22,7 @@ CUTS = {'film': list(SC), 'cap_entreprise': ['entreprise', 'date', 'fin'], 'cap_
 # FILM=v3 : film organisé par obligations, avec les articles de la loi (film_v3.json, scenes_v3.js)
 if os.environ.get('FILM') == 'v3':
     OUT = os.path.join(HERE, 'film_v3.json'); TEMPS = os.path.join(HERE, 'levres_temps_v3.json')
-    SC = {'intro': ['p00'], 'def3': ['q01'], 'qui': ['p02'], 'autorite': ['q03'], 'regul': ['q04'], 'sommaire': ['q05'], 'national': ['q06'], 'triennal': ['q07'], 'achats': ['p08'], 'marches': ['p05'], 'entreprise': ['p03', 'p04'], 'elig': ['q12'], 'emploi': ['p06', 'p07'],
+    SC = {'intro': ['p00'], 'defloi': ['q00'], 'def3': ['q01'], 'qui': ['p02'], 'autorite': ['q03'], 'regul': ['q04'], 'sommaire': ['q05'], 'national': ['q06'], 'triennal': ['q07'], 'achats': ['p08'], 'marches': ['p05'], 'entreprise': ['p03', 'p04'], 'elig': ['q12'], 'emploi': ['p06', 'p07'],
           'techno': ['q14'], 'capital': ['p10'], 'accomp': ['q16'], 'sanctions': ['p11'], 'pratique': ['q18'], 'date': ['p13'], 'fin': ['f1', 'f2']}
     CUTS = {'film': list(SC)}
 
