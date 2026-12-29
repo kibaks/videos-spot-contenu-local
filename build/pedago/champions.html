@@ -9,9 +9,9 @@
 </style><body><div id="s"></div><script src="../autorites/autorites.js"></script><script src="../autorites/institutions.js"></script><script src="champions_secteurs.js"></script><script>
 // Affiche « Champions locaux » : ?f=a2|post|ecran[&hd=1]. La coupe fait partie du décor ; 16 secteurs autour d'elle ; les trois autorités en grand.
 const Q=new URLSearchParams(location.search),f=Q.get('f')||'a2',O='../../assets/officiel/',LG='../../livrables/logo_contenu_local/contenu_local_horizontal.svg',hd=Q.get('hd')?'_hd':'';
-const V={a2:{w:1000,h:1414,t:106,b:[268,960,20,110,19],h1:[0,430,1000,56],sl:[0,498,1000,32],k:.61,o:470,se:556,so:[0,1270,1000,19],p:94},
- post:{w:1000,h:1250,t:94,b:[208,920,40,97,18],h1:[0,352,1000,48],sl:[0,408,1000,31],k:.555,o:398,se:468,so:[0,1122,1000,18.5],p:82},
- ecran:{w:1778,h:1000,t:106,b:[232,840,52,110,17],h1:[72,404,840,64],sl:[72,482,840,30.5],k:.72,o:-20,so:[72,822,840,20],p:92}}[f],g=f==='ecran';
+const V={a2:{w:1000,h:1414,t:106,b:[276,960,20,106,19],h1:[0,430,1000,56],sl:[0,498,1000,32],k:.61,o:470,se:556,so:[0,1270,1000,19],p:94},
+ post:{w:1000,h:1250,t:94,b:[214,920,40,94,18],h1:[0,352,1000,48],sl:[0,408,1000,31],k:.555,o:398,se:468,so:[0,1122,1000,18.5],p:82},
+ ecran:{w:1778,h:1000,t:106,b:[238,840,52,106,17],h1:[72,404,840,64],sl:[72,482,840,30.5],k:.72,o:-20,so:[72,822,840,20],p:92}}[f],g=f==='ecran';
 const st=(x,y,w,fs)=>`left:${x}px;top:${y}px;width:${w}px;font-size:${fs}px;${g?'text-align:left;':''}`,S=document.getElementById('s');S.style.width=V.w+'px';S.style.height=V.h+'px';S.style.background='#02255a';
 // icônes 3D : planche 4 × 4 sur fond noir, fondue dans le décor (mode écran)
 const sec=([,t],i,x,y,w,z,fs)=>`<div class="sec" style="left:${x}px;top:${y}px;width:${w}px;font-size:${fs}px"><i style="width:${z}px;height:${z}px;background-image:url(../../assets/pedago/secteurs_3d${hd}.webp);background-size:${z*4}px;background-position:-${i%4*z}px -${(i>>2)*z}px"></i>${t}</div>`;
