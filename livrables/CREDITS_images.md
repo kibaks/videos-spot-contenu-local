@@ -48,3 +48,7 @@ Police Roboto Condensed : licence SIL Open Font License (Google Fonts).
 ## Spot « La course de Paki », version cinéma
 
 Décors, foule et planches de course (`assets/course/plans/`) : illustrations créées par intelligence artificielle dans Figma. Toutes les personnes sont fictives. Le drapeau est redessiné (`build/course/drapeau.js`). Montage en calques : `build/course/cinema.py` ; vue de drone : `build/course/course.html` ; son : `build/course/son.py`.
+
+### Version 3D réaliste
+
+Personnages, chaussure et vues du ciel (`assets/course/plans3d/`) : images de synthèse réalistes créées par intelligence artificielle dans Figma ; personnes fictives. La foulée est calculée articulation par articulation (`build/course/cinema.py`, `STYLE=3d`, `FMT=9x16` pour le téléphone).
