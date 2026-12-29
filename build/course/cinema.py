@@ -1,6 +1,7 @@
 # python3 cinema.py <sortie.mp4> <drone.mp4> [t1 t2 … → images] : première partie du spot en calques (caméra, parallaxe, foulée, flou de mouvement), puis étalonnage de l'ensemble
 import cv2, numpy as np, sys, os, subprocess, math
-H_ = os.path.dirname(os.path.abspath(__file__)); A = H_ + '/../../assets/course/plans/'; W, H, FPS = 1920, 1080, 25; cv2.setNumThreads(2); rng = np.random.default_rng(3)
+H_ = os.path.dirname(os.path.abspath(__file__)); A = H_ + '/../../assets/course/plans/'; FPS = 25; V = os.environ.get('FMT') == '9x16'; W, H = (1080, 1920) if V else (1920, 1080);   # FMT=9x16 : version téléphone, plans recadrés
+cv2.setNumThreads(2); rng = np.random.default_rng(3)
 T1, T2, T3, T4 = 1.92, 5.4, 9.6, 12.6; DR = 15.4; FIN = T4 + DR   # fins des plans : ras du sol, profil, groupe, foule ; puis drone et signature
 cl = lambda v, a=0., b=1.: max(a, min(b, v)); ph = lambda t, a, b: cl((t - a) / (b - a)); es = lambda k: k * k * (3 - 2 * k); eo = lambda k: 1 - (1 - k) ** 3; ei = lambda k: k ** 3; mx = lambda a, b, k: a + (b - a) * k
 im = lambda n: cv2.imread(A + n).astype('float32') / 255; ms = lambda n: cv2.imread(A + n, 0).astype('float32') / 255
@@ -52,19 +53,19 @@ def secousse(t, hits, a=22):
 S, SM = im('sol.jpg'), ms('sol_m.png'); SP = im('solvide.jpg'); SM[:, :780] = 0; SP = cv2.addWeighted(SP, .75, cv2.GaussianBlur(SP, (0, 0), 3), .25, 0)
 IMP = [.42, 1.18]
 def plan1(t):
-    dx, dy = secousse(t, IMP); F = cadre(SP, 1.22 - .12 * es(ph(t, 0, T1)), .5, .6, dx * .0004, dx, dy); s = 1.7; SX = 1430, 520
+    dx, dy = secousse(t, IMP); F = cadre(SP, 1.22 - .12 * es(ph(t, 0, T1)), .5, .6, dx * .0004, dx, dy); s = 2.36 if V else 1.7; SX = (730, 350) if V else (1430, 520); SO = 1440 if V else 1012
     for i, h in enumerate(IMP):
         d = t - h; fl = 1 if i == 0 else -1; X = SX[i]
         if d < -.3 or d > .75: continue
-        if d < 0: k = ei(1 + d / .3); y, x, z, b = mx(-760, 0, k), X - fl * 60 * (1 - k), s * mx(.86, 1, k), 70 * (1 - k * .5)
+        if d < 0: k = ei(1 + d / .3); y, x, z, b = mx(-760 * s / 1.7, 0, k), X - fl * 60 * (1 - k), s * mx(.86, 1, k), 70 * (1 - k * .5)
         elif d < .2: y, x, z, b = 0, X, s, 0
-        else: k = ei(ph(d, .2, .6)); y, x, z, b = -1050 * k, X + fl * 280 * k, s * (1 + .9 * k), 150 * k
-        if y > -80: ombre(F, x + dx, 1008 + dy, 300 * z / s, 40, .8, 16)
-        pose(F, S, SM, x + dx, 1012 + y + dy, z, 0, 1115, 612, 1, fl, 0, b)
-    for q, h in enumerate(IMP): eclats(F, t - h, SX[q] - 210, 1000, 60, 1.3); eclats(F, t - h, SX[q] + 215, 1000, 60, 1.3)
-    soleil(F, 985 + dx, 505 + dy, .3); return F
+        else: k = ei(ph(d, .2, .6)); y, x, z, b = -1050 * s / 1.7 * k, X + fl * 280 * k, s * (1 + .9 * k), 150 * k
+        if y > -80: ombre(F, x + dx, SO - 4 + dy, 300 * z / s, 40, .8, 16)
+        pose(F, S, SM, x + dx, SO + y + dy, z, 0, 1115, 612, 1, fl, 0, b)
+    for q, h in enumerate(IMP): eclats(F, t - h, SX[q] - 124 * s, SO - 12, 60, 1.3); eclats(F, t - h, SX[q] + 126 * s, SO - 12, 60, 1.3)
+    soleil(F, (560 if V else 985) + dx, (905 if V else 505) + dy, .3); return F
 # ---- plan 2 : travelling latéral, foulée de huit poses
-G, GM = im('profil.jpg'), ms('profil_m.png'); GP = plaque(G, GM, 21, 12); PAN = np.concatenate([GP, GP[:, ::-1], GP], 1); PAN = cv2.resize(PAN, None, fx=1.5, fy=1.5, interpolation=cv2.INTER_CUBIC)
+G, GM = im('profil.jpg'), ms('profil_m.png'); GP = plaque(G, GM, 21, 12); PAN = np.concatenate([GP, GP[:, ::-1], GP], 1); PAN = cv2.resize(PAN[:, :3072] if V else PAN, None, fx=2.34 if V else 1.5, fy=2.34 if V else 1.5, interpolation=cv2.INTER_CUBIC)
 C, CM = im('cycle.jpg'), ms('cycle_m.png'); POSES = []
 for l, cxs in ((0, (222, 610, 988, 1384)), (1, (222, 606, 985, 1380))):
     for i, c in enumerate(cxs): x0 = max(0, c - 215); y0 = 0 if l == 0 else 432; a = CM[y0:y0 + 432, x0:c + 160].copy(); a = np.clip((a - .35) / .5, 0, 1); POSES.append((C[y0:y0 + 432, x0:c + 160] * np.float32([1.02, 1.04, 1.12]), a, c - x0))   # ancre : aplomb du buste
@@ -76,12 +77,12 @@ def coureur(F, t, x, y, s, ho=0):
     L, a, ax = POSES[i]; pose(F, L, a, X, Y, s, .04, ax, 403)
     if f > .8: L, a, ax = POSES[(i + 1) % 8]; pose(F, L, a, X, Y, s, .04, ax, 403, .45)
 def plan2(t):
-    d = t - T1; z = mx(1.0, 1.05, es(ph(d, 0, 3.5))); off = 30 + d * 128; bob = math.sin(t * PAS * math.pi * 2) * 3; F = np.empty((H, W, 3), 'float32'); y0 = int(100 + bob); V_ = PAN[y0:y0 + H, int(off):int(off) + W]; F[:] = cv2.blur(cv2.blur(V_, (55, 1)), (35, 1)); yr = 960 - y0   # chaussée : défilement plus rapide, très flou
-    if yr < H: r = PAN[960:960 + H - yr, int(d * 1350):][:, :W]; F[yr:] = cv2.blur(r, (161, 3))
-    F = cv2.GaussianBlur(F, (0, 0), 2.2); xx = mx(700, 1010, es(ph(d, 0, 2.6))); coureur(F, t, xx, 985, mx(1.72, 1.8, ph(d, 0, 3.5)))
-    F = cadre(F, z, .5, .55); soleil(F, 1690 - off, 360, .3)
+    d = t - T1; z = mx(1.0, 1.05, es(ph(d, 0, 3.5))); off = 1650 + d * 170 if V else 30 + d * 128; bob = math.sin(t * PAS * math.pi * 2) * 3; F = np.empty((H, W, 3), 'float32'); y0 = int((50 if V else 100) + bob); V_ = PAN[y0:y0 + H, int(off):int(off) + W]; F[:] = cv2.blur(cv2.blur(V_, (55, 1)), (35, 1)); YR = 1498 if V else 960; yr = YR - y0   # chaussée : défilement plus rapide, très flou
+    if yr < H: r = PAN[YR:YR + H - yr, int(d * 1350):][:, :W]; F[yr:] = cv2.blur(r, (161, 3))
+    F = cv2.GaussianBlur(F, (0, 0), 2.2); xx = mx(610, 690, es(ph(d, 0, 2.6))) if V else mx(700, 1010, es(ph(d, 0, 2.6))); coureur(F, t, xx, 1610 if V else 985, mx(1.98, 2.08, ph(d, 0, 3.5)) if V else mx(1.72, 1.8, ph(d, 0, 3.5)))
+    F = cadre(F, z, .5, .55); soleil(F, 2600 - off if V else 1690 - off, 860 if V else 360, .3)
     for q in range(2):   # avant-plan : poteaux et feuillages flous qui balaient l'image
-        px = 2500 + q * 2300 - d * 3000
+        px = (1700 if V else 2500) + q * 2300 - d * 3000
         if -200 < px < W + 130: a, b = max(0, int(px - 140)), min(W, int(px + 230)); u = (np.arange(a, b) - px) / 70.; al = np.clip(np.minimum(u + 1.5, 2.2 - u) / 1.5, 0, 1) ** 2 * .7; F[:, a:b] = F[:, a:b] * (1 - al[None, :, None]) + np.float32([.04, .06, .075]) * al[None, :, None]
     poussiere(F, t, .8, -900, -10); return F
 # ---- plan 3 : face caméra, les métiers arrivent un à un
@@ -99,27 +100,28 @@ P1, P2 = tranche(40, 325, 178), tranche(424, 700, 562)
 def jambes(P):   # jambes miroir sous la ceinture, veste conservée par-dessus
     I, a, cx = P; y = 288; bleu = cv2.GaussianBlur((((I[..., 0] - I[..., 2]) > .2) & (a > .5)).astype('float32'), (0, 0), 1.2); haut = a.copy(); haut[y:] *= np.clip(bleu[y:] * 1.6, 0, 1); haut[375:] = 0; haut[y:375, int(cx + 98):] = a[y:375, int(cx + 98):]; bas = a.copy(); bas[:y - 6] = 0; bas[y - 6:375, :int(cx - 76)] = 0; bas[y - 6:375, int(cx + 76):] = 0; bas[y - 6:375] *= 1 - np.clip(bleu[y - 6:375] * 1.4, 0, 1); return haut, bas
 J1, J2 = jambes(P1), jambes(P2)
+if V: PLACE = [(0, -330, .84), (1, 330, .84), (3, 410, .66), (2, -410, .66), (4, 215, .55), (5, -215, .55), (7, 420, .49), (6, -420, .49)]
 def paki(F, t, x, y, s):
     k = t * PAS; f = k % 1; pas = int(k) % 2; leve = .16 < f < .72; I, a, cx = P1 if leve else P2; haut, bas = J1 if leve else J2; saut = -abs(math.sin(math.pi * f)) * 24 * s; Y = y + saut; X = x + math.sin(k * math.pi) * 5 * s
-    fx, fy = X + (112 - 178) * s, Y - (690 - 160) * s; D, DA = drapeau(t, False); top = (fx + 16 * s, fy - 365 * s); pose(F, D, DA, top[0] + 3, top[1] + 10 * s, mx(.46, .52, cl(1.8 - s)), .03, 0, 90); hampe(F, top[0], top[1], fx - 6 * s, fy + 150 * s, int(9 * s))
+    fx, fy = X + (112 - 178) * s, Y - (690 - 160) * s; D, DA = drapeau(t, False); top = (fx + 16 * s, fy - 365 * s); pose(F, D, DA, top[0] + 3, top[1] + 10 * s, (.6 if V else mx(.46, .52, cl(1.8 - s))), .03, 0, 90); hampe(F, top[0], top[1], fx - 6 * s, fy + 150 * s, int(9 * s))
     if pas: pose(F, I, bas, X, Y, s, 0, cx, 692, 1, -1); pose(F, I, haut, X, Y, s, 0, cx, 692)
     else: pose(F, I, a, X, Y, s, 0, cx, 692)
 def plan3(t):
-    d = t - T2; k = es(ph(d, 0, 2.7)); z = mx(1.55, 1., k); F = cadre(RU, mx(1.34, 1.05, es(ph(d, 0, 4.2))), .5, .5, 0, math.sin(t * 2.1) * 4, math.sin(t * PAS * 2 * math.pi) * 3); X0 = W / 2; Y0 = mx(1650, 1052, k)
-    soleil(F, 690, 330, .34)
+    d = t - T2; k = es(ph(d, 0, 2.7)); z = mx(1.55, 1., k); F = cadre(RU, mx(1.34, 1.05, es(ph(d, 0, 4.2))), .4 if V else .5, .5, 0, math.sin(t * 2.1) * 4, math.sin(t * PAS * 2 * math.pi) * 3); X0 = W / 2; Y0 = mx(2450, 1650, k) if V else mx(1650, 1052, k)
+    soleil(F, 250 if V else 690, 690 if V else 330, .34)
     for n in range(7, -1, -1):
         i, ox, pr = PLACE[n]; L, a, ax, ay = GENS[i]; e = eo(ph(d, .5 + n * .3, 1.2 + n * .3))
         if e <= 0: continue
-        p = t * PAS + i * .43; f = p % 1; fl = 1 if int(p) % 2 == 0 else -1; q = 1.72 * pr * z; sa = -abs(math.sin(math.pi * f)) * 19 * q; x = X0 + (ox + (1 if ox > 0 else -1) * 620 * (1 - e)) * z; y = Y0 - (1 - pr) * 560 * z
+        p = t * PAS + i * .43; f = p % 1; fl = 1 if int(p) % 2 == 0 else -1; q = (1.95 if V else 1.72) * pr * z; sa = -abs(math.sin(math.pi * f)) * 19 * q; x = X0 + (ox + (1 if ox > 0 else -1) * 620 * (1 - e)) * z; y = Y0 - (1 - pr) * (900 if V else 560) * z
         ombre(F, x, y, 92 * q, 13 * q, .6, 8); w = f < .1 or f > .9; pose(F, L * mx(1.12, 1, pr), a, x, y + sa, q, math.sin(math.pi * p) * .02, ax, ay, 1, fl, 110 * (1 - e) + (3 if w else 0), 7 if w else 0)
         F = F * (1 - .035) + np.float32([.42, .68, .98]) * .035   # brume entre les rangs
     ombre(F, X0, Y0 + 2, 180 * z, 22 * z, .7, 11)
-    paki(F, t, X0, Y0, 1.12 * z); poussiere(F, t, .9, 40, -60); eclats(F, (t * PAS % 1) / PAS, X0 + (60 if int(t * PAS) % 2 else -60), Y0 - 8, 22, .5); return F
+    paki(F, t, X0, Y0, (1.34 if V else 1.12) * z); poussiere(F, t, .9, 40, -60); eclats(F, (t * PAS % 1) / PAS, X0 + (60 if int(t * PAS) % 2 else -60), Y0 - 8, 22, .5); return F
 # ---- plan 4 : la foule
 K = im('foule.jpg'); yy, xx = np.mgrid[0:864, 0:1536].astype('float32'); KD = np.clip((yy - 250) / 520, 0, 1) ** 1.4; KF = cv2.GaussianBlur(np.pad(np.ones((400, 350), 'float32'), ((0, 464), (590, 596))), (0, 0), 16); KU = np.clip((xx - 600) / 340, 0, 1)
 def plan4(t):
     d = t - T3; p = t * PAS * math.pi; b = np.abs(np.sin(p + np.sin(xx / 95 + yy * .004) * 1.1)) * 11 * KD; w = np.sin(KU * 7.5 - t * 11) * 9 * np.minimum(1, KU * 2) * KF; I = cv2.remap(K, xx + np.sin(p + yy / 200) * 2.5 * KD, yy + b * (1 - KF) + 5 * KF * abs(math.sin(p)) + w, cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT); I *= (1 + .15 * np.cos(KU * 7.5 - t * 11) * KF)[..., None]
-    z = mx(1.32, 1.03, es(ph(d, 0, 2.7))); F = cadre(I, z, .52, mx(.5, .42, es(ph(d, 0, 3))), 0, math.sin(t * 5) * 3, 0); soleil(F, W * .52 + (1015 - 798) * W / 1536 * z, 160, .42); poussiere(F, t, 1, 60, -90)
+    z = mx(1.24, 1.02, es(ph(d, 0, 2.7))) if V else mx(1.32, 1.03, es(ph(d, 0, 2.7))); F = cadre(I, z, .505 if V else .52, mx(.5, .42, es(ph(d, 0, 3))), 0, math.sin(t * 5) * 3, 0); soleil(F, W * .505 + 545 * z if V else W * .52 + (1015 - 798) * W / 1536 * z, 300 if V else 160, .42); poussiere(F, t, 1, 60, -90)
     q = ei(ph(d, 2.45, 3.0));
     if q > 0:   # envol de la caméra : zoom flou
         G_ = np.zeros_like(F)
