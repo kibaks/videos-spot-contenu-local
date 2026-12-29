@@ -1,0 +1,3 @@
+// node vignette.js <dossier> : affiche du film explicatif en quatre formats (serveur web à la racine du dépôt, port 8765)
+const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch(); for (const [f, w, h, n] of [['16x9', 1920, 1080, 'image_mise_en_avant_1920x1080'], ['1200x630', 1200, 630, 'partage_facebook_1200x630'], ['1x1', 1080, 1080, 'carre_1080x1080'], ['9x16', 1080, 1920, 'vertical_1080x1920']]) { const p = await b.newPage({ viewport: { width: w, height: h } }); p.on('pageerror', e => console.log(e.message)); await p.goto('http://localhost:8765/build/pedago/vignette.html?f=' + f); await p.evaluate(() => window.pret); await p.screenshot({ path: `${process.argv[2]}/affiche_film_${n}.png` }); await p.close(); } await b.close(); })();
