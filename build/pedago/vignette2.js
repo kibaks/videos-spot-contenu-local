@@ -1,0 +1,3 @@
+// node vignette2.js <dossier> : affiches de la première vidéo explicative et de l'histoire de Mputu, quatre formats (serveur web à la racine, port 8765)
+const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch(); for (const v of ['explicatif', 'mputu']) for (const [f, w, h] of [['16x9', 1920, 1080], ['1200x630', 1200, 630], ['1x1', 1080, 1080], ['9x16', 1080, 1920]]) { const p = await b.newPage({ viewport: { width: w, height: h } }); p.on('pageerror', e => console.log(v, f, e.message)); await p.goto(`http://localhost:8765/build/pedago/vignette2.html?v=${v}&f=${f}`); await p.evaluate(() => window.pret); await p.screenshot({ path: `${process.argv[2]}/${v}_${w}x${h}.png` }); await p.close(); } await b.close(); })();
