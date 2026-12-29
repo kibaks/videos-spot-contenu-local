@@ -66,16 +66,50 @@ def plan1(t):
     soleil(F, (560 if V else 985) + dx, (905 if V else 505) + dy, .3); return F
 # ---- plan 2 : travelling latéral, foulée de huit poses
 G, GM = im('profil.jpg'), ms('profil_m.png'); GP = plaque(G, GM, 21, 12); PAN = np.concatenate([GP, GP[:, ::-1], GP], 1); PAN = cv2.resize(PAN[:, :3072] if V else PAN, None, fx=2.34 if V else 1.5, fy=2.34 if V else 1.5, interpolation=cv2.INTER_CUBIC)
-C, CM = im('cycle.jpg'), ms('cycle_m.png'); POSES = []
-for l, cxs in ((0, (222, 610, 988, 1384)), (1, (222, 606, 985, 1380))):
-    for i, c in enumerate(cxs): x0 = max(0, c - 215); y0 = 0 if l == 0 else 432; a = CM[y0:y0 + 432, x0:c + 160].copy(); a = np.clip((a - .35) / .5, 0, 1); POSES.append((C[y0:y0 + 432, x0:c + 160] * np.float32([1.02, 1.04, 1.12]), a, c - x0))   # ancre : aplomb du buste
 PAS = 2.75
+# pantin articulé : pièces découpées, joints arrondis, foulée calculée (angles en degrés, vers l'avant positif)
+PI_, PM_ = im('pantin.jpg'), np.clip((ms('pantin_m.png') - .35) / .5, 0, 1); PI_ = PI_ * np.float32([.97, 1., 1.04])
+me = np.zeros(PM_.shape, 'float32'); cv2.ellipse(me, (147, 372), (57, 71), 0, 0, 360, 1., -1); me = cv2.GaussianBlur(me, (0, 0), 3)[..., None]; PI_ = PI_ * (1 - me) + np.median(PI_[455:520, 150:230].reshape(-1, 3), 0) * me   # emmanchure comblée au tissu
+def piece(x, y, w, h, cap=0, bas=0):   # cap : hauteur de l'ellipse de coupe du haut, remplacée par le tissu ; bas : bout inférieur arrondi
+    m = 10; I, a = PI_[y - m:y + h + m, x - m:x + w + m].copy(), PM_[y - m:y + h + m, x - m:x + w + m].copy()
+    if cap:
+        L = m + cap + 5; src = I[L:2 * L][::-1]; I[:L] = src[:L]; b = a[L + 4] > .5; xs = np.where(b)[0]; a0, a1 = xs[0], xs[-1]; c, rr = (a0 + a1) / 2, (a1 - a0) / 2; yy, xx = np.mgrid[0:L, 0:a.shape[1]]; a[:L] = np.clip(rr - np.sqrt((xx - c) ** 2 + (np.maximum(0, L - yy) * rr / (L - m)) ** 2) + .5, 0, 1)
+        for q in range(L): k = np.where(a[q] > .5)[0]; I[q] = I[L + 3] if len(k) else I[q]
+        I[:L + 2] = cv2.GaussianBlur(I[:L + 14], (0, 0), 2)[:L + 2]
+    if bas: xs = np.where(a[-m - 12] > .5)[0]; c, rr = (xs[0] + xs[-1]) / 2, (xs[-1] - xs[0]) / 2; Y = a.shape[0] - m - rr; yy, xx = np.mgrid[0:a.shape[0], 0:a.shape[1]]; a = np.where(yy > Y, a * np.clip(rr - np.sqrt((xx - c) ** 2 + (yy - Y) ** 2) + .5, 0, 1), a)
+    return np.dstack([I, np.ones(a.shape, 'float32')]).astype('float32'), a.astype('float32'), x - m, y - m
+TORSE, BRAS, AVB, CUI, TIB, PIED = piece(66, 77, 321, 662), piece(471, 313, 106, 398, 68, 1), piece(679, 346, 91, 369, 52), piece(876, 278, 144, 459, 62, 1), piece(1097, 346, 111, 370, 52), piece(1297, 632, 190, 107)
+CLE = np.array([0, .12, .30, .42, .55, .68, .80, .92]); HA, GE, CH = [32, 12, -22, -14, 14, 44, 54, 42], [14, 38, 14, 62, 106, 98, 62, 20], [-10, 2, 56, 84, 96, 56, 12, -14]
+def cyc(V_, f):   # interpolation périodique lissée
+    f %= 1; X = np.concatenate([CLE - 1, CLE, CLE + 1]); Y = np.tile(V_, 3).astype(float); i = int(np.searchsorted(X, f, 'right') - 1); h = X[i + 1] - X[i]; u = (f - X[i]) / h; m0 = (Y[i + 1] - Y[i - 1]) / (X[i + 1] - X[i - 1]); m1 = (Y[i + 2] - Y[i]) / (X[i + 2] - X[i]); return Y[i] * (1 + 2 * u) * (1 - u) ** 2 + h * m0 * u * (1 - u) ** 2 + Y[i + 1] * u * u * (3 - 2 * u) + h * m1 * u * u * (u - 1)
+LC, LT, LB_, LA = 378 * .93, 315., 322 * .8, 282 * .82; di = lambda a: (math.sin(math.radians(a)), math.cos(math.radians(a)))
+def jambe(f):   # genou, cheville, angles, profondeur de la semelle sous la hanche
+    h, g, c = cyc(HA, f), cyc(GE, f), cyc(CH, f); kx, ky = (v * LC for v in di(h)); ax, ay = kx + LT * di(h - g)[0], ky + LT * di(h - g)[1]; q = math.radians(c); prof = max(ay + px * math.sin(q) + py * math.cos(q) for px, py in ((-42, 86), (60, 88), (138, 80))); return kx, ky, ax, ay, h, h - g, c, prof
+def bassin(f):   # hauteur du bassin au-dessus du sol : appui, puis vol
+    f %= .5
+    if f <= .3: return jambe(f)[7]
+    u = (f - .3) / .2; return mx(jambe(.3)[7], jambe(0)[7], u) + 4 * 46 * u * (1 - u)
+def pantin(C4, t, x, sol, k):
+    f = (t * PAS / 2) % 1; HX, HY = x, sol - bassin(f) * k; lean = 8 + 1.6 * math.sin(4 * math.pi * f); rl = math.radians(lean); tw = 5 * math.cos(2 * math.pi * (f - .8))
+    P_ = lambda pc, jx, jy, x_, y_, a, e=1., o=1.: pose(C4, pc[0] * np.float32([o, o, o, 1]), pc[1], x_, y_, k * e, math.radians(a), jx - pc[2], jy - pc[3])
+    loc = lambda X, Y: (HX + ((X - 245) * math.cos(rl) - (Y - 655) * math.sin(rl)) * k, HY + ((X - 245) * math.sin(rl) + (Y - 655) * math.cos(rl)) * k)
+    def leg(ph_, o, dx):
+        kx, ky, ax, ay, a, b, c, _ = jambe(ph_); P_(PIED, 1342, 650, HX + (dx + ax) * k, HY + ay * k, c, 1, o); P_(TIB, 1160, 385, HX + (dx + kx) * k, HY + ky * k, -b + 2.3, 1, o); P_(CUI, 953, 330, HX + dx * k, HY, -a - 3.4, .93, o)
+    # main au drapeau : bras éloigné, tendu vers l'avant, presque immobile
+    ex, ey = loc(232 + tw, 385); a1 = 34 + 3 * math.sin(4 * math.pi * f); a2 = a1 + 92; gx, gy = ex + LB_ * di(a1)[0] * k, ey + LB_ * di(a1)[1] * k; mx_, my_ = gx + LA * di(a2)[0] * k, gy + LA * di(a2)[1] * k
+    yield mx_, my_
+    leg(f + .5, .66, 8); P_(BRAS, 528, 350, ex, ey, -a1, .8, .7); P_(AVB, 727, 378, gx, gy, -a2, .82, .74)
+    leg(f, 1., -6); P_(TORSE, 245, 655, HX, HY, lean); sx, sy = loc(146 - tw, 376); b1 = -4 - 40 * math.cos(2 * math.pi * (f - .82)); b2 = b1 + 92 + 16 * math.sin(math.radians(b1) * 2); P_(BRAS, 528, 350, sx, sy, -b1, .8, 1.); P_(AVB, 727, 378, sx + LB_ * di(b1)[0] * k, sy + LB_ * di(b1)[1] * k, -b2, .82, 1.)
 def coureur(F, t, x, y, s, ho=0):
-    k = t * PAS; j = k * 4; i = int(j) % 8; f = j - int(j); saut = -abs(math.sin(math.pi * (k - .06))) * 34 * s / 1.75; X, Y = x, y + saut
-    fx, fy = X + (263 - 222) * s, Y - (393 - 122) * s; pt = (fx + 18 * s * .4 - 8, fy - 236 * s); D, DA = drapeau(t, True); e = .74 * s / 1.75; pose(F, D, DA, pt[0] + 3, pt[1] + 8, e, -.05, 720, 90, 1, 1, 5); hampe(F, pt[0], pt[1], fx - 10 * s, fy + 74 * s, int(9 * s / 1.75))
-    ombre(F, x, y + 4, 175 * s / 1.75 * (1 + saut / 160), 17, .6, 11)
-    L, a, ax = POSES[i]; pose(F, L, a, X, Y, s, .04, ax, 403)
-    if f > .8: L, a, ax = POSES[(i + 1) % 8]; pose(F, L, a, X, Y, s, .04, ax, 403, .45)
+    k = s * .302; som = None
+    for q, dt in enumerate((-.007, -.0035, 0., .0035, .007)):   # flou de mouvement : cinq sous-images
+        C4 = np.zeros((H, W, 4), 'float32'); g = pantin(C4, t + dt, x, y, k); m_ = next(g)
+        if q == 0: som = C4
+        if dt == 0: main = m_
+        for _ in g: pass
+        if q: som += C4
+    fx, fy = main; hp = 640 * k; D, DA = drapeau(t, True); pt = (fx + 10 * k, fy - hp); pose(F, D, DA, pt[0] + 3, pt[1] + 8, 1.42 * k, -.04, 720, 90, 1, 1, 5); hampe(F, pt[0], pt[1], fx - 6 * k, fy + 190 * k, max(5, int(17 * k)))
+    f = (t * PAS / 2) % .5; vol = max(0., math.sin(math.pi * (f - .3) / .2)) if f > .3 else 0; ombre(F, x + 20 * k, y + 3, 270 * k * (1 - .2 * vol), 26 * k, .66 - .2 * vol, 9); som /= 5; F *= 1 - np.clip(som[..., 3:], 0, 1); F += som[..., :3]
 def plan2(t):
     d = t - T1; z = mx(1.0, 1.05, es(ph(d, 0, 3.5))); off = 1650 + d * 170 if V else 30 + d * 128; bob = math.sin(t * PAS * math.pi * 2) * 3; F = np.empty((H, W, 3), 'float32'); y0 = int((50 if V else 100) + bob); V_ = PAN[y0:y0 + H, int(off):int(off) + W]; F[:] = cv2.blur(cv2.blur(V_, (55, 1)), (35, 1)); YR = 1498 if V else 960; yr = YR - y0   # chaussée : défilement plus rapide, très flou
     if yr < H: r = PAN[YR:YR + H - yr, int(d * 1350):][:, :W]; F[yr:] = cv2.blur(r, (161, 3))
@@ -101,19 +135,24 @@ def jambes(P):   # jambes miroir sous la ceinture, veste conservée par-dessus
     I, a, cx = P; y = 288; bleu = cv2.GaussianBlur((((I[..., 0] - I[..., 2]) > .2) & (a > .5)).astype('float32'), (0, 0), 1.2); haut = a.copy(); haut[y:] *= np.clip(bleu[y:] * 1.6, 0, 1); haut[375:] = 0; haut[y:375, int(cx + 98):] = a[y:375, int(cx + 98):]; bas = a.copy(); bas[:y - 6] = 0; bas[y - 6:375, :int(cx - 76)] = 0; bas[y - 6:375, int(cx + 76):] = 0; bas[y - 6:375] *= 1 - np.clip(bleu[y - 6:375] * 1.4, 0, 1); return haut, bas
 J1, J2 = jambes(P1), jambes(P2)
 if V: PLACE = [(0, -330, .84), (1, 330, .84), (3, 410, .66), (2, -410, .66), (4, 215, .55), (5, -215, .55), (7, 420, .49), (6, -420, .49)]
+def foulee(I, a, cx, f, hy=.53):   # jambes vues de face : la jambe levée monte puis revient au sol, l'autre pousse ; continu d'un pas à l'autre
+    h, w = a.shape; yh = int(h * hy); g = a[:, :int(cx)].sum(1), a[:, int(cx):].sum(1); yb = [int(np.where(v > 3)[0].max()) if (v > 3).any() else h - 1 for v in g]; pl = max(yb); ks = []
+    for q in (0, 1): r0 = (yb[q] - yh) / (pl - yh); ks.append((.93 + .07 * math.sin(math.pi * f)) / r0 if yb[q] == pl else (.93 - (.93 - min(.8, r0)) * math.sin(math.pi * f) ** .8) / r0)
+    yy, xx = np.mgrid[0:h, 0:w].astype('float32'); m = np.clip((xx - cx) / 10 + .5, 0, 1); k = ks[0] * (1 - m) + ks[1] * m; Y = np.where(yy > yh, yh + (yy - yh) / k, yy).astype('float32'); return cv2.remap(I, xx, Y, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE), cv2.remap(a, xx, Y, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT)
 def paki(F, t, x, y, s):
-    k = t * PAS; f = k % 1; pas = int(k) % 2; leve = .16 < f < .72; I, a, cx = P1 if leve else P2; haut, bas = J1 if leve else J2; saut = -abs(math.sin(math.pi * f)) * 24 * s; Y = y + saut; X = x + math.sin(k * math.pi) * 5 * s
+    k = t * PAS; f = k % 1; pas = int(k) % 2; saut = -abs(math.cos(math.pi * f)) ** 1.5 * 22 * s; Y = y + saut; X = x + math.sin(k * math.pi) * 5 * s
     fx, fy = X + (112 - 178) * s, Y - (690 - 160) * s; D, DA = drapeau(t, False); top = (fx + 16 * s, fy - 365 * s); pose(F, D, DA, top[0] + 3, top[1] + 10 * s, (.6 if V else mx(.46, .52, cl(1.8 - s))), .03, 0, 90); hampe(F, top[0], top[1], fx - 6 * s, fy + 150 * s, int(9 * s))
-    if pas: pose(F, I, bas, X, Y, s, 0, cx, 692, 1, -1); pose(F, I, haut, X, Y, s, 0, cx, 692)
-    else: pose(F, I, a, X, Y, s, 0, cx, 692)
+    I, a, cx = P1; Lj, aj = foulee(I, J1[1], cx, f, .56); pose(F, Lj, aj, X, Y, s, 0, cx, 692, 1, -1 if pas else 1)
+    for q, al in ((pas, 1.),) + (((1 - pas, 1 - f / .16),) if f < .16 else ()): I, a, cx = (P1, P2)[q]; pose(F, I, (J1, J2)[q][0], X, Y, s, 0, cx, 692, al)
 def plan3(t):
     d = t - T2; k = es(ph(d, 0, 2.7)); z = mx(1.55, 1., k); F = cadre(RU, mx(1.34, 1.05, es(ph(d, 0, 4.2))), .4 if V else .5, .5, 0, math.sin(t * 2.1) * 4, math.sin(t * PAS * 2 * math.pi) * 3); X0 = W / 2; Y0 = mx(2450, 1650, k) if V else mx(1650, 1052, k)
     soleil(F, 250 if V else 690, 690 if V else 330, .34)
     for n in range(7, -1, -1):
         i, ox, pr = PLACE[n]; L, a, ax, ay = GENS[i]; e = eo(ph(d, .5 + n * .3, 1.2 + n * .3))
         if e <= 0: continue
-        p = t * PAS + i * .43; f = p % 1; fl = 1 if int(p) % 2 == 0 else -1; q = (1.95 if V else 1.72) * pr * z; sa = -abs(math.sin(math.pi * f)) * 19 * q; x = X0 + (ox + (1 if ox > 0 else -1) * 620 * (1 - e)) * z; y = Y0 - (1 - pr) * (900 if V else 560) * z
-        ombre(F, x, y, 92 * q, 13 * q, .6, 8); w = f < .1 or f > .9; pose(F, L * mx(1.12, 1, pr), a, x, y + sa, q, math.sin(math.pi * p) * .02, ax, ay, 1, fl, 110 * (1 - e) + (3 if w else 0), 7 if w else 0)
+        p = t * PAS + i * .43; f = p % 1; fl = 1 if int(p) % 2 == 0 else -1; q = (1.95 if V else 1.72) * pr * z; sa = -abs(math.cos(math.pi * f)) ** 1.5 * 17 * q; x = X0 + (ox + (1 if ox > 0 else -1) * 620 * (1 - e)) * z; y = Y0 - (1 - pr) * (900 if V else 560) * z
+        ombre(F, x, y - 2 * q, 74 * q * (1 - .25 * abs(math.cos(math.pi * f))), 10 * q, .66 - .22 * abs(math.cos(math.pi * f)), 7); L_, a_ = foulee(L * mx(1.12, 1, pr), a, ax, f); pose(F, L_, a_, x, y + sa, q, math.sin(math.pi * p) * .012, ax, ay, 1, fl, 110 * (1 - e))
+        if f < .13: L_, a_ = foulee(L * mx(1.12, 1, pr), a, ax, 1.); pose(F, L_, a_, x, y + sa, q, 0, ax, ay, .6 * (1 - f / .13), -fl)
         F = F * (1 - .035) + np.float32([.42, .68, .98]) * .035   # brume entre les rangs
     ombre(F, X0, Y0 + 2, 180 * z, 22 * z, .7, 11)
     paki(F, t, X0, Y0, (1.34 if V else 1.12) * z); poussiere(F, t, .9, 40, -60); eclats(F, (t * PAS % 1) / PAS, X0 + (60 if int(t * PAS) % 2 else -60), Y0 - 8, 22, .5); return F
