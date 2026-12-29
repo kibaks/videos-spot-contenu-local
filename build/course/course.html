@@ -1,0 +1,88 @@
+<!doctype html><meta charset="utf-8"><title>Spot « La course de Paki » (maquette)</title>
+<style>@font-face{font-family:P;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-700-normal.woff2)}@font-face{font-family:C;src:url(../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2)}body{margin:0;background:#000}canvas{display:block}</style><canvas id="c"></canvas>
+<script>
+// Spot « La course de Paki » : 30 s. draw(t) dessine l'image à l'instant t (secondes). ?w=1920&h=1080
+const q = new URLSearchParams(location.search), W = +(q.get('w') || 1920), H = +(q.get('h') || 1080), V = H > W, cv = document.getElementById('c'); cv.width = W; cv.height = H; const x = cv.getContext('2d', { willReadFrequently: false });
+const BL = '#1d4d93', NU = '#0b2450', OR = '#e9c04f', RO = '#e30613', DUREE = 30, U = Math.min(W, H) / 1080;
+const cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), ph = (t, a, b) => cl((t - a) / (b - a)), es = k => k * k * (3 - 2 * k), eo = k => 1 - Math.pow(1 - k, 3), mx = (a, b, k) => a + (b - a) * k;
+let sd = 7; const rnd = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+const PERSO = { kalala: 'kalala_doigt', mputu: 'mputu_montre', luzolo: 'luzolo_montre', lokwa: 'lokwa_salut', bahati: 'bahati_montre', kavira: 'kavira_pose', kasongo: 'kasongo_pose', kisembo: 'kisembo_pose' }, IM = {};
+// ordre d'arrivée derrière Paki : [clé, étiquette, instant, côté]
+const ARR = [['kavira', 'Les agriculteurs', 4.6, -1], ['mputu', 'Les artisans', 6.2, 1], ['lokwa', 'Les jeunes', 7.8, -1], ['bahati', 'Les chefs d’entreprise', 9.4, 1], ['kasongo', 'Les transporteurs', 11, -1], ['kisembo', 'Les scientifiques', 12.2, 1], ['luzolo', 'Les marchés publics', 13.4, -1]];
+
+/* drapeau national : bleu ciel, bande rouge bordée de jaune du bas de la hampe au haut du battant, étoile jaune près de la hampe */
+const DR = document.createElement('canvas'); DR.width = 480; DR.height = 360;
+function etoile(g, cx, cy, r) { g.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, k = i % 2 ? r * .382 : r; g.lineTo(cx + Math.cos(a) * k, cy + Math.sin(a) * k); } g.closePath(); g.fill(); }
+{ const g = DR.getContext('2d'); g.fillStyle = '#007fff'; g.fillRect(0, 0, 480, 360); g.lineCap = 'butt'; g.strokeStyle = '#f7d618'; g.lineWidth = 104; g.beginPath(); g.moveTo(-60, 405); g.lineTo(540, -45); g.stroke(); g.strokeStyle = '#ce1021'; g.lineWidth = 76; g.stroke(); g.fillStyle = '#f7d618'; etoile(g, 92, 88, 62); }
+function drapeau(px, py, h, t, v = 1) { // hampe en (px, py) = pied du tissu côté hampe, haut du tissu ; flotte vers la droite
+  const w = h * 4 / 3, n = 60; for (let i = 0; i < n; i++) { const k = i / n, a = Math.sin(k * 7 - t * 9 * v) * h * .075 * Math.min(1, k * 2.2), b = Math.cos(k * 7 - t * 9 * v); x.drawImage(DR, k * 480, 0, 480 / n + 1, 360, px + k * w * .96, py + a + k * h * .04, w / n + 1.2, h); x.fillStyle = b > 0 ? `rgba(255,255,255,${b * .16 * Math.min(1, k * 3)})` : `rgba(4,16,48,${-b * .26 * Math.min(1, k * 3)})`; x.fillRect(px + k * w * .96, py + a + k * h * .04, w / n + .6, h); } }
+function hampe(px, y1, y2, e) { const g = x.createLinearGradient(px - e, 0, px + e, 0); g.addColorStop(0, '#8a6a22'); g.addColorStop(.4, '#f6dc8a'); g.addColorStop(1, '#8a6a22'); x.fillStyle = g; x.fillRect(px - e / 2, y1, e, y2 - y1); x.fillStyle = '#f6dc8a'; x.beginPath(); x.arc(px, y1, e * 1.1, 0, 7); x.fill(); }
+
+/* ---- décor : aube sur la ville, route qui défile ---- */
+const HZ = V ? .47 : .5;
+const VILLE = [...Array(46)].map((_, i) => ({ a: (i - 23) / 23 * 1.5 + (rnd() - .5) * .05, h: .06 + rnd() * .13, w: .035 + rnd() * .04, c: i % 3 }));
+const POUS = [...Array(90)].map(() => [rnd(), rnd(), rnd(), rnd()]);
+function decor(t, recul) {
+  const y = H * HZ, g = x.createLinearGradient(0, 0, 0, y), j = ph(t, 0, 14); g.addColorStop(0, `rgb(${mx(20, 60, j)},${mx(48, 132, j)},${mx(110, 205, j)})`); g.addColorStop(.62, `rgb(${mx(214, 170, j)},${mx(138, 205, j)},${mx(104, 235, j)})`); g.addColorStop(1, '#ffd98a'); x.fillStyle = g; x.fillRect(0, 0, W, y + 2);
+  const sy = y - mx(20, 230, j) * U, s = x.createRadialGradient(W / 2, sy, 10, W / 2, sy, 620 * U); s.addColorStop(0, 'rgba(255,250,220,1)'); s.addColorStop(.1, 'rgba(255,232,150,.95)'); s.addColorStop(.35, 'rgba(255,200,100,.35)'); s.addColorStop(1, 'rgba(255,190,90,0)'); x.fillStyle = s; x.fillRect(0, 0, W, y);
+  for (const b of VILLE) { const w = b.w * W * (V ? 1.7 : 1), bx = W / 2 + b.a * W * .5 * (1 + recul * -.1) - w / 2, h = b.h * H * (V ? .7 : 1); x.fillStyle = ['#38568c', '#46669d', '#5676ab'][b.c]; x.globalAlpha = .8; x.fillRect(bx, y - h, w, h); x.fillStyle = '#ffe3a0'; x.globalAlpha = .35; for (let r = 0; r < 5; r++) for (let c = 0; c < 3; c++) x.fillRect(bx + w * (.18 + c * .26), y - h + h * (.12 + r * .17), w * .12, h * .07); } x.globalAlpha = 1;
+  const so = x.createLinearGradient(0, y, 0, H); so.addColorStop(0, '#c98a4c'); so.addColorStop(1, '#8c4f28'); x.fillStyle = so; x.fillRect(0, y, W, H - y);
+  x.fillStyle = '#4b5468'; const l = W * (V ? 1.1 : .62); x.beginPath(); x.moveTo(W / 2 - 40 * U, y); x.lineTo(W / 2 + 40 * U, y); x.lineTo(W / 2 + l, H); x.lineTo(W / 2 - l, H); x.fill();
+  x.fillStyle = '#fff'; for (let i = 0; i < 9; i++) { const k = ((i / 9 + t * .55) % 1), a = k * k * k, b = Math.min(1, Math.pow(k + .045, 3)), y1 = y + a * (H - y) * 1.1, y2 = y + b * (H - y) * 1.1; for (const c of [-.36, .36]) { const x1 = W / 2 + c * l * a * 1.1, x2 = W / 2 + c * l * b * 1.1; x.beginPath(); x.moveTo(x1 - 14 * a * U, y1); x.lineTo(x1 + 14 * a * U, y1); x.lineTo(x2 + 14 * b * U, y2); x.lineTo(x2 - 14 * b * U, y2); x.fill(); } }
+}
+/* coureur vu de face, cadré à mi-corps : rebond, balancement ; pied du cadre en (cx, bas) */
+function coureur(k, cx, bas, h, t, dec, om = 0) {
+  const im = IM[k], w = h * im.width / im.height, f = (t * 2.7 + dec) * Math.PI, sa = -Math.abs(Math.sin(f)) * h * .032, ro = Math.sin(f) * .022; x.save(); x.translate(cx, bas + sa); x.rotate(ro); x.drawImage(im, -w * CX[k], -h, w, h); if (om) { x.globalCompositeOperation = 'source-atop'; } x.restore(); return [sa, ro];
+}
+const CX = { kalala: 250 / 512, mputu: 222 / 657, luzolo: 278 / 774, lokwa: 346 / 661, bahati: 294 / 882, kavira: 254 / 485, kasongo: 240 / 479, kisembo: 188 / 436 };
+const CLES = Object.keys(PERSO).slice(1), MASSE = [...Array(210)].map((_, i) => ({ k: CLES[Math.floor(rnd() * 7)], r: Math.floor(i / 21), c: (i % 21) - 10 + (rnd() - .5) * .5, d: rnd() * 2 }));
+function etiquette(txt, cx, cy, a) { if (a <= 0) return; x.save(); x.globalAlpha = a; x.translate(cx, cy + (1 - a) * 24 * U); x.font = `700 ${46 * U}px P`; const w = x.measureText(txt).width + 64 * U; x.fillStyle = 'rgba(11,36,80,.94)'; x.beginPath(); x.roundRect(-w / 2, -40 * U, w, 80 * U, 40 * U); x.fill(); x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(txt, 0, 3 * U); x.restore(); }
+function poussiere(t, f) { x.fillStyle = '#ffe2b0'; for (const p of POUS) { const k = (p[0] + t * (.35 + p[1] * .4)) % 1; x.globalAlpha = f * (1 - k) * .3; x.beginPath(); x.arc(W * (p[2] * 1.2 - .1), H * (1.02 - k * .35), (14 + p[3] * 60) * U * (.4 + k), 0, 7); x.fill(); } x.globalAlpha = 1; }
+function course(t) {
+  const rec = es(ph(t, 3.4, 15)), Hp = mx(V ? 1500 : 1330, V ? 760 : 690, rec) * (V ? W / 1080 : U), bas = mx(H * (V ? 1.16 : 1.36), H * (V ? .93 : 1.12), rec); decor(t, rec);
+  // la masse, du fond vers l'avant
+  const m = es(ph(t, 9, 16)); if (m > 0) for (let r = 9; r >= 0; r--) for (const p of MASSE) if (p.r === r) { const z = 1 / (1 + (r + 1.6) * .34), a = cl(m * 12 - (9 - (9 - r)) * .9 - Math.abs(p.c) * .12); if (a <= 0) continue; const h = Hp * z * .98, yy = mx(H * HZ, bas, z) + (1 - a) * h * .5; const px = W / 2 + p.c * h * .3; if (px < -h * .3 || px > W + h * .3) continue; x.globalAlpha = a; coureur(p.k, px, yy + h * .06, h, t, p.d); x.globalAlpha = 1; }
+  // les sept premiers, en V derrière Paki
+  [...ARR.keys()].reverse().forEach(i => { const [k, , a, s] = ARR[i], e = eo(ph(t, a, a + 1.1)); if (e <= 0) return; const rg = (i >> 1) + 1, h = Hp * (.93 - rg * .055), ec = (V ? .24 : .36) * Hp * rg * .86 + (V ? 20 : 60) * U; coureur(k, W / 2 + s * mx(W * .5 + h * .5, ec, e), bas - rg * 34 * U, h, t, i * .37); });
+  // Paki et le drapeau
+  const f = (t * 2.7) * Math.PI, sa = -Math.abs(Math.sin(f)) * Hp * .032, im = IM.kalala, w = Hp * im.width / im.height, mxn = W / 2 + MAIN[0] * w - w * CX.kalala, my = bas - Hp + MAIN[1] * Hp + sa, hd = Hp * .3, px = mxn;
+  hampe(px, my - Hp * .42, my + Hp * .2, 13 * Hp / 1000); drapeau(px + 3 * U, my - Hp * .41, hd, t, 1); coureur('kalala', W / 2, bas, Hp, t, 0);
+  poussiere(t, .5 + rec * .5);
+  for (let i = 0; i < ARR.length; i++) { const a = ARR[i][2]; etiquette(ARR[i][1], W / 2, H * (V ? .845 : .9), Math.min(ph(t, a + .15, a + .45), 1 - ph(t, a + 1.25, a + 1.5))); }
+  if (t < 1) { x.fillStyle = `rgba(5,14,36,${1 - es(t)})`; x.fillRect(0, 0, W, H); }
+}
+let MAIN = [.75, .2];
+
+/* ---- vue de drone : la foule forme la carte ---- */
+let PTS = [], CARTE, BB; const TEN = ['#1d4d93', '#f4a72c', '#e30613', '#ffffff', '#3c4356', '#3f8f4f', '#e9c04f', '#5a2d82', '#ef7d32'];
+function prepare(d) { CARTE = new Path2D(d); const n = d.match(/-?\d+(\.\d+)?/g).map(Number); let a = 1e9, b = 1e9, c = -1e9, e = -1e9; for (let i = 0; i + 1 < n.length; i += 2) { a = Math.min(a, n[i]); c = Math.max(c, n[i]); b = Math.min(b, n[i + 1]); e = Math.max(e, n[i + 1]); } BB = [a, b, c, e]; const lw = c - a, lh = e - b, pas = Math.sqrt(lw * lh * .56 / 4200); let l = 0;
+  for (let y = b; y < e; y += pas * .88, l++) for (let xx = a + (l % 2) * pas / 2; xx < c; xx += pas) { const px = xx + (rnd() - .5) * pas * .3, py = y + (rnd() - .5) * pas * .3; if (!x.isPointInPath(CARTE, px, py)) continue; const u = (px - a) / lw, v = (py - b) / lh; if (Math.hypot(u - .5, (v - .5) * lh / lw) < .045) continue; PTS.push({ u, v, pas: pas / lw }); }
+  const S = PTS.slice().sort((p, r) => p.v - r.v || p.u - r.u); S.forEach((p, i) => { const k = i / S.length; p.sx = (rnd() + rnd() + rnd() - 1.5) * .34; p.sy = .035 + k * 1.75 + rnd() * .04; p.c = TEN[Math.floor(rnd() * TEN.length)]; p.p = ['#5c3622', '#7a4a2e', '#4a2b1b', '#8a5433'][Math.floor(rnd() * 4)]; p.d = rnd(); p.r = rnd() * 6.28;
+    // couleur du carton levé : le drapeau posé sur la carte
+    const X = p.u * 4, Y = p.v * 3, D = (3 * X + 4 * Y - 12) / 5; let c = '#1a8cff'; if (Math.abs(D) < .43) c = '#f7d618'; if (Math.abs(D) < .3) c = '#ce1021'; p.k = c; });
+  const T = document.createElement('canvas').getContext('2d'); T.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, k = (i % 2 ? .382 : 1) * .13; T.lineTo(.33 + Math.cos(a) * k, .33 + Math.sin(a) * k); } T.closePath(); for (const p of PTS) if (T.isPointInPath(p.u, p.v * lh / lw)) p.k = '#f7d618'; }
+const TERR = [...Array(160)].map(() => [rnd(), rnd(), rnd(), rnd()]);
+function drone(t) { // t = 0 au début de la séquence
+  const mont = es(ph(t, 0, 6.4)), F = es(ph(t, 2.2, 7.6)), lw = (V ? .93 : .55) * W, lh = lw * (BB[3] - BB[1]) / (BB[2] - BB[0]), zo = mx(3.1, 1, mont), cx = W / 2, cy = H * (V ? .47 : .5), av = (1 - F);
+  x.fillStyle = '#b9824f'; x.fillRect(0, 0, W, H); x.save(); x.translate(cx, cy); x.scale(zo, zo);
+  const def = (t * .05 * (1 - F * .9)); for (const p of TERR) { const py = ((p[1] + def * (1 - mont * .6)) % 1 - .5) * 2.4 * H; x.fillStyle = p[2] > .5 ? 'rgba(120,150,70,.4)' : 'rgba(150,95,50,.35)'; x.beginPath(); x.ellipse((p[0] - .5) * 2.4 * W, py, (40 + p[3] * 170) * U, (26 + p[2] * 90) * U, p[3] * 3, 0, 7); x.fill(); }
+  // esplanade claire qui accueille la carte
+  x.globalAlpha = es(ph(t, 1.6, 5)); x.save(); x.translate(-lw / 2, -lh / 2); x.scale(lw / (BB[2] - BB[0]), lw / (BB[2] - BB[0])); x.translate(-BB[0], -BB[1]); x.shadowColor = 'rgba(40,16,0,.55)'; x.shadowBlur = 40 * U; x.shadowOffsetY = 12 * U; x.fillStyle = '#ecd2a4'; x.fill(CARTE); x.restore(); x.globalAlpha = 1;
+  const R = PTS[0].pas * lw * .46, on = t - 8.2;
+  const Z = PTS.map(p => { const e = es(cl(F * 1.75 - p.d * .28 - Math.hypot(p.u - .5, p.v - .5) * .75)), a = p.sx * W * (V ? .8 : .45), b = p.sy * H * .8, c = (p.u - .5) * lw, d = (p.v - .5) * lh, ar = Math.sin(e * Math.PI) * p.sx * W * .16, bo = (1 - e); return [mx(a, c, e) + ar, mx(b, d, e) + Math.sin(t * 17 + p.r) * R * .16 * bo, p, e]; }).filter(z => Math.abs(z[0]) * zo < W * .56 && z[1] * zo > -H * .56 && z[1] * zo < H * .62).sort((a, b) => a[1] - b[1]);
+  x.fillStyle = 'rgba(40,18,4,.3)'; for (const z of Z) { x.beginPath(); x.ellipse(z[0] + R * .55, z[1] + R * .6, R * 1.1, R * .6, .5, 0, 7); x.fill(); }
+  for (const [a, b, p, e] of Z) { const lev = eo(cl((on - Math.hypot(p.u - .5, p.v - .5) * 1.9) / .45)), s = Math.sin(t * 17 + p.r) * (1 - e);
+    if (lev < .98) { x.fillStyle = p.c; x.beginPath(); x.ellipse(a, b, R * .98, R * .6, s * .3, 0, 7); x.fill(); if (e < .9) { x.fillStyle = p.p; x.beginPath(); x.arc(a - R * .85, b - s * R * .6, R * .22, 0, 7); x.arc(a + R * .85, b + s * R * .6, R * .22, 0, 7); x.fill(); } x.fillStyle = p.p; x.beginPath(); x.arc(a, b - R * .1, R * .5, 0, 7); x.fill(); x.fillStyle = '#1b1210'; x.beginPath(); x.arc(a, b - R * .02, R * .4, 0, 7); x.fill(); }
+    if (lev > 0) { const q = R * 1.02 * lev, o = Math.sin(on * 5 - p.u * 9 - p.v * 4) * R * .1; x.fillStyle = p.k; x.fillRect(a - q, b - q + o, q * 2, q * 2); x.fillStyle = `rgba(255,255,255,${.08 + .1 * Math.sin(on * 5 - p.u * 9)})`; x.fillRect(a - q, b - q + o, q * 2, q * .5); } }
+  // Paki au centre : il court en tête, puis plante le drapeau
+  const g = es(ph(t, 5.6, 7)), py = mx(-.02 * H, 0, g), pl = eo(ph(t, 7, 7.5)), RP = R * 1.5; x.strokeStyle = 'rgba(255,255,255,.9)'; x.lineWidth = 3 * U; if (pl > 0) for (let i = 0; i < 3; i++) { const k = ph(t, 7.3 + i * .22, 8.5 + i * .22); if (k > 0 && k < 1) { x.globalAlpha = 1 - k; x.beginPath(); x.arc(0, 0, k * lw * .42, 0, 7); x.stroke(); } } x.globalAlpha = 1;
+  x.fillStyle = 'rgba(40,18,4,.4)'; x.beginPath(); x.ellipse(RP * .6, py + RP * .7, RP * 1.2, RP * .7, .5, 0, 7); x.fill(); x.fillStyle = '#2f6fd0'; x.beginPath(); x.ellipse(0, py, RP * 1.1, RP * .7, 0, 0, 7); x.fill(); x.fillStyle = '#7a4a2e'; x.beginPath(); x.arc(0, py - RP * .1, RP * .58, 0, 7); x.fill(); x.fillStyle = '#1b1413'; x.beginPath(); x.arc(0, py, RP * .47, 0, 7); x.fill();
+  const hd = mx(R * 5.5, lw * .115, pl), hp = hd * 1.9, le = Math.sin(ph(t, 6.2, 7) * Math.PI) * hd * .5; hampe(RP * .9, py - hp - le, py + RP * .3 - le * .8, Math.max(3 * U, hd * .035)); drapeau(RP * .9 + 1, py - hp - le + hd * .03, hd, t, .8); x.restore();
+  const v = x.createRadialGradient(cx, cy, H * .35, cx, cy, Math.hypot(W, H) * .58); v.addColorStop(0, 'rgba(8,20,50,0)'); v.addColorStop(1, 'rgba(8,20,50,.55)'); x.fillStyle = v; x.fillRect(0, 0, W, H);
+}
+/* ---- signature : « Bientôt… Le Contenu local » ---- */
+function or(y, h) { const g = x.createLinearGradient(0, y - h, 0, y); g.addColorStop(0, '#fff3c4'); g.addColorStop(.45, '#e9c04f'); g.addColorStop(.55, '#b98a22'); g.addColorStop(1, '#f6dc8a'); return g; }
+function fin(t) { const k = es(ph(t, 0, .7)); x.fillStyle = `rgba(9,28,68,${k * .84})`; x.fillRect(0, 0, W, H); const a = eo(ph(t, .35, 1)), b = eo(ph(t, 1.35, 2.1)), y = H * (V ? .43 : .44); x.textAlign = 'center'; x.textBaseline = 'alphabetic'; x.globalAlpha = a; x.fillStyle = '#fff'; x.font = `700 ${(V ? 104 : 92) * U}px P`; x.fillText('Bientôt', W / 2, y - 60 * U + (1 - a) * 40 * U); x.globalAlpha = b; const fs = (V ? 124 : 176) * U; x.font = `700 ${fs}px C`; x.fillStyle = or(y + 110 * U, fs * .75); x.fillText('Le Contenu local', W / 2, y + 110 * U + (1 - b) * 40 * U); const l = eo(ph(t, 2.2, 2.9)), L = IM.logo, lw = 330 * U; x.globalAlpha = l; x.drawImage(L, W / 2 - lw / 2, y + 230 * U, lw, lw * L.height / L.width); x.globalAlpha = 1; }
+function draw(t) { x.setTransform(1, 0, 0, 1, 0, 0); if (t < 15.6) course(t); else drone(t - 15.6); const f = 1 - Math.abs(t - 15.6) / .35; if (f > 0) { x.fillStyle = `rgba(255,240,205,${f})`; x.fillRect(0, 0, W, H); } if (t > 25.8) fin(t - 25.8); }
+window.pret = (async () => { for (const [k, f] of Object.entries(PERSO)) { const i = new Image(); i.src = `../../assets/pedago/${f}.webp`; await i.decode(); IM[k] = i; } IM.logo = new Image(); IM.logo.src = '../../assets/logo_armp_white.png'; await IM.logo.decode(); await Promise.all([document.fonts.load('700 40px P'), document.fonts.load('700 40px C')]); prepare((await (await fetch('../../assets/rdc.json')).json()).d); if (q.get('t')) draw(+q.get('t')); return PTS.length; })();
+</script>
