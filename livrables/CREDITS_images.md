@@ -57,3 +57,4 @@ Personnages, chaussure et vues du ciel (`assets/course/plans3d/`) : images de sy
 - `livrables/bloc_trois_autorites/` : photos officielles seulement cadrées, sans retouche.
 - `assets/pedago/champions_locaux*.jpg` : coupe et lettres 3D avec le drapeau national noué, créées par IA (générateur d’images Figma).
 - `assets/pedago/champions_portrait*.jpg`, `champions_paysage*.jpg` : décors avec coupe 3D, créés par IA (générateur d’images Figma). Icônes des secteurs : Lucide (licence ISC).
+- `assets/pedago/secteurs_3d*.webp` : 16 icônes dorées 3D créées par IA (générateur d’images Figma). `assets/officiel/*_detoure.webp` : photos officielles détourées, visages non modifiés.
