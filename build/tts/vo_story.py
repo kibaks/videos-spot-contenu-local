@@ -14,7 +14,7 @@ TEXTS = [
  'Car désormais, les autorités contractantes intègrent le Contenu local dans la commande publique.',
  'Entreprises nationales et étrangères bâtissent des partenariats durables et partagent leur savoir-faire.',
  'Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.',
- 'À compter du 30 décembre 2026, préparons-nous à faire de cette réforme une réalité.',
+ 'Depuis le 30 décembre 2026, la loi est en vigueur. Faisons de cette réforme une réalité !',
  'Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises, la régulation du Contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.',
  'À l’image de Mputu, faisons grandir nos talents et nos entreprises.',
  'Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.',
@@ -64,6 +64,7 @@ if __name__ == '__main__':
                 x, r = sf.read(os.path.join(CLONE, f'{i:02d}.wav'), dtype='float32')
                 if x.ndim > 1: x = x.mean(1)
                 idx = np.where(np.abs(x) > 0.01)[0]; x = x[max(0, idx[0] - 240): idx[-1] + 1200]
+                x = vo2.creneau(x, r, os.path.join(CLONE, f'{i:02d}.duree'))
                 segs.append(np.interp(np.arange(0, len(x), r / SR), np.arange(len(x)), x).astype(np.float32))
         else:
             segs = [tts(speakable(t), ls) for t in TEXTS]

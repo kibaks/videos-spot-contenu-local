@@ -22,7 +22,7 @@ TEXTS = {
   'Autorités contractantes, intégrez le Contenu local dans la commande publique.',
   'Entreprises nationales et étrangères, respectez vos obligations et bâtissez des partenariats durables.',
   'Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.',
-  'À compter du 30 décembre 2026, préparons-nous à faire de cette réforme une réalité.',
+  'Depuis le 30 décembre 2026, la loi est en vigueur. Faisons de cette réforme une réalité !',
   'Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises, la régulation du Contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.',
   'Ensemble, construisons une économie plus forte, plus inclusive et plus compétitive.',
   'Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.',
@@ -32,11 +32,11 @@ TEXTS = {
   'Entrepreneurs congolais, saisissez les nouvelles opportunités.',
   'Autorités contractantes, intégrez le Contenu local dans la commande publique.',
   'Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.',
-  'Dès le 30 décembre 2026, informez-vous auprès de l’ARMP et de l’ARSP.',
+  'La loi est en vigueur : informez-vous auprès de l’ARMP et de l’ARSP.',
   'Pour l’émergence de la classe moyenne, créons des champions locaux.'],
  'caps15': [
   'Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous.',
-  'Entrée en vigueur : le 30 décembre 2026.',
+  'La loi est entrée en vigueur le 30 décembre 2026.',
   'Pour l’émergence de la classe moyenne, créons des champions locaux.'],
 }
 CFG = {'main90': dict(fixed=True, lead=0.8, pause=0.7, tail=3.0, lens=[1.15, 1.12, 1.09, 1.06]),
@@ -88,10 +88,15 @@ def tts(text, ls):
 
 CLONE = os.environ.get('VOIX_CLONE')  # dossier <cut>_NN.wav de la voix clonée (accord du titulaire) ; sinon synthèse
 
+def creneau(x, r, f):   # phrase remplacée : garde la durée exacte de l'ancienne (fichier .duree), pour ne pas décaler le montage
+    if not os.path.exists(f): return x
+    n = int(round(float(open(f).read()) * r)); return x[:n] if len(x) >= n else np.concatenate([x, np.zeros(n - len(x), x.dtype)])
+
 def load_clone(cut, i, speed=1.0):
     x, r = sf.read(os.path.join(CLONE, f'{cut}_{i:02d}.wav'), dtype='float32')
     if x.ndim > 1: x = x.mean(1)
     idx = np.where(np.abs(x) > 0.01)[0]; x = x[max(0, idx[0] - 240): idx[-1] + 1200]
+    x = creneau(x, r, os.path.join(CLONE, f'{cut}_{i:02d}.duree'))
     if speed != 1.0:   # léger resserrement du débit, timbre conservé
         tmp = os.path.join(HERE, '_c.wav'); sf.write(tmp, x, r)
         subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', tmp, '-af', f'atempo={speed}', tmp + '.wav'], check=True)

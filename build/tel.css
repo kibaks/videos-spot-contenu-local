@@ -26,3 +26,7 @@
 .tel .slogan1{font-size:92px}.tel .slogan2{font-size:47px;padding:0 20px}.tel .endlogo .afull{--w:920px}.tel .msg{font-size:45px;line-height:1.25;padding:0 60px;font-weight:500}.tel .url{font-size:84px}.tel .ctc{font-size:43px;padding:0 30px}
 .tel .tA,.tel .tB{font-size:32px}.tel .lab text{font-size:31px}
 .tel .title .hl{white-space:nowrap}.tel .kicker,.tel .lead{text-wrap:balance}
+
+/* logo et slogan de fin remontés : ne touchent plus le sous-titre */
+.end{bottom:430px!important}
+.end .cllogo{width:700px!important}

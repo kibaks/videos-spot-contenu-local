@@ -115,8 +115,8 @@
   },
   "date": {
    "kicker": "Entrée en vigueur",
-   "title": "À compter du <span class=\"hl\">30 décembre 2026</span>",
-   "lead": "Préparons-nous à faire de cette réforme une réalité."
+   "title": "La loi est <span class=\"hl\">en vigueur</span>",
+   "lead": "Depuis le 30 décembre 2026. Faisons de cette réforme une réalité !"
   },
   "ensemble": {
    "kicker": "Ensemble",
@@ -155,7 +155,7 @@
   },
   "tv_date": {
    "kicker": "Entrée en vigueur",
-   "title": "Dès le <span class=\"hl\">30 décembre 2026</span>",
+   "title": "La loi est <span class=\"hl\">en vigueur</span>",
    "lead": "Informez-vous auprès de l’ARMP (secteur public) et de l’ARSP (secteur privé)."
   },
   "cap_ent": {
@@ -169,8 +169,8 @@
   },
   "cap_date": {
    "kicker": "Loi n° 26/018 sur le Contenu local",
-   "title": "Entrée en vigueur le <span class=\"hl\">30 décembre 2026</span>",
-   "lead": "Informez-vous et préparez-vous à respecter vos obligations."
+   "title": "La loi est <span class=\"hl\">en vigueur</span>",
+   "lead": "Informez-vous et respectez vos obligations."
   },
   "st1": {
    "kicker": "Kinshasa · République démocratique du Congo",
@@ -267,15 +267,15 @@
    ],
    [
     9.93,
-    15.8
+    15.81
    ],
    [
-    15.82,
+    15.83,
     21.3
    ],
    [
     21.32,
-    26.35
+    26.36
    ],
    [
     26.41,
@@ -286,28 +286,28 @@
     35.01
    ],
    [
-    35.06,
-    39.12
+    35.07,
+    39.13
    ],
    [
-    39.14,
+    39.15,
     42.1
    ],
    [
-    42.15,
-    46.45
+    42.16,
+    46.46
    ],
    [
-    46.5,
-    52.46
+    46.51,
+    52.47
    ],
    [
     52.52,
     57.47
    ],
    [
-    57.52,
-    63.14
+    57.53,
+    63.13
    ],
    [
     63.19,
@@ -315,11 +315,11 @@
    ],
    [
     67.69,
-    70.5
+    70.49
    ],
    [
-    70.52,
-    75.96
+    70.51,
+    75.95
    ],
    [
     76.01,
@@ -345,18 +345,18 @@
    ],
    [
     7.92,
-    11.2
+    11.21
    ],
    [
-    11.23,
+    11.24,
     15.34
    ],
    [
-    15.37,
-    20.15
+    15.38,
+    20.16
    ],
    [
-    20.18,
+    20.2,
     24.95
    ],
    [
@@ -459,11 +459,11 @@
    4.92,
    9.53,
    26.01,
-   34.66,
-   41.75,
-   46.1,
+   34.67,
+   41.76,
+   46.11,
    52.12,
-   57.12,
+   57.13,
    62.79,
    75.61,
    80.71
@@ -471,9 +471,9 @@
   "tv30": [
    0.0,
    7.52,
-   10.83,
-   14.97,
-   19.78,
+   10.84,
+   14.98,
+   19.8,
    24.58
   ],
   "caps15": [
@@ -524,12 +524,12 @@
    "Entrepreneurs congolais, saisissez les nouvelles opportunités.",
    "Autorités contractantes, intégrez le Contenu local dans la commande publique.",
    "Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.",
-   "Dès le 30 décembre 2026, informez-vous auprès de l’ARMP et de l’ARSP.",
+   "La loi est en vigueur : informez-vous auprès de l’ARMP et de l’ARSP.",
    "Pour l’émergence de la classe moyenne, créons des champions locaux."
   ],
   "caps15": [
    "Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous.",
-   "Entrée en vigueur : le 30 décembre 2026.",
+   "La loi est entrée en vigueur le 30 décembre 2026.",
    "Pour l’émergence de la classe moyenne, créons des champions locaux."
   ],
   "main90": [
@@ -545,7 +545,7 @@
    "Autorités contractantes, intégrez le Contenu local dans la commande publique.",
    "Entreprises nationales et étrangères, respectez vos obligations et bâtissez des partenariats durables.",
    "Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.",
-   "À compter du 30 décembre 2026, préparons-nous à faire de cette réforme une réalité.",
+   "Depuis le 30 décembre 2026, la loi est en vigueur. Faisons de cette réforme une réalité !",
    "Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat",
    "et du Développement des Petites et Moyennes Entreprises,",
    "la régulation du Contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.",
@@ -565,7 +565,7 @@
    "Car désormais, les autorités contractantes intègrent le Contenu local dans la commande publique.",
    "Entreprises nationales et étrangères bâtissent des partenariats durables et partagent leur savoir-faire.",
    "Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.",
-   "À compter du 30 décembre 2026, préparons-nous à faire de cette réforme une réalité.",
+   "Depuis le 30 décembre 2026, la loi est en vigueur. Faisons de cette réforme une réalité !",
    "Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat",
    "et du Développement des Petites et Moyennes Entreprises,",
    "la régulation du Contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.",

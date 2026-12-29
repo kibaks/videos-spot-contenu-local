@@ -7,15 +7,15 @@ Le Congo est riche de ses ressources, de ses talents et de ses entreprises.
 Cette richesse doit devenir emplois, opportunités et prospérité pour notre nation.
 
 3
-00:00:09,930 --> 00:00:15,800
+00:00:09,930 --> 00:00:15,810
 Sous la vision de Son Excellence Monsieur le Président de la République, Chef de l’État,
 
 4
-00:00:15,820 --> 00:00:21,300
+00:00:15,830 --> 00:00:21,300
 matérialisée par Son Excellence Madame la Première Ministre, Chef du Gouvernement,
 
 5
-00:00:21,320 --> 00:00:26,350
+00:00:21,320 --> 00:00:26,360
 la RDC s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le Contenu local.
 
 6
@@ -27,19 +27,19 @@ Le Contenu local, c’est promouvoir nos entreprises, valoriser nos compétences
 produire localement, créer des emplois et transférer les technologies.
 
 8
-00:00:35,060 --> 00:00:39,120
+00:00:35,070 --> 00:00:39,130
 Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous :
 
 9
-00:00:39,140 --> 00:00:42,100
+00:00:39,150 --> 00:00:42,100
 formalisez-vous et renforcez votre compétitivité.
 
 10
-00:00:42,150 --> 00:00:46,450
+00:00:42,160 --> 00:00:46,460
 Autorités contractantes, intégrez le Contenu local dans la commande publique.
 
 11
-00:00:46,500 --> 00:00:52,460
+00:00:46,510 --> 00:00:52,470
 Entreprises nationales et étrangères, respectez vos obligations et bâtissez des partenariats durables.
 
 12
@@ -47,19 +47,19 @@ Entreprises nationales et étrangères, respectez vos obligations et bâtissez d
 Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.
 
 13
-00:00:57,520 --> 00:01:03,140
-À compter du 30 décembre 2026, préparons-nous à faire de cette réforme une réalité.
+00:00:57,530 --> 00:01:03,130
+Depuis le 30 décembre 2026, la loi est en vigueur. Faisons de cette réforme une réalité !
 
 14
 00:01:03,190 --> 00:01:07,670
 Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat
 
 15
-00:01:07,690 --> 00:01:10,500
+00:01:07,690 --> 00:01:10,490
 et du Développement des Petites et Moyennes Entreprises,
 
 16
-00:01:10,520 --> 00:01:15,960
+00:01:10,510 --> 00:01:15,950
 la régulation du Contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.
 
 17

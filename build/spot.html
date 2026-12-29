@@ -188,7 +188,7 @@ html,body{background:#000;overflow:hidden}
 /* logo officiel ARMP « République démocratique du Congo · Primature » : vecteurs extraits tels quels de la charte (papier en-tête) */
 .afull{display:block;width:var(--w)}.afull img{display:block;width:100%;height:auto}
 .f169 .endlogo .afull{--w:820px}.f916 .endlogo .afull{--w:840px}.f11 .endlogo .afull{--w:640px}
-.endlogo .afull img{width:100%!important}.end .ribbon{margin-left:auto!important;margin-right:auto!important;transform-origin:50% 50%!important}
+.endlogo .afull img{width:100%!important}.cllogo{display:block;margin:0 auto 26px}.f169 .cllogo{width:640px}.f916 .cllogo{width:760px}.f11 .cllogo{width:620px}.end .ribbon{margin-left:auto!important;margin-right:auto!important;transform-origin:50% 50%!important}
 .f169 .half .afull{--w:560px}.f916 .half .afull{--w:560px}.f11 .half .afull{--w:430px}
 .lg-arsp img{height:100%;width:auto}
 .pat .pk{position:absolute;left:0;right:0;text-align:center;z-index:3}
@@ -770,17 +770,19 @@ SCENES.photo = (T)=>{
 /* 12. Fin : slogan + logo */
 SCENES.fin = (T)=>{
   const n=el(`<section class="scene bg-white"><div class="end">
-     <div class="sl"><div class="slogan1">${T.s1||L.ui.fin.s1}</div><div class="ribbon"></div><div class="slogan2">${T.s2||L.ui.fin.s2}</div></div>
+     <div class="sl">${L.lang==='fr'?'<img class="cllogo" src="../livrables/logo_contenu_local/contenu_local_vertical.svg">':''}<div class="slogan1"${L.lang==='fr'?' style="display:none"':''}>${T.s1||L.ui.fin.s1}</div><div class="ribbon"${L.lang==="fr"?` style="display:none"`:""}></div><div class="slogan2">${T.s2||L.ui.fin.s2}</div></div>
    </div>
    <div class="endlogo">${logoHTML('armpfull')}<div class="msg">${T.msg||L.ui.fin.msg}</div><div class="url">${(L.ui.fin.site||'armp-rdc.cd')}</div><div class="ctc">${L.ui.fin.contact||''}</div></div>
   </section>`);
   const wm=bgWM(n,'#1d4d93');
   const sl=n.querySelector('.sl'), s1=n.querySelector('.slogan1'), rb=n.querySelector('.ribbon'), s2=n.querySelector('.slogan2'), lg=n.querySelector('.endlogo');
+  const cll=n.querySelector('.cllogo');
   const w2=splitWords(s2); const ls=[...s1.textContent].map(c=>c);
   s1.innerHTML=ls.map(c=>`<span class="w">${c===' '?'&nbsp;':c}</span>`).join(''); const w1=[...s1.querySelectorAll('.w')];
   return {node:n, update(lt,dur){
     const tl=T.logoAt!==undefined?T.logoAt:dur-7.4;
     wordsIn(w1, lt, .2, .035, .5, 30);
+    if(cll){const q=pr(lt,.1,.75);cll.style.opacity=cl(q*2);cll.style.transform=`scale(${q<=0?0.001:lerp(.82,1,eback(q))})`;}
     rb.style.transform=`scaleX(${eo(pr(lt,.8,1.5))})`;
     wordsIn(w2, lt, .75, .05, .45, 20);
     // slogan moves up and fades when logo comes
