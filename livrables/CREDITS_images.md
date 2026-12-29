@@ -44,3 +44,7 @@ Police Roboto Condensed : licence SIL Open Font License (Google Fonts).
 | Équipe et fondatrice de startup | images générées par IA (Z-Image-Turbo), personnages fictifs | agrandies (Real-ESRGAN) |
 | Mputu (affiche « opportunités ») | image générée par IA, personnage fictif | agrandie (Real-ESRGAN) |
 | Décors des mises en situation | générés par IA (Z-Image-Turbo, licence Apache 2.0) | personnes et lieux fictifs ; visuels incrustés en perspective |
+
+## Spot « La course de Paki », version cinéma
+
+Décors, foule et planches de course (`assets/course/plans/`) : illustrations créées par intelligence artificielle dans Figma. Toutes les personnes sont fictives. Le drapeau est redessiné (`build/course/drapeau.js`). Montage en calques : `build/course/cinema.py` ; vue de drone : `build/course/course.html` ; son : `build/course/son.py`.
