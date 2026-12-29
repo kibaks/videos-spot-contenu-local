@@ -1,0 +1,3 @@
+// node export.js <dossier> : PNG transparents du bloc, pour Word, PowerPoint, Canva… (serveur web à la racine, port 8765)
+const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch(), p = await b.newPage({ deviceScaleFactor: 2, viewport: { width: 1300, height: 420 } }); for (const [f, n] of [[0, 'fond_clair'], [1, 'fond_bleu']]) { await p.goto(`http://localhost:8765/build/autorites/planche.html?fonce=${f}`); await p.evaluate(() => window.pret); await p.locator('#b').screenshot({ path: `${process.argv[2]}/trois_autorites_${n}.png`, omitBackground: true }); } await b.close(); })();

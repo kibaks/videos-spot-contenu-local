@@ -52,3 +52,6 @@ Décors, foule et planches de course (`assets/course/plans/`) : illustrations cr
 ### Version 3D réaliste
 
 Personnages, chaussure et vues du ciel (`assets/course/plans3d/`) : images de synthèse réalistes créées par intelligence artificielle dans Figma ; personnes fictives. La foulée est calculée articulation par articulation (`build/course/cinema.py`, `STYLE=3d`, `FMT=9x16` pour le téléphone).
+
+- `assets/pedago/prod_ia.webp` : illustration de l’intelligence artificielle, créée par IA (générateur d’images Figma). `kisembo_entier.webp` : personnage fictif, manche et main gauche complétées.
+- `livrables/bloc_trois_autorites/` : photos officielles seulement cadrées, sans retouche.
