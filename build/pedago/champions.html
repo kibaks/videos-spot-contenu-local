@@ -3,24 +3,24 @@
 *{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 #s{position:relative;overflow:hidden;background:linear-gradient(180deg,#022b66 0%,#012961 45%,#02255a 100%);color:#fff;font:500 22px/1.35 P}#s>*{position:absolute}
 .tete{left:0;right:0;top:0;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 44px}
-.coupe{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 1.8%,#000 98.2%,transparent),linear-gradient(180deg,transparent 4%,#000 8%,#000 90%,transparent 99%);-webkit-mask-composite:source-in;mask-composite:intersect}
+.decor{max-width:none}.voile{pointer-events:none}.sec{text-align:center;white-space:nowrap;color:#fff;font-weight:600;line-height:1.18}.sec svg{display:block;margin:0 auto 7px;fill:none;stroke:#f2bd35;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 @font-face{font-family:Cinzel;font-weight:900;src:url(../node_modules/@fontsource/cinzel/files/cinzel-latin-900-normal.woff2)}h1{font-family:Cinzel;font-weight:900;text-transform:uppercase;letter-spacing:.01em;line-height:1;text-align:center;white-space:nowrap}.sous{text-align:center}.slo{text-align:center;font-weight:600;line-height:1.24;letter-spacing:-.01em}.slo b{color:#f2bd35;font-weight:800;font-size:1.16em}
-.lev{display:flex;justify-content:space-between;align-items:center;border-top:1.5px solid #f2bd35;border-bottom:1.5px solid #f2bd35;padding:13px 4px;font-weight:600;white-space:nowrap}.lev i{width:7px;height:7px;background:#f2bd35;transform:rotate(45deg)}
 .pied{left:0;right:0;bottom:0;background:#fff;color:#0f2c5c;display:flex;align-items:center;justify-content:space-between;padding:0 44px;font-size:15.5px;line-height:1.4;white-space:nowrap}.pied .r{color:#d1000c;font-weight:800;font-size:18px}.pied b{font-weight:800}.pied .c{text-align:right}.pied .c b{font-size:23px;color:#1d4d93}
-</style><body><div id="s"></div><script src="../autorites/autorites.js"></script><script>
-// Affiche « Champions locaux » : ?f=a2|post|ecran. Les trois autorités en grand, la coupe, la présentation du Contenu local et le slogan.
-const f=new URLSearchParams(location.search).get('f')||'a2',O='../../assets/officiel/',LG='../../livrables/logo_contenu_local/contenu_local_horizontal.svg';
-const V={a2:{w:1000,h:1414,t:106,d:158,ax:66,ay:126,h1:[0,394,1000,66],so:[60,470,880,22.5],c:[146,466,708],sl:[0,1130,1000,35],le:[60,1244,880,21],p:94},
- post:{w:1000,h:1250,t:94,d:132,ax:138,ay:110,h1:[0,336,1000,60],so:[60,406,880,22],c:[136,396,728],sl:[0,1062,1000,36],le:null,p:82},
- ecran:{w:1778,h:1000,t:106,d:150,ax:46,ay:138,h1:[72,414,840,72],so:[72,506,820,23.5],c:[925,104,820],sl:[72,592,860,39],le:[72,752,800,21],p:92}}[f],g=f==='ecran';
-const st=(x,y,w,fs)=>`left:${x}px;top:${y}px;width:${w}px;font-size:${fs}px;${g?'text-align:left;':''}`,S=document.getElementById('s');S.style.width=V.w+'px';S.style.height=V.h+'px';
-S.innerHTML=`<img class="coupe" src="../../assets/pedago/champions_locaux${new URLSearchParams(location.search).get('hd')?'_hd':''}.jpg" style="left:${V.c[0]}px;top:${V.c[1]}px;width:${V.c[2]}px">
-${[0,1].map(k=>`<div class="fondu" style="left:${V.c[0]+(k?V.c[2]*.86:-6)}px;top:${V.c[1]}px;width:${V.c[2]*.14+6}px;height:${V.c[2]*.56}px;background:linear-gradient(${k?270:90}deg,#01295f 8%,#01295f00);-webkit-mask-image:linear-gradient(#000 75%,transparent)"></div>`).join('')}${[0,1].map(k=>`<div class="fondu" style="left:${V.c[0]+(k?V.c[2]*.8:-6)}px;top:${V.c[1]+V.c[2]*.835}px;width:${V.c[2]*.2+6}px;height:${V.c[2]*.165}px;background:linear-gradient(${k?270:90}deg,#022759 12%,#02275900)"></div>`).join('')}
-<div class="tete" style="height:${V.t}px"><img src="${O}armp_officiel_primature.svg" height="${V.t*.8}"><img src="${LG}" height="${V.t*.72}"></div>
+</style><body><div id="s"></div><script src="../autorites/autorites.js"></script><script src="champions_secteurs.js"></script><script>
+// Affiche « Champions locaux » : ?f=a2|post|ecran[&hd=1]. La coupe fait partie du décor ; 16 secteurs autour d'elle ; les trois autorités en grand.
+const Q=new URLSearchParams(location.search),f=Q.get('f')||'a2',O='../../assets/officiel/',LG='../../livrables/logo_contenu_local/contenu_local_horizontal.svg',hd=Q.get('hd')?'_hd':'';
+const V={a2:{w:1000,h:1414,t:106,d:158,ax:66,ay:124,h1:[0,392,1000,66],so:[0,470,1000,19.5],o:212,sl:[0,1168,1000,42],p:94},
+ post:{w:1000,h:1250,t:94,d:122,ax:165,ay:106,h1:[0,308,1000,58],so:[0,376,1000,19.5],o:104,sl:[0,1052,1000,38],p:82},
+ ecran:{w:1778,h:1000,t:106,d:132,ax:62,ay:126,h1:[72,350,840,66],so:[72,428,760,22],o:60,sl:[72,748,840,37.5],p:92}}[f],g=f==='ecran',K=1000/1344;
+const st=(x,y,w,fs)=>`left:${x}px;top:${y}px;width:${w}px;font-size:${fs}px;${g?'text-align:left;':''}`,S=document.getElementById('s');S.style.width=V.w+'px';S.style.height=V.h+'px';S.style.background='#02255a';
+const sec=([p,t],x,y,w,z,fs)=>`<div class="sec" style="left:${x}px;top:${y}px;width:${w}px;font-size:${fs}px"><svg width="${z}" height="${z}" viewBox="0 0 24 24">${p}</svg>${t}</div>`;
+const secteurs=g?SECTEURS16.map((s,i)=>sec(s,44+(i%8)*106,516+Math.floor(i/8)*102,106,42,12.6)).join(''):SECTEURS16.map((s,i)=>{const d=i>7,k=i%8,c=k%2,r=k>>1,e=[0,0,0,-6][r];return sec(s,d?(c?826+e*0:680):(c?180+e:34),V.o+322+r*92,140,50,15.8)}).join('');
+S.innerHTML=(g?`<img class="decor" src="../../assets/pedago/champions_paysage${hd}.jpg" style="left:0;top:${V.o}px;width:1778px">`:`<img class="decor" src="../../assets/pedago/champions_portrait${hd}.jpg" style="left:0;top:${V.o-240*K}px;width:1000px">`)
++(g?'':`<div class="voile" style="left:0;right:0;bottom:${V.p}px;height:210px;background:linear-gradient(#02205000,#021f4ed8 55%)"></div>`)
++`<div class="tete" style="height:${V.t}px"><img src="${O}armp_officiel_primature.svg" height="${V.t*.8}"><img src="${LG}" height="${V.t*.72}"></div>
 <div style="left:${V.ax}px;top:${V.ay}px">${AUTORITES(V.d,{fonce:true})}</div>
-<h1 style="${st(...V.h1)}">Le Contenu local</h1><p class="sous" style="${st(...V.so)}">Produire, acheter, employer et investir au Congo, avec les Congolais.</p>
-<div class="slo" style="${st(...V.sl)}">Pour l’émergence de la classe moyenne,<br><b>créons des champions locaux</b></div>
-${V.le?`<div class="lev" style="left:${V.le[0]}px;top:${V.le[1]}px;width:${V.le[2]}px;font-size:${V.le[3]}px">${['Biens','Services','Main-d’œuvre','Technologie','Capital'].join('<i></i>').replace(/([^<>]+)(<i>|$)/g,'<span>$1</span>$2')}</div>`:''}
+<h1 style="${st(...V.h1)}">Le Contenu local</h1><p class="sous" style="${st(...V.so)}">Priorité aux biens, aux services, à la main-d’œuvre, à la technologie et au capital congolais</p>
+${secteurs}<div class="slo" style="${st(...V.sl)}">Pour l’émergence de la classe moyenne,<br><b>créons des champions locaux</b></div>
 <div class="pied" style="height:${V.p}px"><div><div class="r">La loi est en vigueur depuis le 30 décembre 2026</div><b>Loi n° 26/018 du 30 juin 2026</b></div><img src="${O}arsp.svg" height="44"><div class="c"><b>armp-rdc.cd</b><br>armpdg@armp-rdc.cd, +243 891 350 000</div></div>`;
 window.pret=(async()=>{await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode()));return [V.w,V.h]})();
 </script></body></html>
