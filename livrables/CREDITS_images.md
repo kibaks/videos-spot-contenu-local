@@ -55,3 +55,4 @@ Personnages, chaussure et vues du ciel (`assets/course/plans3d/`) : images de sy
 
 - `assets/pedago/prod_ia.webp` : illustration de l’intelligence artificielle, créée par IA (générateur d’images Figma). `kisembo_entier.webp` : personnage fictif, manche et main gauche complétées.
 - `livrables/bloc_trois_autorites/` : photos officielles seulement cadrées, sans retouche.
+- `assets/pedago/champions_locaux*.jpg` : coupe et lettres 3D avec le drapeau national noué, créées par IA (générateur d’images Figma).
