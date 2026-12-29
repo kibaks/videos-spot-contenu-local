@@ -2,7 +2,7 @@
 @font-face{font-family:P;font-weight:500;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-500-normal.woff2)}@font-face{font-family:P;font-weight:600;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}@font-face{font-family:P;font-weight:800;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2)}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 #s{position:relative;overflow:hidden;background:linear-gradient(180deg,#022b66 0%,#012961 45%,#02255a 100%);color:#fff;font:500 22px/1.35 P}#s>*{position:absolute}
-.tete{left:0;right:0;top:0;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 30px}
+.tete{left:0;right:0;top:0;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 44px}
 .decor{max-width:none}.voile{pointer-events:none}.sec{text-align:center;white-space:nowrap;color:#fff;font-weight:600;line-height:1.18}.sec i{display:block;margin:0 auto 4px}
 @font-face{font-family:Cinzel;font-weight:900;src:url(../node_modules/@fontsource/cinzel/files/cinzel-latin-900-normal.woff2)}h1{font-family:Cinzel;font-weight:900;text-transform:uppercase;letter-spacing:.01em;line-height:1;text-align:center;white-space:nowrap}.sous{text-align:center}.slo{text-align:center;font-weight:600;line-height:1.24;letter-spacing:-.01em}.slo b{color:#f2bd35;font-weight:800;font-size:1.16em}
 .pied{left:0;right:0;bottom:0;background:#fff;color:#0f2c5c;display:flex;align-items:center;justify-content:space-between;padding:0 40px;font-size:14.5px;line-height:1.35;white-space:nowrap}.pied .r{color:#d1000c;font-weight:800;font-size:17px}.pied b{font-weight:800}.pied .c{text-align:right}.pied .c b{font-size:20px;color:#1d4d93}
@@ -18,7 +18,7 @@ const sec=([,t],i,x,y,w,z,fs)=>`<div class="sec" style="left:${x}px;top:${y}px;w
 const secteurs=SECTEURS16.map((s,i)=>{const d=i>7,k=i%8,c=k%2,r=k>>1;return g?sec(s,i,44+k*106,560+(d?122:0),106,82,12.8):sec(s,i,d?(c?828:682):(c?178:32),V.se+r*(f==='a2'?110:104),140,f==='a2'?82:76,15.8)}).join('');
 S.innerHTML=`<img class="decor" src="../../assets/pedago/champions_${g?'paysage':'portrait'}${hd}.jpg" style="left:${g?0:500-912*V.k}px;top:${V.o-(g?0:620*V.k)}px;width:${(g?2490:1824)*V.k}px">`
 +(g?'':`<div class="voile" style="left:0;right:0;bottom:${V.p}px;height:110px;background:linear-gradient(#02205000,#021f4ed0 55%)"></div>`)
-+`<div class="tete" style="height:${V.t}px">${INSTITUTIONS(g?74:52)}</div>
++`<div class="tete" style="height:${V.t}px">${INSTITUTIONS(g?80:V.t*.72)}</div>
 <div class="aut" style="left:${V.b[2]}px;top:${V.b[3]}px">${AUTORITES_BUSTES(V.b[0],V.b[1],{t:V.b[4]})}</div>
 <h1 style="${st(...V.h1)}">Le Contenu local</h1><p class="sous" style="${st(...V.so)}">Biens, services, main-d’œuvre, technologie et capital congolais</p>
 ${secteurs}<div class="slo" style="${st(...V.sl)}">Pour l’émergence de la classe moyenne, créons des</div>
