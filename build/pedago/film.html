@@ -8,7 +8,7 @@
 @font-face{font-family:Cinzel;font-weight:700;src:url(../node_modules/@fontsource/cinzel/files/cinzel-latin-700-normal.woff2)}
 @font-face{font-family:Cinzel;font-weight:900;src:url(../node_modules/@fontsource/cinzel/files/cinzel-latin-900-normal.woff2)}
 *{margin:0;padding:0;box-sizing:border-box}body{background:#0f2c5c}#stage{position:relative;overflow:hidden}#stage>*{position:absolute}svg{display:block;left:0;top:0}
-</style></head><body><div id="stage"><svg id="fond"></svg><canvas id="jeu"></canvas><svg id="mid"></svg><img id="bug"><img id="l1" src="../../assets/officiel/armp_officiel_primature.svg"><img id="l2" src="../../assets/officiel/arsp.svg"><img id="l3" src="../../assets/officiel/armp_officiel_primature.svg"><svg id="dessus"></svg></div>
+</style></head><body><div id="stage"><svg id="fond"></svg><canvas id="jeu"></canvas><svg id="mid"></svg><img id="bug"><img id="l1" src="../../assets/officiel/armp_officiel_primature.svg"><img id="l2" src="../../assets/officiel/arsp.svg"><img id="l3" src="../../assets/officiel/armp_officiel_primature.svg"><img id="l4" src="../../livrables/logo_contenu_local/contenu_local_vertical.svg"><svg id="dessus"></svg></div>
 <script src="persos.js"></script><script src="kit.js"></script><script src="figures.js"></script><script src="levres.js"></script>
 <script>
 const Q=new URLSearchParams(location.search), V=Q.get('fmt')==='9x16', TAB=Q.get('fmt')==='4x3', W=V?1080:TAB?1440:1920, H=V?1920:1080, CUT=Q.get('cut')||'film', LG=Q.get('lang')||'fr', SUF=LG==='fr'?'':'_'+LG, V3=Q.get('v')==='3', KI={};
@@ -97,16 +97,23 @@ aide(t,a){ const k1=SUF?mot('p12','marches'):mot('p12','public'), k2=mot('p12','
    +acteur('kalala',[[a,'doigt'],[k1-.1,'montre']],t,{parle:1}) },
 date(t,a){ const k=mot('p13','trente'), cx=W/2, cy=V?735:322, z=V?1.12:1, n=['kavira','kisembo','kasongo','luzolo','lokwa','mputu','bahati','kalala'], xs=V?[236,652,858,135,945,330,760,540]:[487,1430,1118,330,1590,645,1275,960].map(x=>TAB?W/2+(x-960)*.78:x), hs=V?[712,700,716,570,570,605,605,655]:[582,568,545,520,520,540,540,570];
   const ray=Array.from({length:24},(_,i)=>`<path d="M0 -${V?285:290}V-${V?345:390}" transform="rotate(${i*15+(t-a)*5})" stroke="${G}" stroke-width="9" stroke-linecap="round" opacity=".5"/>`).join('');
-  return bleu(t,a)+(V?mon(t,a+.2,txt(cx,236,62,'Préparez-vous|*dès maintenant*',{w:800,c:'#fff',hl:G,a:'c',lh:1.15})):'')+`<g opacity="${pr(t,k,.4).toFixed(2)}" transform="translate(${cx},${cy})">${ray}</g>`
+  return bleu(t,a)+(V?mon(t,a+.2,txt(cx,236,62,V3?'La loi est|*en vigueur*':'Préparez-vous|*dès maintenant*',{w:800,c:'#fff',hl:G,a:'c',lh:1.15})):'')+`<g opacity="${pr(t,k,.4).toFixed(2)}" transform="translate(${cx},${cy})">${ray}</g>`
    +pop(t,Math.min(k,a+1.6)-.4,at(cx,cy,z,carte(-190,-215,380,430,{r:34})+`<path d="M-190 -105V-181A34 34 0 0 1 -156 -215H156A34 34 0 0 1 190 -181V-105Z" fill="${R}"/><rect x="-116" y="-248" width="26" height="70" rx="13" fill="${N}"/><rect x="90" y="-248" width="26" height="70" rx="13" fill="${N}"/>`+txt(0,-184,46,'DÉCEMBRE',{w:700,a:'c',c:'#fff',fam:'Cinzel'})+txt(0,-92,210,'30',{w:800,a:'c'})+txt(0,120,58,'2026',{w:800,a:'c',c:'#a8750c'})),cx,cy)
-   +n.map((m,i)=>{const h=Math.max(0,Math.sin((t-V0('p13')-3+i*.18)*5))*(t>mot('p13','preparez')?16:0); return acteur(m,[[a,{luzolo:'doigt',mputu:'pouce',kalala:'montre',bahati:'tablette',lokwa:'pouce'}[m]||'pose']],t,{x:xs[i],y:H+22-h,h:hs[i],t0:a+.1+i*.1,parle:m==='kalala'})}).join('') },
-fin(t,a){ const k=V0('f1'), k2=V0('f2'), cx=W/2, y=V?560:150; LOGO=[[l3,k2-.5,0,0,0]];
+   +n.map((m,i)=>{const h=Math.max(0,Math.sin((t-V0('p13')-3+i*.18)*5))*(t>mot('p13',V3?'appliquons':'preparez')?16:0); return acteur(m,[[a,{luzolo:'doigt',mputu:'pouce',kalala:'montre',bahati:'tablette',lokwa:'pouce'}[m]||'pose']],t,{x:xs[i],y:H+22-h,h:hs[i],t0:a+.1+i*.1,parle:m==='kalala'})}).join('') },
+fin(t,a){ if(!V3) return finAncienne(t,a); const k=V0('f1'), k2=V0('f2'), cx=W/2, u=io(pr(t,k2-.75,.7)), e=TAB?290:360, yc=V?945:640;   // le logo du Contenu local d'abord, puis celui de l'ARMP
+  LOGO=V?[[l4,a+.15,cx,240,760],[l3,k2-.4,cx,1130,480]]:[[l4,a+.15,cx-e*u,lp(110,150,u),lp(560,470,u)],[l3,k2-.3,cx+e,215,TAB?420:480]];
+  return `<rect width="${W}" height="${H}" fill="url(#fc)"/><g opacity=".5"><path d="M${cx-60} ${H*.42}h120L${cx+(V?420:560)} ${H}h-130z" fill="#cddcf2"/><path d="M${cx-250} ${H*.66}h120L${cx-(V?330:430)} ${H}h-130z" fill="#cddcf2"/></g>`
+   +(V?'':`<rect x="${cx-1.5}" y="190" width="3" height="${f(290*pr(t,k2-.3,.4))}" fill="#a9bfe0"/>`)
+   +mon(t,Math.max(a+.6,k+1),txt(cx,yc,V?46:47,'Pour l’*émergence* de la classe moyenne,|créons des *champions locaux*.',{w:600,a:'c',lh:1.35}),20)
+   +mon(t,k2+.1,txt(cx,V?1425:812,V?50:48,'armp-rdc.cd',{w:800,a:'c',c:B})+txt(cx,V?1497:882,V?28:27,'armpdg@armp-rdc.cd · +243 891 350 000',{w:600,a:'c'}),20) }
+};
+let LOGO=[];
+function finAncienne(t,a){ const k=V0('f1'), k2=V0('f2'), cx=W/2, y=V?560:150; LOGO=[[l3,k2-.5,0,0,0]];
   const u=eo(pr(t,k2-.6,.6)), y0=V?lp(840,1050,u):lp(420,568,u);
   return `<rect width="${W}" height="${H}" fill="url(#fc)"/><g opacity=".5"><path d="M${cx-60} ${H*.42}h120L${cx+(V?420:560)} ${H}h-130z" fill="#cddcf2"/><path d="M${cx-250} ${H*.66}h120L${cx-(V?330:430)} ${H}h-130z" fill="#cddcf2"/></g>`
    +mon(t,a+.2,txt(cx,y0,V?96:104,'Le Contenu local',{w:900,fam:'Cinzel',a:'c',c:B}),20)+mon(t,Math.max(a+.5,k+1),txt(cx,y0+(V?132:138),V?45:47,'Pour l’*émergence* de la classe moyenne,|créons des *champions locaux*.',{w:600,a:'c',lh:1.35}),20)
    +mon(t,k2+.1,txt(cx,y0+(V?300:310),V?52:50,'armp-rdc.cd',{w:800,a:'c',c:B})+txt(cx,y0+(V?376:382),V?28:27,'armpdg@armp-rdc.cd · +243 891 350 000',{w:600,a:'c'}),20) }
-};
-let LOGO=[];
+
 const defs=`<defs><linearGradient id="fc" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#eef4fd"/><stop offset="1" stop-color="#d3e1f5"/></linearGradient><linearGradient id="fv" x1="0" x2=".12" y1="0" y2="0"><stop offset="0" stop-color="#e3ecfa" stop-opacity="0"/><stop offset="1" stop-color="#e3ecfa"/></linearGradient><linearGradient id="fw" x1="0" y1="0" x2="0" y2="1"><stop offset=".8" stop-color="#e6eefb"/><stop offset="1" stop-color="#e6eefb" stop-opacity="0"/></linearGradient><radialGradient id="fb" cx=".35" cy=".25" r="1"><stop offset="0" stop-color="#2a63b5"/><stop offset=".5" stop-color="${B}"/><stop offset="1" stop-color="${N}"/></radialGradient></defs>`;
 // sous-titres : répliques de deux lignes au plus, minutées au prorata du texte
 const SUBS=[]; function sousTitres(){ const sz=V?46:40, mx=V?900:TAB?1080:1180; for(const L of CU.items){ if(!L.txt) continue; const parts=[]; let cur=''; for(const m of L.txt.split(/(?<=[,:.?!]) /)){ const e=cur?cur+' '+m:m; if(cur&&lignes(e,sz,600,mx).length>2){parts.push(cur);cur=m}else cur=e } parts.push(cur); for(let i=0;i<parts.length;i++) if(lignes(parts[i],sz,600,mx).length>2){ const w=parts[i].split(' '); let k=Math.ceil(w.length/2); parts.splice(i,1,w.slice(0,k).join(' '),w.slice(k).join(' ')); i-- } let c=0; const n=L.txt.length; parts.forEach((p,i)=>{ const a=L.v0+(L.v1-L.v0)*c/n; c+=p.length+1; SUBS.push([a-.05,i<parts.length-1?L.v0+(L.v1-L.v0)*c/n-.05:L.v1+.3,p,L.id]) }) } for(let i=0;i<SUBS.length-1;i++) SUBS[i][1]=Math.min(SUBS[i][1],SUBS[i+1][0]) }
@@ -116,8 +123,8 @@ function equil(s,sz,mx){ let L=lignes(s,sz,600,mx); if(L.length===2){ for(let m=
 function volet(t){ for(const s of CU.scenes.slice(1)){ const k=(t-s.t0+.32)/.64; if(k>0&&k<1){ const e=io(k), L=W*1.5+H*.4, x=-L+(W+L)*e*1.0, q=(o,w,c)=>`<path d="M${f(x+o)} ${H}L${f(x+o+H*.32)} 0H${f(x+o+w+H*.32)}L${f(x+o+w)} ${H}Z" fill="${c}"/>`; return q(-70,L-H*.32+140,G)+q(0,L-H*.32,B) } } return '' }
 function seek(t){ let i=0; while(i<CU.scenes.length-1&&t>=CU.scenes[i+1].t0) i++; const s=CU.scenes[i]; LOGO=[];
   CTX.clearRect(0,0,W,H); ETQ=''; fond.innerHTML=defs+S[s.n](t,s.t0)+(V3?article(t,s):''); mid.innerHTML=ETQ;
-  for(const m of [l1,l2,l3]) m.style.opacity=0;
-  for(const [m,k,x,y,w] of LOGO){ const q=eb(pr(t,k+.05,.42)); m.style.opacity=pr(t,k,.2); if(m===l3){ const ww=V?680:520; m.style.cssText+=`;left:${(W-ww)/2}px;top:${V?560:120}px;width:${ww}px;transform:scale(${.8+.2*q})` } else m.style.cssText+=`;left:${F.gx+x*F.gs}px;top:${F.gy+y*F.gs}px;width:${w*F.gs}px;transform:scale(${.6+.4*q})` }
+  for(const m of [l1,l2,l3,l4]) m.style.opacity=0;
+  for(const [m,k,x,y,w] of LOGO){ const q=eb(pr(t,k+.05,.42)); m.style.opacity=pr(t,k,.2); if(V3&&(m===l3||m===l4)) m.style.cssText+=`;left:${x-w/2}px;top:${y}px;width:${w}px;transform:scale(${.8+.2*q})`; else if(m===l3){ const ww=V?680:520; m.style.cssText+=`;left:${(W-ww)/2}px;top:${V?560:120}px;width:${ww}px;transform:scale(${.8+.2*q})` } else m.style.cssText+=`;left:${F.gx+x*F.gs}px;top:${F.gy+y*F.gs}px;width:${w*F.gs}px;transform:scale(${.6+.4*q})` }
   const bl=['intro','sanctions','date','sommaire'].includes(s.n); bug.style.display=s.n==='fin'?'none':''; const src='../../assets/officiel/'+(bl?'armp_blanc_charte.svg':'armp_couleur_bug.svg'); if(bug.dataset.s!==src){ bug.dataset.s=src; bug.src=BUGS[src] }
   dessus.innerHTML=soustitre(t)+volet(t)+(SUF?`<rect width="${W}" height="${V?46:34}" fill="${R}"/>`+txt(W/2,V?11:8,V?23:18,'VERSION DE TRAVAIL · TRADUCTION À VALIDER',{w:700,a:'c',c:'#fff'}):''); }
 const BUGS={};

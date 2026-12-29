@@ -41,7 +41,7 @@ const rang = (y, h, i, c, t, st) => { carte(.6, y, 8.45, h); ico(i, c, .85, y + 
 p.addSection({ title: 'Ouverture' });
 
 sl('Couverture', 'Ouverture', 'Le Contenu local', 'ACCUEIL (1 min)\nSe présenter, puis annoncer l’objectif : à la fin de la séance, chacun saura si la loi le concerne et ce qu’il doit faire.\nLa loi n° 26/018 du 30 juin 2026 est publiée au Journal officiel (numéro spécial) du 8 juillet 2026.');
-S.addText(X('expliqué par ceux qui le vivent'), { placeholder: 'sous' }); perso('kalala_montre', 2.75, 7.5, 6.55); img('logo_blanc', 11.0, .45, 1.75, .65, 'ARMP');
+S.addText(X('expliqué par ceux qui le vivent'), { placeholder: 'sous' }); perso('kalala_montre', 2.75, 7.5, 6.55); img('logo_blanc', 11.0, .45, 1.75, .65, 'ARMP'); { const [a, b] = dims('logo_cl'); img('logo_cl', 5.3, .4, 2.3, 2.3 * b / a, 'Contenu local'); }
 tx('SOUS LA VISION DU PRÉSIDENT DE LA RÉPUBLIQUE, CHEF DE L’ÉTAT', 5.3, 1.75, 7.2, .35, { fontSize: 14, bold: true, color: C.accent4 });
 S.addShape(p.ShapeType.roundRect, { x: 5.3, y: 4.95, w: 4.7, h: .62, rectRadius: .31, fill: { color: C.accent4 }, line: { type: 'none' }, objectName: 'Pastille loi' }); tx('Loi n° 26/018 du 30 juin 2026', 5.3, 4.95, 4.7, .62, { bold: true, fontSize: 18, align: 'center', valign: 'middle' });
 
@@ -172,8 +172,8 @@ sl('Contenu large', 'Agir', 'Quiz : vrai ou faux ?', 'QUIZ (3 min)\nFaire voter 
 sl('Contenu large', 'Agir', 'Quiz : les réponses', 'CORRECTION (2 min)\n1. Faux (art. 2). 2. Vrai (art. 14 et 38). 3. Faux (art. 13). 4. Vrai (art. 22 à 24).\nRevenir sur la question la moins bien réussie.'); quiz(1);
 
 
-sl('Couverture', 'Agir', [{ text: 'Préparez-vous dès maintenant', options: { fontSize: 46 } }], 'CONCLUSION (1 min)\nPour l’émergence de la classe moyenne, créons des champions locaux.\nRappeler les contacts et ouvrir les questions.');
-S.addText(X('Pour l’émergence de la classe moyenne, créons des champions locaux.'), { placeholder: 'sous' }); img('logo_blanc', 11.0, .45, 1.75, .65, 'ARMP'); tx('LA LOI ENTRE EN VIGUEUR LE 30 DÉCEMBRE 2026', 5.3, 1.75, 7.2, .35, { fontSize: 16, bold: true, color: C.accent4 });
+sl('Couverture', 'Agir', [{ text: 'Appliquons la loi, dès maintenant', options: { fontSize: 46 } }], 'CONCLUSION (1 min)\nPour l’émergence de la classe moyenne, créons des champions locaux.\nRappeler les contacts et ouvrir les questions.');
+S.addText(X('Pour l’émergence de la classe moyenne, créons des champions locaux.'), { placeholder: 'sous' }); img('logo_blanc', 11.0, .45, 1.75, .65, 'ARMP'); { const [a, b] = dims('logo_cl'); img('logo_cl', 5.3, .4, 2.3, 2.3 * b / a, 'Contenu local'); } tx('LA LOI EST ENTRÉE EN VIGUEUR LE 30 DÉCEMBRE 2026', 5.3, 1.75, 7.2, .35, { fontSize: 16, bold: true, color: C.accent4 });
 perso('mputu_pouce', 1.1, 7.5, 4.7); perso('bahati_tablette', 3.75, 7.5, 4.8); perso('kalala_doigt', 2.4, 7.5, 5.4);
 carte(5.3, 5.3, 6.9, 1.15); tx([r('armp-rdc.cd', { bold: true, fontSize: 24, color: C.accent1, breakLine: true }), r('armpdg@armp-rdc.cd · +243 891 350 000', { fontSize: 16 })], 5.6, 5.3, 6.4, 1.15, { valign: 'middle' });
 

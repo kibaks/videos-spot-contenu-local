@@ -3,7 +3,7 @@
 <script>
 // Spot « La course de Paki » : 30 s. draw(t) dessine l'image à l'instant t (secondes). ?w=1920&h=1080
 const q = new URLSearchParams(location.search), W = +(q.get('w') || 1920), H = +(q.get('h') || 1080), V = H > W, cv = document.getElementById('c'); cv.width = W; cv.height = H; const x = cv.getContext('2d', { willReadFrequently: false });
-const BL = '#1d4d93', NU = '#0b2450', OR = '#e9c04f', RO = '#e30613', DUREE = 30, U = Math.min(W, H) / 1080;
+const BL = '#1d4d93', NU = '#0b2450', OR = '#e9c04f', RO = '#e30613', DUREE = 31, U = Math.min(W, H) / 1080;
 const cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), ph = (t, a, b) => cl((t - a) / (b - a)), es = k => k * k * (3 - 2 * k), eo = k => 1 - Math.pow(1 - k, 3), mx = (a, b, k) => a + (b - a) * k;
 let sd = 7; const rnd = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
 const PERSO = { kalala: 'kalala_doigt', mputu: 'mputu_montre', luzolo: 'luzolo_montre', lokwa: 'lokwa_salut', bahati: 'bahati_montre', kavira: 'kavira_pose', kasongo: 'kasongo_pose', kisembo: 'kisembo_pose' }, IM = {};
@@ -15,7 +15,10 @@ const DR = document.createElement('canvas'); DR.width = 480; DR.height = 360;
 function etoile(g, cx, cy, r) { g.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, k = i % 2 ? r * .382 : r; g.lineTo(cx + Math.cos(a) * k, cy + Math.sin(a) * k); } g.closePath(); g.fill(); }
 { const g = DR.getContext('2d'); g.fillStyle = '#007fff'; g.fillRect(0, 0, 480, 360); g.lineCap = 'butt'; g.strokeStyle = '#f7d618'; g.lineWidth = 104; g.beginPath(); g.moveTo(-60, 405); g.lineTo(540, -45); g.stroke(); g.strokeStyle = '#ce1021'; g.lineWidth = 76; g.stroke(); g.fillStyle = '#f7d618'; etoile(g, 92, 88, 62); }
 function drapeau(px, py, h, t, v = 1) { // hampe en (px, py) = pied du tissu côté hampe, haut du tissu ; flotte vers la droite
-  const w = h * 4 / 3, n = 60; for (let i = 0; i < n; i++) { const k = i / n, a = Math.sin(k * 7 - t * 9 * v) * h * .075 * Math.min(1, k * 2.2), b = Math.cos(k * 7 - t * 9 * v); x.drawImage(DR, k * 480, 0, 480 / n + 1, 360, px + k * w * .96, py + a + k * h * .04, w / n + 1.2, h); x.fillStyle = b > 0 ? `rgba(255,255,255,${b * .16 * Math.min(1, k * 3)})` : `rgba(4,16,48,${-b * .26 * Math.min(1, k * 3)})`; x.fillRect(px + k * w * .96, py + a + k * h * .04, w / n + .6, h); } }
+  const K = Math.max(1, x.getTransform().a), hh = Math.ceil(h * K), w = Math.ceil(h * K * 1.28), m = Math.ceil(hh * .12); FL.width = w; FL.height = hh + 2 * m; const g = FL.getContext('2d');
+  for (let i = 0; i < w; i++) { const k = i / w, am = Math.min(1, k * 2.2), a = Math.sin(k * 7 - t * 9 * v) * hh * .075 * am + k * hh * .03, b = Math.cos(k * 7 - t * 9 * v); g.drawImage(DR, k * 479, 0, 1, 360, i, m + a, 1, hh); g.fillStyle = b > 0 ? `rgba(255,255,255,${b * .16 * Math.min(1, k * 3)})` : `rgba(4,16,48,${-b * .26 * Math.min(1, k * 3)})`; g.fillRect(i, m + a, 1, hh); }
+  x.drawImage(FL, px, py - m / K, w / K, FL.height / K); }
+const FL = document.createElement('canvas');
 function hampe(px, y1, y2, e) { const g = x.createLinearGradient(px - e, 0, px + e, 0); g.addColorStop(0, '#8a6a22'); g.addColorStop(.4, '#f6dc8a'); g.addColorStop(1, '#8a6a22'); x.fillStyle = g; x.fillRect(px - e / 2, y1, e, y2 - y1); x.fillStyle = '#f6dc8a'; x.beginPath(); x.arc(px, y1, e * 1.1, 0, 7); x.fill(); }
 
 /* ---- décor : aube sur la ville, route qui défile ---- */
@@ -39,7 +42,7 @@ const CLES = Object.keys(PERSO).slice(1), MASSE = [...Array(210)].map((_, i) => 
 function etiquette(txt, cx, cy, a) { if (a <= 0) return; x.save(); x.globalAlpha = a; x.translate(cx, cy + (1 - a) * 24 * U); x.font = `700 ${46 * U}px P`; const w = x.measureText(txt).width + 64 * U; x.fillStyle = 'rgba(11,36,80,.94)'; x.beginPath(); x.roundRect(-w / 2, -40 * U, w, 80 * U, 40 * U); x.fill(); x.fillStyle = '#fff'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(txt, 0, 3 * U); x.restore(); }
 function poussiere(t, f) { x.fillStyle = '#ffe2b0'; for (const p of POUS) { const k = (p[0] + t * (.35 + p[1] * .4)) % 1; x.globalAlpha = f * (1 - k) * .3; x.beginPath(); x.arc(W * (p[2] * 1.2 - .1), H * (1.02 - k * .35), (14 + p[3] * 60) * U * (.4 + k), 0, 7); x.fill(); } x.globalAlpha = 1; }
 function course(t) {
-  const rec = es(ph(t, 3.4, 15)), Hp = mx(V ? 1500 : 1330, V ? 760 : 690, rec) * (V ? W / 1080 : U), bas = mx(H * (V ? 1.16 : 1.36), H * (V ? .93 : 1.12), rec); decor(t, rec);
+  const rec = es(ph(t, 3.4, 15)), Hp = mx(V ? 1440 : 1130, V ? 860 : 690, rec) * (V ? W / 1080 : U), bas = mx(H * (V ? 1.16 : 1.36), H * (V ? 1.1 : 1.12), rec); decor(t, rec);
   // la masse, du fond vers l'avant
   const m = es(ph(t, 9, 16)); if (m > 0) for (let r = 9; r >= 0; r--) for (const p of MASSE) if (p.r === r) { const z = 1 / (1 + (r + 1.6) * .34), a = cl(m * 12 - (9 - (9 - r)) * .9 - Math.abs(p.c) * .12); if (a <= 0) continue; const h = Hp * z * .98, yy = mx(H * HZ, bas, z) + (1 - a) * h * .5; const px = W / 2 + p.c * h * .3; if (px < -h * .3 || px > W + h * .3) continue; x.globalAlpha = a; coureur(p.k, px, yy + h * .06, h, t, p.d); x.globalAlpha = 1; }
   // les sept premiers, en V derrière Paki
@@ -48,7 +51,7 @@ function course(t) {
   const f = (t * 2.7) * Math.PI, sa = -Math.abs(Math.sin(f)) * Hp * .032, im = IM.kalala, w = Hp * im.width / im.height, mxn = W / 2 + MAIN[0] * w - w * CX.kalala, my = bas - Hp + MAIN[1] * Hp + sa, hd = Hp * .3, px = mxn;
   hampe(px, my - Hp * .42, my + Hp * .2, 13 * Hp / 1000); drapeau(px + 3 * U, my - Hp * .41, hd, t, 1); coureur('kalala', W / 2, bas, Hp, t, 0);
   poussiere(t, .5 + rec * .5);
-  for (let i = 0; i < ARR.length; i++) { const a = ARR[i][2]; etiquette(ARR[i][1], W / 2, H * (V ? .845 : .9), Math.min(ph(t, a + .15, a + .45), 1 - ph(t, a + 1.25, a + 1.5))); }
+  for (let i = 0; i < ARR.length; i++) { const a = ARR[i][2]; etiquette(ARR[i][1], W / 2, H * (V ? .86 : .9), Math.min(ph(t, a + .15, a + .45), 1 - ph(t, a + 1.25, a + 1.5))); }
   if (t < 1) { x.fillStyle = `rgba(5,14,36,${1 - es(t)})`; x.fillRect(0, 0, W, H); }
 }
 let MAIN = [.75, .2];
@@ -63,7 +66,7 @@ function prepare(d) { CARTE = new Path2D(d); const n = d.match(/-?\d+(\.\d+)?/g)
   const T = document.createElement('canvas').getContext('2d'); T.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, k = (i % 2 ? .382 : 1) * .13; T.lineTo(.33 + Math.cos(a) * k, .33 + Math.sin(a) * k); } T.closePath(); for (const p of PTS) if (T.isPointInPath(p.u, p.v * lh / lw)) p.k = '#f7d618'; }
 const TERR = [...Array(160)].map(() => [rnd(), rnd(), rnd(), rnd()]);
 function drone(t) { // t = 0 au début de la séquence
-  const mont = es(ph(t, 0, 6.4)), F = es(ph(t, 2.2, 7.6)), lw = (V ? .93 : .55) * W, lh = lw * (BB[3] - BB[1]) / (BB[2] - BB[0]), zo = mx(3.1, 1, mont), cx = W / 2, cy = H * (V ? .47 : .5), av = (1 - F);
+  const mont = es(ph(t, 0, 6.4)), F = es(ph(t, 2.2, 7.6)), lw = (V ? .93 : .5) * W, lh = lw * (BB[3] - BB[1]) / (BB[2] - BB[0]), zo = mx(3.1, 1, mont), cx = W / 2, cy = H * (V ? .47 : .5), av = (1 - F);
   x.fillStyle = '#b9824f'; x.fillRect(0, 0, W, H); x.save(); x.translate(cx, cy); x.scale(zo, zo);
   const def = (t * .05 * (1 - F * .9)); for (const p of TERR) { const py = ((p[1] + def * (1 - mont * .6)) % 1 - .5) * 2.4 * H; x.fillStyle = p[2] > .5 ? 'rgba(120,150,70,.4)' : 'rgba(150,95,50,.35)'; x.beginPath(); x.ellipse((p[0] - .5) * 2.4 * W, py, (40 + p[3] * 170) * U, (26 + p[2] * 90) * U, p[3] * 3, 0, 7); x.fill(); }
   // esplanade claire qui accueille la carte
@@ -71,7 +74,7 @@ function drone(t) { // t = 0 au début de la séquence
   const R = PTS[0].pas * lw * .46, on = t - 8.2;
   const Z = PTS.map(p => { const e = es(cl(F * 1.75 - p.d * .28 - Math.hypot(p.u - .5, p.v - .5) * .75)), a = p.sx * W * (V ? .8 : .45), b = p.sy * H * .8, c = (p.u - .5) * lw, d = (p.v - .5) * lh, ar = Math.sin(e * Math.PI) * p.sx * W * .16, bo = (1 - e); return [mx(a, c, e) + ar, mx(b, d, e) + Math.sin(t * 17 + p.r) * R * .16 * bo, p, e]; }).filter(z => Math.abs(z[0]) * zo < W * .56 && z[1] * zo > -H * .56 && z[1] * zo < H * .62).sort((a, b) => a[1] - b[1]);
   x.fillStyle = 'rgba(40,18,4,.3)'; for (const z of Z) { x.beginPath(); x.ellipse(z[0] + R * .55, z[1] + R * .6, R * 1.1, R * .6, .5, 0, 7); x.fill(); }
-  for (const [a, b, p, e] of Z) { const lev = eo(cl((on - Math.hypot(p.u - .5, p.v - .5) * 1.9) / .45)), s = Math.sin(t * 17 + p.r) * (1 - e);
+  for (const [a, b, p, e] of Z) { const lev = eo(cl((on - Math.hypot(p.u - .5, p.v - .5) * 1.55) / .4)), s = Math.sin(t * 17 + p.r) * (1 - e);
     if (lev < .98) { x.fillStyle = p.c; x.beginPath(); x.ellipse(a, b, R * .98, R * .6, s * .3, 0, 7); x.fill(); if (e < .9) { x.fillStyle = p.p; x.beginPath(); x.arc(a - R * .85, b - s * R * .6, R * .22, 0, 7); x.arc(a + R * .85, b + s * R * .6, R * .22, 0, 7); x.fill(); } x.fillStyle = p.p; x.beginPath(); x.arc(a, b - R * .1, R * .5, 0, 7); x.fill(); x.fillStyle = '#1b1210'; x.beginPath(); x.arc(a, b - R * .02, R * .4, 0, 7); x.fill(); }
     if (lev > 0) { const q = R * 1.02 * lev, o = Math.sin(on * 5 - p.u * 9 - p.v * 4) * R * .1; x.fillStyle = p.k; x.fillRect(a - q, b - q + o, q * 2, q * 2); x.fillStyle = `rgba(255,255,255,${.08 + .1 * Math.sin(on * 5 - p.u * 9)})`; x.fillRect(a - q, b - q + o, q * 2, q * .5); } }
   // Paki au centre : il court en tête, puis plante le drapeau
@@ -80,9 +83,11 @@ function drone(t) { // t = 0 au début de la séquence
   const hd = mx(R * 5.5, lw * .115, pl), hp = hd * 1.9, le = Math.sin(ph(t, 6.2, 7) * Math.PI) * hd * .5; hampe(RP * .9, py - hp - le, py + RP * .3 - le * .8, Math.max(3 * U, hd * .035)); drapeau(RP * .9 + 1, py - hp - le + hd * .03, hd, t, .8); x.restore();
   const v = x.createRadialGradient(cx, cy, H * .35, cx, cy, Math.hypot(W, H) * .58); v.addColorStop(0, 'rgba(8,20,50,0)'); v.addColorStop(1, 'rgba(8,20,50,.55)'); x.fillStyle = v; x.fillRect(0, 0, W, H);
 }
-/* ---- signature : « Bientôt… Le Contenu local » ---- */
-function or(y, h) { const g = x.createLinearGradient(0, y - h, 0, y); g.addColorStop(0, '#fff3c4'); g.addColorStop(.45, '#e9c04f'); g.addColorStop(.55, '#b98a22'); g.addColorStop(1, '#f6dc8a'); return g; }
-function fin(t) { const k = es(ph(t, 0, .7)); x.fillStyle = `rgba(9,28,68,${k * .84})`; x.fillRect(0, 0, W, H); const a = eo(ph(t, .35, 1)), b = eo(ph(t, 1.35, 2.1)), y = H * (V ? .43 : .44); x.textAlign = 'center'; x.textBaseline = 'alphabetic'; x.globalAlpha = a; x.fillStyle = '#fff'; x.font = `700 ${(V ? 104 : 92) * U}px P`; x.fillText('Bientôt', W / 2, y - 60 * U + (1 - a) * 40 * U); x.globalAlpha = b; const fs = (V ? 124 : 176) * U; x.font = `700 ${fs}px C`; x.fillStyle = or(y + 110 * U, fs * .75); x.fillText('Le Contenu local', W / 2, y + 110 * U + (1 - b) * 40 * U); const l = eo(ph(t, 2.2, 2.9)), L = IM.logo, lw = 330 * U; x.globalAlpha = l; x.drawImage(L, W / 2 - lw / 2, y + 230 * U, lw, lw * L.height / L.width); x.globalAlpha = 1; }
+/* ---- signature : la loi est en vigueur, logo du Contenu local et de l'ARMP ---- */
+function fin(t) { const k = es(ph(t, 0, .7)); x.fillStyle = `rgba(9,28,68,${k * .9})`; x.fillRect(0, 0, W, H); const a = eo(ph(t, .3, .95)), b = eo(ph(t, 2, 2.7)), l = eo(ph(t, 2.9, 3.6)); x.textAlign = 'center'; x.textBaseline = 'alphabetic';
+  const g = (im, cx, y, w, o) => { x.globalAlpha = o; const q = w * (.85 + .15 * o); x.drawImage(im, cx - q / 2, y + (w - q) * .3, q, q * im.height / im.width); x.globalAlpha = 1; }, tx = (s, y, f, c, o) => { x.globalAlpha = o; x.font = f; x.fillStyle = c; x.fillText(s, W / 2, y + (1 - o) * 34 * U); x.globalAlpha = 1; };
+  if (V) { tx('La loi est', H * .2, `700 ${88 * U}px P`, '#fff', a); tx('en vigueur', H * .2 + 104 * U, `700 ${104 * U}px P`, OR, a); g(IM.cl, W / 2, H * .33, 780 * U, b); tx('C’est maintenant.', H * .71, `700 ${64 * U}px P`, '#fff', b); g(IM.logo, W / 2, H * .79, 380 * U, l); }
+  else { tx('La loi est en vigueur', 170 * U, `700 ${84 * U}px P`, OR, a); g(IM.cl, W / 2, 230 * U, 640 * U, b); tx('C’est maintenant.', 830 * U, `700 ${56 * U}px P`, '#fff', b); g(IM.logo, W / 2, 890 * U, 300 * U, l); } }
 function draw(t) { x.setTransform(1, 0, 0, 1, 0, 0); if (t < 15.6) course(t); else drone(t - 15.6); const f = 1 - Math.abs(t - 15.6) / .35; if (f > 0) { x.fillStyle = `rgba(255,240,205,${f})`; x.fillRect(0, 0, W, H); } if (t > 25.8) fin(t - 25.8); }
-window.pret = (async () => { for (const [k, f] of Object.entries(PERSO)) { const i = new Image(); i.src = `../../assets/pedago/${f}.webp`; await i.decode(); IM[k] = i; } IM.logo = new Image(); IM.logo.src = '../../assets/logo_armp_white.png'; await IM.logo.decode(); await Promise.all([document.fonts.load('700 40px P'), document.fonts.load('700 40px C')]); prepare((await (await fetch('../../assets/rdc.json')).json()).d); if (q.get('t')) draw(+q.get('t')); return PTS.length; })();
+window.pret = (async () => { for (const [k, f] of Object.entries(PERSO)) { const i = new Image(); i.src = `../../assets/pedago/${f}.webp`; await i.decode(); IM[k] = i; } IM.logo = new Image(); IM.logo.src = '../../assets/logo_armp_white.png'; IM.cl = new Image(); IM.cl.src = '../../livrables/logo_contenu_local/contenu_local_vertical_blanc.png'; await IM.cl.decode(); await IM.logo.decode(); await Promise.all([document.fonts.load('700 40px P'), document.fonts.load('700 40px C')]); prepare((await (await fetch('../../assets/rdc.json')).json()).d); if (q.get('t')) draw(+q.get('t')); return PTS.length; })();
 </script>
