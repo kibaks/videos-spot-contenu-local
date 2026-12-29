@@ -1,7 +1,7 @@
 <!doctype html><html lang="fr"><meta charset="utf-8"><title>Affiche Champions locaux</title><style>
 @font-face{font-family:P;font-weight:500;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-500-normal.woff2)}@font-face{font-family:P;font-weight:600;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}@font-face{font-family:P;font-weight:800;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2)}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-#s{position:relative;overflow:hidden;background:linear-gradient(180deg,#022b66 0%,#012961 45%,#02255a 100%);color:#fff;font:500 22px/1.35 P}#s>*{position:absolute}
+#s{position:relative;overflow:hidden;background:linear-gradient(180deg,#022b66 0%,#012961 45%,#02255a 100%);color:#fff;font:500 22px/1.35 P}#t>*{position:absolute}
 .tete{left:0;right:0;top:0;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 44px}
 .decor{max-width:none}.voile{pointer-events:none}.sec{text-align:center;white-space:nowrap;color:#fff;font-weight:600;line-height:1.18}.sec i{display:block;margin:0 auto 4px}
 @font-face{font-family:Cinzel;font-weight:900;src:url(../node_modules/@fontsource/cinzel/files/cinzel-latin-900-normal.woff2)}h1{font-family:Cinzel;font-weight:900;text-transform:uppercase;letter-spacing:.01em;line-height:1;text-align:center;white-space:nowrap}.sous{text-align:center}.slo{text-align:center;font-weight:600;line-height:1.24;letter-spacing:-.01em}.slo b{color:#f2bd35;font-weight:800;font-size:1.16em}
@@ -9,19 +9,26 @@
 </style><body><div id="s"></div><script src="../autorites/autorites.js"></script><script src="../autorites/institutions.js"></script><script src="champions_secteurs.js"></script><script>
 // Affiche « Champions locaux » : ?f=a2|post|ecran[&hd=1]. La coupe fait partie du décor ; 16 secteurs autour d'elle ; les trois autorités en grand.
 const Q=new URLSearchParams(location.search),f=Q.get('f')||'a2',O='../../assets/officiel/',LG='../../livrables/logo_contenu_local/contenu_local_horizontal.svg',hd=Q.get('hd')?'_hd':'';
-const V={a2:{w:1000,h:1414,t:106,b:[276,960,20,106,19],h1:[0,430,1000,56],sl:[0,498,1000,32],k:.61,o:470,se:556,so:[0,1270,1000,19],p:94},
- post:{w:1000,h:1250,t:94,b:[214,920,40,94,18],h1:[0,352,1000,48],sl:[0,408,1000,31],k:.555,o:398,se:468,so:[0,1122,1000,18.5],p:82},
- ecran:{w:1778,h:1000,t:106,b:[238,840,52,106,17],h1:[72,404,840,64],sl:[72,482,840,30.5],k:.72,o:-20,so:[72,822,840,20],p:92}}[f],g=f==='ecran';
-const st=(x,y,w,fs)=>`left:${x}px;top:${y}px;width:${w}px;font-size:${fs}px;${g?'text-align:left;':''}`,S=document.getElementById('s');S.style.width=V.w+'px';S.style.height=V.h+'px';S.style.background='#02255a';
+const V={a2:{w:1000,h:1414,sec:1,t:106,b:[276,960,20,106,19],h1:[0,430,1000,56],sl:[0,498,1000,32],k:.61,o:470,se:556,so:[0,1270,1000,19],p:94},
+ post:{w:1000,h:1250,sec:1,t:94,b:[214,920,40,94,18],h1:[0,352,1000,48],sl:[0,408,1000,31],k:.555,o:398,se:468,so:[0,1122,1000,18.5],p:82},
+ ecran:{w:1778,h:1000,t:106,b:[238,840,52,106,17],h1:[72,404,840,64],sl:[72,482,840,30.5],k:.72,o:-20,so:[72,822,840,20],p:92,g:1,sec:1},
+ // supports de campagne : lecture à distance, sans la liste des secteurs
+ panneau_6x3:{w:2000,h:1000,t:116,b:[300,1080,50,128,23],h1:[60,486,1100,82],sl:[60,598,1120,39.5],k:.72,o:-16,so:[60,682,1100,27],p:106,g:1},
+ panneau_4x3:{w:1600,h:1200,t:128,b:[270,1500,50,142,26],h1:[70,520,800,70],sl:[70,630,760,47],k:.62,o:304,so:[70,860,700,29],p:116,g:1},
+ banderole_5x1:{w:3000,h:600,t:100,b:[290,1010,40,110,21],h1:[1110,178,1300,104],sl:[1110,312,1300,46],k:.385,o:20,so:[1110,396,1300,34],p:100,g:1},
+ fond_scene_6x3:{w:2000,h:1000,t:112,b:[258,980,50,122,21],h1:[60,434,1100,74],sl:[60,532,1100,36.5],k:.52,o:30,so:null,lg:[60,604,86],vo:1,p:0,g:1},
+ rollup_85x200:{w:850,h:2000,t:98,b:[250,826,12,110,16.5],h1:[0,414,850,62],sl:[40,496,770,36],k:.76,o:424,se:1420,so:null,p:112,bas:160,sec:1,r8:1,vo:1},
+ story_1080x1920:{w:1000,h:1778,t:108,b:[312,960,20,124,20],h1:[0,492,1000,64],sl:[0,576,1000,33],k:.72,o:640,se:676,so:[0,1586,1000,22],p:112,sec:1}}[f],g=!!V.g,B=+(Q.get('b')||0);
+const st=(x,y,w,fs)=>`left:${x}px;top:${y}px;width:${w}px;font-size:${fs}px;${g?'text-align:left;':''}`,S=document.getElementById('s');S.style.width=V.w+2*B+'px';S.style.height=V.h+2*B+'px';S.style.background='#02255a';
 // icônes 3D : planche 4 × 4 sur fond noir, fondue dans le décor (mode écran)
 const sec=([,t],i,x,y,w,z,fs)=>`<div class="sec" style="left:${x}px;top:${y}px;width:${w}px;font-size:${fs}px"><i style="width:${z}px;height:${z}px;background-image:url(../../assets/pedago/secteurs_3d${hd}.webp);background-size:${z*4}px;background-position:-${i%4*z}px -${(i>>2)*z}px"></i>${t}</div>`;
-const secteurs=SECTEURS16.map((s,i)=>{const d=i>7,k=i%8,c=k%2,r=k>>1;return g?sec(s,i,44+k*106,560+(d?122:0),106,82,12.8):sec(s,i,d?(c?828:682):(c?178:32),V.se+r*(f==='a2'?110:104),140,f==='a2'?82:76,15.8)}).join('');
-S.innerHTML=`<img class="decor" src="../../assets/pedago/champions_${g?'paysage':'portrait'}${hd}.jpg" style="left:${g?0:500-912*V.k}px;top:${V.o-(g?0:620*V.k)}px;width:${(g?2490:1824)*V.k}px">`
-+(g?'':`<div class="voile" style="left:0;right:0;bottom:${V.p}px;height:110px;background:linear-gradient(#02205000,#021f4ed0 55%)"></div>`)
-+`<div class="tete" style="height:${V.t}px">${INSTITUTIONS(g?80:V.t*.72)}</div>
+const secteurs=SECTEURS16.map((s,i)=>{const d=i>7,k=i%8,c=k%2,r=k>>1;return V.r8?sec(s,i,21+k*101,V.se+(d?124:0),101,80,12.4):g?sec(s,i,44+k*106,560+(d?122:0),106,82,12.8):sec(s,i,d?(c?828:682):(c?178:32),V.se+r*(f==='a2'?110:f==='post'?104:128),140,f==='a2'?82:76,15.8)}).join('');
+S.innerHTML=`<div id="t" style="position:absolute;left:${B}px;top:${B}px;width:${V.w}px;height:${V.h}px">${g?`<img class="decor" src="../../assets/pedago/champions_bord.jpg" style="left:${-B}px;top:${V.o-600*V.k}px;width:${V.w+2*B}px;height:${2136*V.k}px">`:''}<img class="decor" src="../../assets/pedago/champions_${g?'paysage':'portrait'}${hd}.jpg" style="left:${g?V.w+15-3664*V.k:V.w/2-912*V.k}px;top:${V.o-(g?600:800)*V.k}px;width:${(g?3664:1824)*V.k}px">`
++(V.vo?`<div class="voile" style="left:${-B}px;right:${-B}px;top:${V.o+1262*V.k}px;bottom:${-B}px;background:linear-gradient(#021f4e00,#021f4e ${190*V.k}px)"></div>`:g?'':`<div class="voile" style="left:0;right:0;bottom:${V.p}px;height:110px;background:linear-gradient(#02205000,#021f4ed0 55%)"></div>`)
++`<div class="tete" style="left:${-B}px;right:${-B}px;top:${-B}px;height:${V.t+B}px;padding:${B}px ${B+(g?V.w*.026:V.w*.044)}px 0">${INSTITUTIONS(V.t*(V.r8?.56:.7))}</div>
 <div class="aut" style="left:${V.b[2]}px;top:${V.b[3]}px">${AUTORITES_BUSTES(V.b[0],V.b[1],{t:V.b[4]})}</div>
-<h1 style="${st(...V.h1)}">Le Contenu local</h1><p class="sous" style="${st(...V.so)}">Biens, services, main-d’œuvre, technologie et capital congolais</p>
-${secteurs}<div class="slo" style="${st(...V.sl)}">Pour l’émergence de la classe moyenne, créons des</div>
-<div class="pied" style="height:${V.p}px"><img src="${LG}" height="${V.p*.8}"><div style="text-align:center"><div class="r">La loi est en vigueur depuis le 30 décembre 2026</div><b>Loi n° 26/018 du 30 juin 2026</b></div><div class="c"><b>armp-rdc.cd</b><br>armpdg@armp-rdc.cd<br>+243 891 350 000</div></div>`;
-window.pret=(async()=>{await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode()));return [V.w,V.h]})();
+<h1 style="${st(...V.h1)}">Le Contenu local</h1>${V.so?`<p class="sous" style="${st(...V.so)}">Biens, services, main-d’œuvre, technologie et capital congolais</p>`:''}${V.lg?`<img src="../../livrables/logo_contenu_local/contenu_local_horizontal_blanc.svg" style="left:${V.lg[0]}px;top:${V.lg[1]}px;height:${V.lg[2]}px">`:''}
+${V.sec?secteurs:''}<div class="slo" style="${st(...V.sl)}">Pour l’émergence de la classe moyenne, créons des</div>
+${V.p?`<div class="pied" style="left:${-B}px;right:${-B}px;bottom:${V.bas?V.bas:-B}px;height:${V.p+(V.bas?0:B)}px;padding:0 ${B+40}px ${V.bas?0:B}px;font-size:${V.p*(V.r8?.115:V.w===1000&&V.h>1500?.13:.155)}px"><img src="${LG}" height="${V.p*(V.r8?.58:.8)}"><div style="text-align:center"><div class="r" style="font-size:1.17em">La loi est en vigueur depuis le 30 décembre 2026</div><b>Loi n° 26/018 du 30 juin 2026</b></div><div class="c"><b style="font-size:1.38em">armp-rdc.cd</b><br>armpdg@armp-rdc.cd<br>+243 891 350 000</div></div>`:''}</div>`;
+window.pret=(async()=>{await document.fonts.ready;await Promise.all([...document.images].map(i=>i.decode()));return [V.w+2*B,V.h+2*B]})();
 </script></body></html>

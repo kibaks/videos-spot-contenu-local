@@ -1,6 +1,7 @@
 <!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Visuels Contenu local — ARMP</title>
 <!-- Supports imprimés et numériques. ?p=<id> [&b=<fond perdu en mm>]. Toutes les cotes sont en --u = 1 % de la largeur. -->
 <style>
+@font-face{font-family:P;font-weight:600;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}
 @font-face{font-family:Poppins;font-weight:400;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-400-normal.woff2)}
 @font-face{font-family:Poppins;font-weight:600;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}
 @font-face{font-family:Poppins;font-weight:700;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-700-normal.woff2)}
@@ -33,7 +34,7 @@ html,body{background:#fff}
 .circ{position:absolute;border-radius:50%;overflow:hidden;background:var(--blue)}.circ img{position:absolute;max-width:none}
 svg{display:block}
 </style></head><body><div id="sheet"><div id="trim"></div></div>
-<script src="../autorites/autorites.js"></script><script>
+<script src="../autorites/autorites.js"></script><script src="../autorites/institutions.js"></script><script>
 const Q=new URLSearchParams(location.search), OFF='../../assets/officiel/', AV='../../assets/visuels/';
 const P={ // id : [largeur mm, hauteur mm, gabarit]
  affiche_patronage:[420,594,'patronage'], affiche_opportunites:[420,594,'opportunites'], affiche_comprendre:[420,594,'comprendre'],
@@ -93,6 +94,9 @@ const socle=(y,h)=>full(y,h,'','background:linear-gradient(180deg,#0a1f43 0%,var
 const PAT2='Sous la vision du Président<br>de la République, Chef de l’État', gd='color:var(--gold)';
 // les trois autorités, toujours ensemble (bloc commun ../autorites/autorites.js) ; largeur = 5,49 × d
 const TR=(x,y,d,fonce)=>box(x,y,null,null,AUTORITES(d*U,{fonce})), TRC=(y,d,fonce)=>TR(50-d*2.745,y,d,fonce), patro=(x,y,k)=>TR(x,y+2.4,8*k);
+// charte de campagne : institutions en haut, autorités détourées, logo Contenu local en bas
+const EN=(h,m=4.4)=>full(0,h,'','background:#fff')+box(m,0,100-2*m,h,INSTITUTIONS(h*.68*U),'display:flex;align-items:center'), BU=(x,y,w,h,t)=>box(x,y,w,null,AUTORITES_BUSTES(h*U,w*U,{t:t*U}));
+const PI=(h,f,m=4.4)=>full(HH-h,h,'','background:#fff')+box(m,HH-h,100-2*m,h,`<img src="../../livrables/logo_contenu_local/contenu_local_horizontal.svg" style="height:${u(h*.76)}"><div style="text-align:center"><b class="r" style="font-weight:800;font-size:1.17em">La loi est en vigueur depuis le ${DATE}</b><br><b>${LOI}</b></div><div style="text-align:right"><b style="font-size:1.4em;color:var(--blue)">armp-rdc.cd</b><br>armpdg@armp-rdc.cd<br>+243 891 350 000</div>`,`display:flex;align-items:center;justify-content:space-between;font-size:${u(f)};line-height:1.36;white-space:nowrap`);
 const CLL=(x,y,h)=>`<img class="a" src="../../livrables/logo_contenu_local/contenu_local_horizontal.svg" style="left:${u(x)};top:${u(y)};height:${u(h)}">`;
 const PATL=(x,y,w,fs,al)=>T(x,y,w,fs,PAT2,'kick',gd+`;letter-spacing:.04em;white-space:nowrap;text-align:${al||'right'}`);
 const gl=y=>full(y,WM>300&&HH<60?.3:.5,'','background:linear-gradient(90deg,#b37e10,#eac653)');
@@ -101,11 +105,10 @@ const VAR={ // affiches à photo : [image, sur-titre, titre, phrase]
  opportunites:['ouverture.jpg','Entrepreneurs congolais','De nouvelles <span class="g">opportunités</span><br>s’offrent à vous.','Formalisez-vous et renforcez votre compétitivité.'],
  startups:['startup_equipe.jpg','Startups congolaises','Innover au Congo,<br><span class="g">grandir</span> avec le Congo.','Formalisez-vous et renforcez votre compétitivité.']};
 const photo=(v)=>{
-  const [im,ki,ti,ph]=VAR[v], soc=WM<200, y0=soc?4:6, p0=soc?26:29.5, gb=p0+57.4, ga=gb-9.5, base=HH-(soc?15:18.6), k=ga+(base-ga-(soc?23:25))*.52+1.5, f=soc?5.9:6.5;
-  return lum(0,p0)+lum(base,HH-base)+LK(6,y0,36)+patro(51,y0,.95)+champ(p0,base-p0)
+  const [im,ki,ti,ph]=VAR[v], pf=10.4, base=HH-pf, p0=31.6, gb=base-25.5, ga=gb-7, k=ga+(base-ga-25)*.5+1;
+  return champ(0,HH)+EN(9.4)+BU(3,9.8,94,18.2,1.75)
    +`<div class="full" style="top:${u(p0)};height:${u(gb-p0)};overflow:hidden;margin-top:-1px;clip-path:polygon(0 0,100% 0,100% 100%,50% ${(ga-p0)/(gb-p0)*100}%,0 100%)"><img src="${AV}${im}" style="position:absolute;width:100%;height:100%;object-fit:cover;object-position:50% 30%"><div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,31,67,.28) 0%,rgba(10,31,67,0) 9%,rgba(10,31,67,0) 62%,rgba(10,31,67,.55) 100%)"></div><svg viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%">${[1,2,3,4,5,6,7].map(i=>`<polygon points="0,${100-i*.75} 50,${(ga-p0)/(gb-p0)*100-i*.75} 100,${100-i*.75} 100,100 0,100" fill="#06122c" opacity=".1"/>`).join('')}</svg></div>`
-   +T(6,k+(soc?1.5:0),88,2.2,ki,'kick','text-align:center')+T(0,k+(soc?5.2:4.2),100,f,ti,'h w','text-align:center;white-space:nowrap')+T(0,k+(soc?20.4:21),100,2.3,ph,'w','text-align:center')
-   +T(6,base+2,60,1.8,`${LOI} · <b class="r">En vigueur depuis le ${DATE}</b>`,'','white-space:nowrap')+pied(base+(soc?6.6:8.2),soc?5.4:5.8,1.42);
+   +T(6,k,88,2.2,ki,'kick','text-align:center')+T(0,k+3.8,100,6.6,ti,'h w','text-align:center;white-space:nowrap')+T(0,k+20.2,100,2.9,ph,'w','text-align:center')+PI(pf,1.45);
 };
 // panneau clair arrondi qui porte l'en-tête sur les formats larges
 const volet=(x,h,r)=>`<div class="a" style="left:${u(x)};right:calc(-1*var(--b));top:calc(-1*var(--b));height:calc(${u(h)} + var(--b));${LUM}border-bottom-left-radius:${u(r)}"></div>`;
@@ -120,16 +123,15 @@ patronage(){
 },
 opportunites(){return photo('opportunites')}, startups(){return photo('startups')},
 comprendre(){
-  const p0=29.5, t0=p0+25.5, by=t0+39.5, base=HH-15;
-  return full(0,HH,'','background:linear-gradient(180deg,#f1f6fd 0%,#d8e4f5 22%,#c3d5ee 100%)')+roof(26,t0-3,92,'#ffffff','#ffffff','',.38)+LK(6,6,36)+patro(51,6,.95)
-   +champ(p0,19.5)+T(6,p0+5.8,90,6.6,'Le Contenu local, c’est…','h w','white-space:nowrap')
+  const p0=30, t0=p0+25.5, by=t0+39.5, base=HH-10.4;
+  return full(0,HH,'','background:linear-gradient(180deg,#f1f6fd 0%,#d8e4f5 22%,#c3d5ee 100%)')+roof(26,t0-3,92,'#ffffff','#ffffff','',.38)+champ(0,p0+19)+EN(9.4)+BU(3,9.8,94,18.2,1.75)+T(6,p0+5.8,90,6.6,'Le Contenu local, c’est…','h w','white-space:nowrap')
    +PIL.map((q,i)=>{const y=t0-1+i*7.5;return box(7,y,5.4,5.6,icon(q[0],'#1d4d93'))+T(16.5,y+.6,80,3.3,`${q[2]} <b>${q[1].charAt(0).toLowerCase()+q[1].slice(1)}</b>`,'','line-height:1.2;white-space:nowrap')}).join('')
    +champ(by,base-by)
    +T(7,by+4,88,2.5,'Toutes les entreprises, congolaises ou étrangères,<br>dans tous les projets publics et privés.','w','font-weight:600;line-height:1.35')+box(7,by+14,86,.12,'','background:rgba(255,255,255,.3)')
    +T(7,by+16,27,1.9,'<span class="g">Secteur public</span><br><b style="font-size:2.1em;line-height:1.25">ARMP</b><br>Tous les projets publics','w','line-height:1.4')
    +T(37,by+16,25,1.9,'<span class="g">Secteur privé</span><br><b style="font-size:2.1em;line-height:1.25">ARSP</b><br>Tous les projets privés','w','line-height:1.4')
    +T(62.5,by+16,34,1.9,`<span class="g">En vigueur depuis le</span><br><b style="font-size:1.75em;line-height:1.5;white-space:nowrap">${DATE}</b>`,'w','line-height:1.4')
-   +lum(base,HH-base)+pied(base+4.4,5.8,1.42);
+   +PI(10.4,1.45);
 },
 panneau(){ // lecture à distance
   const base=41;
@@ -144,11 +146,9 @@ panneau43(){
    +TR(49,41,8.6,true)+lum(base,HH-base)+pied(base+3.8,5.4,1.2,5);
 },
 panneau_st(){ // startups 6x3 : photo entière à gauche
-  const base=43.4;
-  return champ(0,HH)+`<div class="a" style="left:calc(-1*var(--b));top:calc(-1*var(--b));width:calc(${u(49)} + var(--b));height:calc(${u(base)} + var(--b));overflow:hidden"><img src="${AV}startup_fondatrice.jpg" style="position:absolute;width:100%;height:100%;object-fit:cover;object-position:50% 25%"><div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,31,67,0) 82%,rgba(10,31,67,.45) 100%)"></div></div>`
-   +volet(49,15.6,0)+LK(51.6,1.9,21.6)+TR(74.6,2.9,4.5)
-   +T(52,19,46,1.4,'Startups congolaises','kick')+T(52,22.4,48,3.7,'Innover au Congo,<br><span class="g">grandir</span> avec le Congo.','h w','white-space:nowrap')+T(52,33.4,46,1.7,`${LOI}`,'w','')+T(52,36.2,47,2.05,`En vigueur depuis le ${DATE}`,'g','font-weight:700;white-space:nowrap')
-   +lum(base,HH-base)+pied(base+1.2,4.2,.98,5);
+  const h=6, base=HH-5.4;
+  return champ(0,HH)+`<div class="a" style="left:calc(-1*var(--b));top:${u(h)};width:calc(${u(46)} + var(--b));height:${u(base-h)};overflow:hidden"><img src="${AV}startup_fondatrice.jpg" style="position:absolute;width:100%;height:100%;object-fit:cover;object-position:50% 25%"><div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,31,67,0) 82%,rgba(10,31,67,.45) 100%)"></div></div>`
+   +EN(h,2.6)+BU(47.5,6.4,51,13.2,1.08)+T(49,23,46,1.4,'Startups congolaises','kick')+T(49,26,50,4.3,'Innover au Congo,<br><span class="g">grandir</span> avec le Congo.','h w','white-space:nowrap')+T(49,37.6,50,1.95,'Formalisez-vous et renforcez votre compétitivité.','w','font-weight:600;white-space:nowrap')+PI(5.4,.82,2.2);
 },
 scene(){ // fond de scène : tout le contenu au-dessus de la tribune
   return champ(0,HH)+roof(-8,18,50,'#ffffff','#ffffff','',.07)+lum(0,14.6)+LK(4,1.4,22.4)+CLL(34,4.2,6.4)+box(68,4.9,28,4.6,LG.ministere+LG.arsp,`--h:${u(4.6)};justify-content:flex-end;gap:${u(1.4)}`,'logos')

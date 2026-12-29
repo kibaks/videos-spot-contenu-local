@@ -5,10 +5,14 @@ const { applyTheme } = require(AT), p = new Pptx(); p.layout = 'LAYOUT_WIDE'; p.
 const T = { name: 'ARMP Contenu local', headFontFace: 'Calibri', bodyFontFace: 'Calibri', colors: { dk1: '0F2C5C', lt1: 'FFFFFF', dk2: '0B2450', lt2: 'E9F0FB', accent1: '1D4D93', accent2: 'E30613', accent3: 'F5A623', accent4: 'E9C04F', accent5: '6F93C9', accent6: 'C9D7EE', hlink: '1D4D93', folHlink: '6F93C9' } };
 p.theme = { headFontFace: T.headFontFace, bodyFontFace: T.bodyFontFace }; const C = p.SchemeColor, im = n => `${IM}/${n}.png`, dims = n => { const b = fs.readFileSync(im(n)); return [b.readUInt32BE(16), b.readUInt32BE(20)]; };
 const titre = (x, y, w, h, color, o = {}) => ({ placeholder: { options: { name: 'title', type: 'title', x, y, w, h, fontSize: 36, bold: true, color, align: 'left', valign: 'middle', margin: 0, ...o }, text: 'Titre' } });
-const pied = [{ image: { path: im('logo'), x: .6, y: 6.86, w: 1.25, h: .43 } }, { text: { text: process.env.LG ? 'PROJET · TRADUCTION À VALIDER · Loi n° 26/018' : 'Loi n° 26/018 du 30 juin 2026 sur le Contenu local', options: { x: 2.1, y: 6.93, w: 5.2, h: .3, fontSize: 11, color: process.env.LG ? C.accent2 : C.text1, margin: 0 } } }];
+const pied = [{ image: { path: im('logo_cl_couleur'), x: .55, y: 6.8, w: 1.5, h: 1.5 * dims('logo_cl_couleur')[1] / dims('logo_cl_couleur')[0] } }, { text: { text: process.env.LG ? 'PROJET · TRADUCTION À VALIDER · Loi n° 26/018' : 'Loi n° 26/018 du 30 juin 2026 sur le Contenu local', options: { x: 2.3, y: 6.93, w: 5.2, h: .3, fontSize: 11, color: process.env.LG ? C.accent2 : C.text1, margin: 0 } } }];
 const num = (x, c) => ({ x, y: 6.93, w: .6, h: .3, fontSize: 11, color: c, align: 'right' });
-p.defineSlideMaster({ title: 'Couverture', background: { path: im('fond_bleu') }, objects: [titre(5.3, 2.25, 7.4, 1.7, C.background1, { fontSize: 60 }), { placeholder: { options: { name: 'sous', type: 'body', x: 5.3, y: 4.0, w: 7.4, h: .7, fontSize: 24, color: C.background1, margin: 0, valign: 'top' }, text: 'Sous-titre' } }] });
-p.defineSlideMaster({ title: 'Partie', background: { path: im('fond_bleu') }, objects: [{ image: { path: im('trois_autorites'), x: .75, y: .5, w: 4.6, h: 4.6 * 686 / 2252, altText: 'Les trois autorités' } }, titre(.9, 2.7, 7.4, 1.2, C.background1, { fontSize: 48 }), { placeholder: { options: { name: 'sous', type: 'body', x: .9, y: 4.0, w: 6.2, h: 1.2, fontSize: 22, color: C.background1, margin: 0, valign: 'top' }, text: 'Sous-titre' } }], slideNumber: { ...num(.9, C.background1), align: 'left' } });
+// en-tête commun : institutions sur bande blanche, puis les trois autorités (blocs ../autorites) ; logo Contenu local en bas
+const rap = n => dims(n)[1] / dims(n)[0], tete = (x, w) => [{ rect: { x: 0, y: 0, w: 13.333, h: 1.0, fill: { color: C.background1 } } }, { image: { path: im('institutions'), x: .6, y: .5 - 12.13 * rap('institutions') / 2 + .0, w: 12.13, h: 12.13 * rap('institutions'), altText: 'Ministère de l’Entrepreneuriat, ARMP, ARSP' } }, { image: { path: im('trois_autorites'), x, y: 1.08, w, h: w * rap('trois_autorites'), altText: 'Sous la vision du Président de la République, matérialisée par la Première Ministre, sous la coordination technique du Ministre de l’Entrepreneuriat' } }];
+const bas = (x, y, w) => ({ image: { path: im('logo_cl'), x, y, w, h: w * rap('logo_cl'), altText: 'Contenu local' } });
+p.defineSlideMaster({ title: 'Couverture', background: { path: im('fond_bleu') }, objects: [...tete(5.3, 7.4), bas(10.4, 6.45, 2.3), titre(5.3, 3.05, 7.4, 1.3, C.background1, { fontSize: 60 }), { placeholder: { options: { name: 'sous', type: 'body', x: 5.3, y: 4.45, w: 7.4, h: .7, fontSize: 24, color: C.background1, margin: 0, valign: 'top' }, text: 'Sous-titre' } }] });
+p.defineSlideMaster({ title: 'Partie', background: { path: im('fond_bleu') }, objects: [...tete(.75, 7.0), bas(.9, 6.05, 2.1), titre(.9, 3.15, 7.4, 1.1, C.background1, { fontSize: 48 }), { placeholder: { options: { name: 'sous', type: 'body', x: .9, y: 4.35, w: 6.2, h: 1.2, fontSize: 22, color: C.background1, margin: 0, valign: 'top' }, text: 'Sous-titre' } }], slideNumber: { ...num(.9, C.background1), align: 'left' } });
+p.defineSlideMaster({ title: 'Clôture', background: { path: im('fond_coupe') }, objects: [...tete(.5, 6.9), titre(.7, 3.15, 6.6, 1.5, C.background1, { fontSize: 42 }), { placeholder: { options: { name: 'sous', type: 'body', x: .7, y: 4.75, w: 6.05, h: .85, fontSize: 22, color: C.background1, margin: 0, valign: 'top' }, text: 'Slogan' } }] });
 p.defineSlideMaster({ title: 'Contenu et personnage', background: { color: C.background2 }, objects: [titre(.6, .45, 8.6, 1.2, C.text1), ...pied], slideNumber: num(8.6, C.text1) });
 p.defineSlideMaster({ title: 'Contenu large', background: { color: C.background2 }, objects: [titre(.6, .45, 12.1, 1.2, C.text1), ...pied], slideNumber: num(12.1, C.text1) });
 
@@ -25,7 +29,6 @@ const tx = (t, x, y, w, h, o = {}) => { let tt = XR(t), op = { x, y, w, h, isTex
     let k = 1; while (k > .55 && !tient(k)) k -= .04; if (k < 1) { op.fontSize = Math.round(op.fontSize * k * 2) / 2; if (typeof tt !== 'string') tt = tt.map(r => r.options?.fontSize ? { ...r, options: { ...r.options, fontSize: Math.round(r.options.fontSize * k * 2) / 2 } } : r); } }
   return S.addText(tt, op); };
 const ico = (n, c, x, y, d = .72) => S.addImage({ path: im(`i_${n}_${c}`), x, y, w: d, h: d, objectName: nom('Icône'), altText: 'Icône' });
-const ALT3 = 'Les trois autorités : Président de la République, Première Ministre, Ministre de l’Entrepreneuriat';   // toujours ensemble (bloc commun ../autorites)
 const img = (n, x, y, w, h, alt) => S.addImage({ path: im(n), x, y, w, h, altText: alt, objectName: nom('Image') });
 const ALT = { kalala: 'Paki, votre guide', mputu: 'Mputu, menuisière et cheffe d’entreprise', luzolo: 'Luzolo, responsable des marchés publics', lokwa: 'Lokwa, jeune technicien', bahati: 'Bahati, dirigeant d’une grande entreprise' };
 const perso = (k, x, bas, h) => { const [w0, h0] = dims('p_' + k), w = h * w0 / h0; img('p_' + k, x - w / 2, bas - h, w, h, ALT[k.split('_')[0]]); };
@@ -42,9 +45,8 @@ const rang = (y, h, i, c, t, st) => { carte(.6, y, 8.45, h); ico(i, c, .85, y + 
 p.addSection({ title: 'Ouverture' });
 
 sl('Couverture', 'Ouverture', 'Le Contenu local', 'ACCUEIL (1 min)\nSe présenter, puis annoncer l’objectif : à la fin de la séance, chacun saura si la loi le concerne et ce qu’il doit faire.\nLa loi n° 26/018 du 30 juin 2026 est publiée au Journal officiel (numéro spécial) du 8 juillet 2026.');
-S.addText(X('expliqué par ceux qui le vivent'), { placeholder: 'sous' }); perso('kalala_montre', 2.75, 7.5, 6.55); img('logo_blanc', 11.0, .45, 1.75, .65, 'ARMP'); { const [a, b] = dims('logo_cl'); img('logo_cl', 5.3, .4, 2.3, 2.3 * b / a, 'Contenu local'); }
-img('trois_autorites', 5.15, 5.82, 4.3, 4.3 * 686 / 2252, ALT3);
-S.addShape(p.ShapeType.roundRect, { x: 5.3, y: 4.95, w: 4.7, h: .62, rectRadius: .31, fill: { color: C.accent4 }, line: { type: 'none' }, objectName: 'Pastille loi' }); tx('Loi n° 26/018 du 30 juin 2026', 5.3, 4.95, 4.7, .62, { bold: true, fontSize: 18, align: 'center', valign: 'middle' });
+S.addText(X('expliqué par ceux qui le vivent'), { placeholder: 'sous' }); perso('kalala_montre', 2.75, 7.5, 6.2); 
+S.addShape(p.ShapeType.roundRect, { x: 5.3, y: 5.35, w: 4.7, h: .62, rectRadius: .31, fill: { color: C.accent4 }, line: { type: 'none' }, objectName: 'Pastille loi' }); tx('Loi n° 26/018 du 30 juin 2026', 5.3, 5.35, 4.7, .62, { bold: true, fontSize: 18, align: 'center', valign: 'middle' });
 
 
 sl('Contenu large', 'Ouverture', 'Cinq personnages, cinq questions', 'PRÉSENTER LES PERSONNAGES (2 min)\nChaque règle de la loi est racontée par la personne qu’elle concerne. Demander à la salle : « À qui ressemblez-vous le plus ? »\nLes personnages sont fictifs. Leurs images ont été créées par intelligence artificielle.');
@@ -58,7 +60,7 @@ scene('ville', 'kalala_montre', 'Paki', 'Votre guide');
 
 
 p.addSection({ title: 'Comprendre' });
-sl('Partie', 'Comprendre', '1. Comprendre la loi', 'Transition : ce que dit la loi, à qui elle s’applique et qui la fait respecter.'); S.addText('La définition, le champ d’application et les autorités de régulation', { placeholder: 'sous' }); perso('kalala_doigt', 10.7, 7.5, 6.3);
+sl('Partie', 'Comprendre', '1. Comprendre la loi', 'Transition : ce que dit la loi, à qui elle s’applique et qui la fait respecter.'); S.addText('La définition, le champ d’application et les autorités de régulation', { placeholder: 'sous' }); perso('kalala_doigt', 10.7, 7.5, 6.1);
 
 sl('Contenu et personnage', 'Comprendre', 'La définition donnée par la loi', 'DÉFINITION (2 min) — art. 3, point 2\nLire le texte lentement, puis demander à la salle les mots qui comptent.\nTexte exact, Journal officiel (numéro spécial) du 8 juillet 2026.');
 scene('ville', 'kalala_doigt', 'Paki', 'Votre guide'); article('Article 3, point 2'); carte(.6, 1.95, 8.45, 4.6); S.addShape(p.ShapeType.rect, { x: .9, y: 3.05, w: .06, h: .95, fill: { color: C.accent2 }, line: { type: 'none' }, objectName: nom('Repère') }); S.addShape(p.ShapeType.rect, { x: .9, y: 4.15, w: .06, h: 1.35, fill: { color: C.accent1 }, line: { type: 'none' }, objectName: nom('Repère') });
@@ -173,9 +175,8 @@ sl('Contenu large', 'Agir', 'Quiz : vrai ou faux ?', 'QUIZ (3 min)\nFaire voter 
 sl('Contenu large', 'Agir', 'Quiz : les réponses', 'CORRECTION (2 min)\n1. Faux (art. 2). 2. Vrai (art. 14 et 38). 3. Faux (art. 13). 4. Vrai (art. 22 à 24).\nRevenir sur la question la moins bien réussie.'); quiz(1);
 
 
-sl('Couverture', 'Agir', [{ text: 'Appliquons la loi, dès maintenant', options: { fontSize: 46 } }], 'CONCLUSION (1 min)\nPour l’émergence de la classe moyenne, créons des champions locaux.\nRappeler les contacts et ouvrir les questions.');
-S.addText(X('Pour l’émergence de la classe moyenne, créons des champions locaux.'), { placeholder: 'sous' }); img('logo_blanc', 11.0, .45, 1.75, .65, 'ARMP'); { const [a, b] = dims('logo_cl'); img('logo_cl', 5.3, .4, 2.3, 2.3 * b / a, 'Contenu local'); } tx('LA LOI EST ENTRÉE EN VIGUEUR LE 30 DÉCEMBRE 2026', 5.3, 1.75, 7.2, .35, { fontSize: 16, bold: true, color: C.accent4 });
-perso('mputu_pouce', 1.1, 7.5, 4.7); perso('bahati_tablette', 3.75, 7.5, 4.8); perso('kalala_doigt', 2.4, 7.5, 5.4);
-img('trois_autorites', 5.15, 4.97, 3.9, 3.9 * 686 / 2252, ALT3); carte(5.3, 6.3, 6.9, .95); tx([r('armp-rdc.cd', { bold: true, fontSize: 24, color: C.accent1, breakLine: true }), r('armpdg@armp-rdc.cd · +243 891 350 000', { fontSize: 16 })], 5.6, 6.3, 6.4, .95, { valign: 'middle' });
+sl('Clôture', 'Agir', 'Appliquons la loi, dès maintenant', 'CONCLUSION (1 min)\nPour l’émergence de la classe moyenne, créons des champions locaux.\nRappeler les contacts et ouvrir les questions.');
+S.addText(X('Pour l’émergence de la classe moyenne, créons des champions locaux.'), { placeholder: 'sous' }); tx('LA LOI EST EN VIGUEUR DEPUIS LE 30 DÉCEMBRE 2026', .7, 5.65, 6.6, .35, { fontSize: 15, bold: true, color: C.accent4 });
+carte(.7, 6.15, 5.95, 1.05); img('logo_cl_couleur', .9, 6.68 - 2.1 * rap('logo_cl_couleur') / 2, 2.1, 2.1 * rap('logo_cl_couleur'), 'Contenu local'); tx([r('armp-rdc.cd', { bold: true, fontSize: 20, color: C.accent1, breakLine: true }), r('armpdg@armp-rdc.cd', { fontSize: 14, breakLine: true }), r('+243 891 350 000', { fontSize: 14 })], 3.5, 6.15, 3.0, 1.05, { valign: 'middle' });
 
 if (MQ.size) console.log(JSON.stringify([...MQ])); p.writeFile({ fileName: OUT }).then(() => applyTheme(OUT, T)).then(() => console.log('fait', OUT));
