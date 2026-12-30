@@ -40,8 +40,8 @@ TEXTS = {
   'Pour l’émergence de la classe moyenne, créons des champions nationaux.'],
 }
 CFG = {'main90': dict(fixed=True, lead=0.8, pause=0.7, tail=3.0, lens=[1.15, 1.12, 1.09, 1.06]),
-       'tv30':   dict(fixed=True, lead=0.5, pause=0.45, tail=2.2, lens=[1.1, 1.06, 1.03, 1.0]),
-       'caps15': dict(fixed=True, lead=0.4, pause=0.5, tail=1.2, lens=[1.18, 1.14, 1.1, 1.06])}
+       'tv30':   dict(fixed=True, lead=0.5, pause=0.45, tail=1.78, lens=[1.1, 1.06, 1.03, 1.0]),
+       'caps15': dict(fixed=True, lead=0.4, pause=0.5, tail=0.78, lens=[1.18, 1.14, 1.1, 1.06])}
 # montage du spot TV avec voix : on ouvre directement sur la scène de la loi (6 scènes pour 6 phrases)
 SCENELIST = {'tv30': [['patronage', 0, 'st_pat', {'lawAt': 2.6}], ['entrepreneurs', 0, 'tv_ent', {'stepsAt': [.9, 1.2, 1.5]}],
                       ['autorites', 0, 'tv_aut', {'first': .8, 'gap': .4}], ['investisseurs', 0, 'investisseurs'],

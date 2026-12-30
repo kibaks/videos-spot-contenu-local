@@ -11,8 +11,8 @@
 // Affiches des premières vidéos : ?v=explicatif|mputu & f=16x9|1200x630|1x1|9x16
 const q=new URLSearchParams(location.search),v=q.get('v'),f=q.get('f'),W=innerWidth,H=innerHeight,$=s=>document.querySelector(s),px=(e,o)=>Object.assign(e.style,Object.fromEntries(Object.entries(o).map(([k,x])=>[k,typeof x==='number'?x+'px':x])));document.body.className=v;
 const haut=f==='1x1'||f==='9x16',L={'16x9':[W/1920,206,90,124,126,42,[90,628,190]],'1200x630':[W/1200,128,56,76,76,26,[56,378,108]],'1x1':[W/1080,176,70,106,90,33,[70,752,130]],'9x16':[W/1080,132,80,388,104,40,[80,1590,160]]}[f],[u,b,x,y,sz,s2,li]=L;
-const M=v==='mputu';$('h1').innerHTML=M?'L’atelier<br>de <b>Mputu</b>':haut?'Le <b>Contenu local</b>':'Le <b>Contenu<br>local</b>';$('.sous').innerHTML=M?'Une entreprise congolaise<br>face au Contenu local':'Une économie congolaise plus forte,'+(haut?' ':'<br>')+'plus inclusive et plus compétitive';
-if(M&&haut)$('h1').innerHTML='L’atelier de <b>Mputu</b>';
+const M=v==='mputu';$('h1').innerHTML=M?'L’atelier<br>de <b>Ketto</b>':haut?'Le <b>Contenu local</b>':'Le <b>Contenu<br>local</b>';$('.sous').innerHTML=M?'Une entreprise congolaise<br>face au Contenu local':'Une économie congolaise plus forte,'+(haut?' ':'<br>')+'plus inclusive et plus compétitive';
+if(M&&haut)$('h1').innerHTML='L’atelier de <b>Ketto</b>';
 px($('.t'),{left:x*u,top:y*u,width:haut?(W-2*x*u):W*.52});px($('h1'),{fontSize:sz*u*(M&&!haut?1.06:1)});px($('.sous'),{fontSize:s2*u*(M?1:.92),marginTop:s2*.6*u});CHARTE(f,u);px($('.lire'),{left:li[0]*u,top:li[1]*u,width:li[2]*u,height:li[2]*u,borderWidth:6*u+'px'});
 if(M){const c=f==='1x1',S=haut?`linear-gradient(180deg,#0a2350 0%,#0a2350 ${c?27:36}%,#0a235000 ${c?37:44}%,#0a235000 78%,#0a2350a0 100%)`:'linear-gradient(95deg,#0a2350 24%,#0a2350d0 36%,#0a235030 50%,#0a235000 62%)';$('.voile').style.background=S;
  px($('.fond'),haut?{inset:'auto',left:0,width:W,top:H*(c?.265:.355),height:H*(c?.575:.578),backgroundPosition:c?'52% 0%':'47% 0%'}:{inset:'auto',left:W*.17,width:W*.83,top:(f==='16x9'?88:54)*u,height:H-b*u-(f==='16x9'?88:54)*u,backgroundPosition:'60% 20%'})}

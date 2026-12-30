@@ -175,8 +175,8 @@ sl('Contenu large', 'Agir', 'Quiz : vrai ou faux ?', 'QUIZ (3 min)\nFaire voter 
 sl('Contenu large', 'Agir', 'Quiz : les réponses', 'CORRECTION (2 min)\n1. Faux (art. 2). 2. Vrai (art. 14 et 38). 3. Faux (art. 13). 4. Vrai (art. 22 à 24).\nRevenir sur la question la moins bien réussie.'); quiz(1);
 
 
-sl('Clôture', 'Agir', 'Appliquons la loi, dès maintenant', 'CONCLUSION (1 min)\nPour l’émergence de la classe moyenne, créons des champions locaux.\nRappeler les contacts et ouvrir les questions.');
-S.addText(X('Pour l’émergence de la classe moyenne, créons des champions locaux.'), { placeholder: 'sous' }); tx('LA LOI EST EN VIGUEUR DEPUIS LE 30 DÉCEMBRE 2026', .7, 5.65, 6.6, .35, { fontSize: 15, bold: true, color: C.accent4 });
+sl('Clôture', 'Agir', 'Appliquons la loi, dès maintenant', 'CONCLUSION (1 min)\nPour l’émergence de la classe moyenne, créons des champions nationaux.\nRappeler les contacts et ouvrir les questions.');
+S.addText(X('Pour l’émergence de la classe moyenne, créons des champions nationaux.'), { placeholder: 'sous' }); tx('LA LOI EST EN VIGUEUR DEPUIS LE 30 DÉCEMBRE 2026', .7, 5.65, 6.6, .35, { fontSize: 15, bold: true, color: C.accent4 });
 carte(.7, 6.15, 5.95, 1.05); img('logo_cl_couleur', .9, 6.68 - 2.1 * rap('logo_cl_couleur') / 2, 2.1, 2.1 * rap('logo_cl_couleur'), 'Contenu local'); tx([r('armp-rdc.cd', { bold: true, fontSize: 20, color: C.accent1, breakLine: true }), r('armpdg@armp-rdc.cd', { fontSize: 14, breakLine: true }), r('+243 891 350 000', { fontSize: 14 })], 3.5, 6.15, 3.0, 1.05, { valign: 'middle' });
 
 if (MQ.size) console.log(JSON.stringify([...MQ])); p.writeFile({ fileName: OUT }).then(() => applyTheme(OUT, T)).then(() => console.log('fait', OUT));
