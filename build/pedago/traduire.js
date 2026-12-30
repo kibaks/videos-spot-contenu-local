@@ -2,7 +2,7 @@
 window.TRADUIRE = async () => {
   const q = new URLSearchParams(location.search), l = q.get('lang'); if (!l) return; document.documentElement.lang = { ln: 'ln', kg: 'ktu', lu: 'lua' }[l];
   const D = await (await fetch(new URL('affiches_langues.json', location.href))).json(), et = { ln: 'na', kg: 'ti', lu: 'ne' }[l], a = { ln: 'kino', kg: 'tii', lu: 'too ne ku' }[l], manque = [], w = document.createTreeWalker(document.getElementById('s'), NodeFilter.SHOW_TEXT), N = []; while (w.nextNode()) N.push(w.currentNode);
-  for (const n of N) { const t = n.data.replace(/\u00a0/g, ' ').trim(); if (!t || n.parentElement.closest('.inst') || /^[\d\s.,%+]+$/.test(t) || /armp|@|^\+243|^Président de|^Première|^Ministre de|^(Paki|Selemani|Ketto|Ndongala|Lokwa|Kisembo|Kasongo)$/.test(t)) continue;
+  for (const n of N) { const t = n.data.replace(/\u00a0/g, ' ').trim(); if (!t || n.parentElement.closest('.inst') || /^[\d\s.,%+]+$/.test(t) || /armp|@|^\+243|^Président de|^Première|^Ministre de|^(Paki|Selemani|Ketto|Ndongala|Dougs|Keran|Sengabo)$/.test(t)) continue;
     let r = D[t]?.[l]; if (r === undefined && /^Articles? /.test(t)) r = t.replace(/^Articles?/, 'Article').replace(/ et /g, ` ${et} `).replace(/ à /g, ` ${a} `); if (r === undefined) { manque.push(t); continue; }
     n.data = (/^\s/.test(n.data) ? ' ' : '') + r.replace(/ %/g, '\u00a0%').replace(/\(art[^)]*\)/g, m => m.replace(/ /g, '\u00a0')) + (/\s$/.test(n.data) ? ' ' : ''); }
   if (!q.get('final')) { const p = document.querySelector('.pied .r')?.parentElement; if (p) p.insertAdjacentHTML('beforeend', '<div style="font-size:.78em;font-weight:600;color:#6b7280;line-height:1.3">Projet : traduction à valider</div>'); }
