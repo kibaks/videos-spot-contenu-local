@@ -2,6 +2,7 @@ VERSIONS EN LANGUES NATIONALES — Spot « Contenu local » (ARMP)
 ================================================================
 Lingala, Swahili, Tshiluba, Kikongo (Kikongo ya Leta) : sous-titres .srt et textes de voix off
 bilingues FR / langue des spots explicatifs 90 s, 30 s et 15 s.
+NOUVELLES AFFICHES (30 décembre 2026) : <Langue>/nouvelles_affiches, textes à relire dans Relecture_nouvelles_affiches.xlsx.
 Mise à jour du 23 décembre 2026 : textes alignés sur la version française actuelle (vision, coordination
 technique, entrée en vigueur le 30 décembre 2026, devise, coordonnées de l’ARMP).
 

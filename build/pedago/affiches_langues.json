@@ -1,0 +1,682 @@
+{
+ "Sous la vision du": {
+  "ln": "Na makanisi ya",
+  "kg": "Na lukanu ya",
+  "lu": "Bilondeshile meji a"
+ },
+ "Matérialisée par la": {
+  "ln": "Oyo ekokisami na",
+  "kg": "Yina ke lungisama na",
+  "lu": "Akumbajibua kudi"
+ },
+ "Sous la coordination technique du": {
+  "ln": "Na boyangeli ya tekiniki ya",
+  "kg": "Na lutwadisu ya tekiniki ya",
+  "lu": "Ku bulombodi bua tekiniki bua"
+ },
+ "Pour l’émergence de la classe moyenne, créons des": {
+  "ln": "Mpo ete classe moyenne ekola, tokela",
+  "kg": "Sambu classe moyenne kukula, beto basisa",
+  "lu": "Bua classe moyenne ikole, tufuke"
+ },
+ "champions nationaux": {
+  "ln": "bachampions ya mboka",
+  "kg": "bachampions ya nsi",
+  "lu": "bachampions ba mu ditunga"
+ },
+ "La loi est en vigueur depuis le 30 décembre 2026": {
+  "ln": "Mobeko ebandi kosala 30 sánzá ya 12, 2026",
+  "kg": "Nsiku me yantika kusala 30 ngonda ya 12, 2026",
+  "lu": "Mukenji mmutuadije mu 30 ngondo wa 12, 2026"
+ },
+ "Loi n° 26/018 du 30 juin 2026": {
+  "ln": "Mobeko n° 26/018 ya 30 juin 2026",
+  "kg": "Nsiku n° 26/018 ya 30 juin 2026",
+  "lu": "Mukenji n° 26/018 wa 30 juin 2026"
+ },
+ "Le Contenu local,": {
+  "ln": "Contenu local",
+  "kg": "Contenu local",
+  "lu": "Contenu local"
+ },
+ "c’est quoi ?": {
+  "ln": "ezali nini?",
+  "kg": "kele nki?",
+  "lu": "ntshinyi?"
+ },
+ "Utiliser plus de biens et de services nationaux, et donner plus de place aux Congolais.": {
+  "ln": "Kosalela mingi biloko mpe misala ya mboka, mpe kopesa bana Kongo esika mingi.",
+  "kg": "Kusadila mingi bima mpi bisalu ya nsi, mpi kupesa bana ya Kongo kisika mingi.",
+  "lu": "Kukuata mudimu ne bintu ne midimu ya mu ditunga, ne kupesha bena Kongo muaba wa bungi."
+ },
+ "Les biens": {
+  "ln": "Biloko",
+  "kg": "Bima",
+  "lu": "Bintu"
+ },
+ "Les services": {
+  "ln": "Misala",
+  "kg": "Bisalu",
+  "lu": "Midimu"
+ },
+ "La main-d’œuvre": {
+  "ln": "Basali",
+  "kg": "Bansadi",
+  "lu": "Bena mudimu"
+ },
+ "La technologie": {
+  "ln": "Tekinoloji",
+  "kg": "Teknoloji",
+  "lu": "Teknoloji"
+ },
+ "Le capital": {
+  "ln": "Mbongo",
+  "kg": "Mbongo",
+  "lu": "Makuta"
+ },
+ "Toutes les entreprises, dans tous les projets publics et privés": {
+  "ln": "Bakompanyi nyonso, na misala nyonso ya Leta mpe ya bato",
+  "kg": "Bakompani yonso, na bisalu yonso ya Leta mpi ya bantu",
+  "lu": "Bakompanyi bonso, mu midimu yonso ya Mbulamatadi ne ya bantu"
+ },
+ "Votre guide": {
+  "ln": "Motambwisi na bino",
+  "kg": "Ntwadisi na beno",
+  "lu": "Mulombodi wenu"
+ },
+ "Je prépare mon plan": {
+  "ln": "Nabongisi mwango na ngai",
+  "kg": "Mu ke bongisa mwango na mono",
+  "lu": "Ndi ndongolola ndongoluelu wanyi"
+ },
+ "sur 3 ans": {
+  "ln": "ya mibu 3",
+  "kg": "ya bamvula 3",
+  "lu": "wa bidimu 3"
+ },
+ "Chaque entreprise planifie son Contenu local.": {
+  "ln": "Kompanyi nyonso ebongisi mwango ya Contenu local.",
+  "kg": "Konso kompani ke bongisa mwango ya Contenu local.",
+  "lu": "Kompanyi yonso udi ulongolola ndongoluelu wa Contenu local."
+ },
+ "Dirigeant d’une grande entreprise": {
+  "ln": "Mokambi ya kompanyi monene",
+  "kg": "Mfumu ya kompani ya nene",
+  "lu": "Mfumu wa kompanyi munene"
+ },
+ "Je dépose mon plan": {
+  "ln": "Natindi mwango",
+  "kg": "Mu ke tinda mwango",
+  "lu": "Ndi ntuma ndongoluelu"
+ },
+ "au plus tard fin juin": {
+  "ln": "liboso ya nsuka ya juin",
+  "kg": "na ntwala ya nsuka ya juin",
+  "lu": "kumpala kua ndekelu wa juin"
+ },
+ "L’Autorité l’étudie": {
+  "ln": "Bakonzi batali",
+  "kg": "Bamfumu ke tala",
+  "lu": "Bakokeshi bakonkonona"
+ },
+ "en 45 jours ouvrables": {
+  "ln": "na mikolo 45 ya mosala",
+  "kg": "na bilumbu 45 ya kisalu",
+  "lu": "mu matuku 45 a mudimu"
+ },
+ "Je rends compte": {
+  "ln": "Napesi rapport",
+  "kg": "Mu ke pesa rapport",
+  "lu": "Ndi mfila luapolo"
+ },
+ "par un rapport chaque année": {
+  "ln": "rapport moko na mobu",
+  "kg": "rapport mosi konso mvula",
+  "lu": "luapolo lumue tshidimu tshionso"
+ },
+ "Dans le plan : des cibles, des indicateurs, un calendrier et un budget": {
+  "ln": "Na mwango: mikano, bilembo, manaka mpe mbongo",
+  "kg": "Na mwango: balukanu, bidimbu, manaka mpi mbongo",
+  "lu": "Mu ndongoluelu: bipatshila, bimanyinu, kalandrie ne makuta"
+ },
+ "J’achète d’abord": {
+  "ln": "Nasombi liboso",
+  "kg": "Mu ke sumba ntete",
+  "lu": "Ndi nsumba kumpala"
+ },
+ "congolais": {
+  "ln": "ya Kongo",
+  "kg": "ya Kongo",
+  "lu": "bia Kongo"
+ },
+ "Les biens et les services produits sur place passent en premier.": {
+  "ln": "Biloko mpe misala oyo esalemi awa eyaka liboso.",
+  "kg": "Bima mpi bisalu yina me salama awa ke kwisa ntete.",
+  "lu": "Bintu ne midimu bienzela muaba eu bidi bianjila kumpala."
+ },
+ "Menuisière, cheffe d’entreprise": {
+  "ln": "Kabinda, mokambi ya kompanyi",
+  "kg": "Kabinda, mfumu ya kompani",
+  "lu": "Kabinda, mfumu wa kompanyi"
+ },
+ "Agriculture": {
+  "ln": "Bilanga",
+  "kg": "Bilanga",
+  "lu": "Budimi"
+ },
+ "Mines": {
+  "ln": "Mabanga ya motuya",
+  "kg": "Matadi ya ntalu",
+  "lu": "Mabue a mushinga"
+ },
+ "Bois": {
+  "ln": "Mabaya",
+  "kg": "Mabaya",
+  "lu": "Mabaya"
+ },
+ "Pêche et élevage": {
+  "ln": "Mbisi mpe bibwele",
+  "kg": "Mbisi mpi bitwisi",
+  "lu": "Mishipa ne nyama"
+ },
+ "Textile": {
+  "ln": "Bilamba",
+  "kg": "Bilele",
+  "lu": "Bilamba"
+ },
+ "Matériaux": {
+  "ln": "Biloko ya kotonga",
+  "kg": "Bima ya kutunga",
+  "lu": "Bintu bia kuibaka"
+ },
+ "Pour importer, il faut une dérogation.": {
+  "ln": "Mpo na kokotisa, esengeli ndingisa.",
+  "kg": "Sambu na kukotisa, yo ke lomba nswa.",
+  "lu": "Bua kubueja, bidi bikengela dianyisha."
+ },
+ "Des marchés réservés aux": {
+  "ln": "Eteni ebombami mpo na",
+  "kg": "Kitini ya kubumba sambu na",
+  "lu": "Tshitupa tshilamina"
+ },
+ "entreprises congolaises": {
+  "ln": "bakompanyi ya Kongo",
+  "kg": "bakompani ya Kongo",
+  "lu": "bakompanyi ba Kongo"
+ },
+ "Responsable des marchés publics": {
+  "ln": "Mokambi ya mombongo ya Leta",
+  "kg": "Mfumu ya bamarché ya Leta",
+  "lu": "Mulombodi wa marchés publics"
+ },
+ "des marchés publics": {
+  "ln": "ya mombongo ya Leta",
+  "kg": "ya bamarché ya Leta",
+  "lu": "ya marchés publics"
+ },
+ "la première année": {
+  "ln": "na mobu ya liboso",
+  "kg": "na mvula ya ntete",
+  "lu": "mu tshidimu tshia kumpala"
+ },
+ "dès la deuxième année": {
+  "ln": "kobanda mobu ya mibale",
+  "kg": "banda mvula ya zole",
+  "lu": "kubangila ku tshidimu tshibidi"
+ },
+ "La part se vérifie en montant et en nombre. Les grands projets sont découpés en lots.": {
+  "ln": "Batalaka eteni na motuya mpe na motango. Misala minene ekabolami.",
+  "kg": "Bo ke tala kitini na mbongo mpi na ntalu. Bisalu ya nene me kabulwa.",
+  "lu": "Badi bakontolola tshitupa mu mushinga ne mu bungi. Midimu minene mikosolola."
+ },
+ "Mon entreprise": {
+  "ln": "Kompanyi na ngai",
+  "kg": "Kompani na mono",
+  "lu": "Kompanyi wanyi"
+ },
+ "est-elle": {
+  "ln": "ezali",
+  "kg": "kele",
+  "lu": "udi"
+ },
+ "congolaise ?": {
+  "ln": "ya Kongo?",
+  "kg": "ya Kongo?",
+  "lu": "wa Kongo?"
+ },
+ "La loi pose quatre conditions, toutes obligatoires.": {
+  "ln": "Mobeko esengi makambo minei, nyonso esengeli.",
+  "kg": "Nsiku ke lomba mambu iya, yonso ya mfunu.",
+  "lu": "Mukenji udi ulomba malu anayi, onso adi akengela."
+ },
+ "Un siège social": {
+  "ln": "Biro monene",
+  "kg": "Biro ya nene",
+  "lu": "Biro munene"
+ },
+ "en République démocratique du Congo": {
+  "ln": "na RDC",
+  "kg": "na RDC",
+  "lu": "mu RDC"
+ },
+ "51 % du capital": {
+  "ln": "51 % ya mbongo",
+  "kg": "51 % ya mbongo",
+  "lu": "51 % wa makuta"
+ },
+ "au moins, détenu par des Congolais": {
+  "ln": "to koleka, na maboko ya bana Kongo",
+  "kg": "to kuluta, na maboko ya bana ya Kongo",
+  "lu": "anyi kupita, mu bianza bia bena Kongo"
+ },
+ "Une direction": {
+  "ln": "Bakambi mingi",
+  "kg": "Bantwadisi mingi",
+  "lu": "Bamfumu ba bungi"
+ },
+ "composée en majorité de Congolais": {
+  "ln": "bana Kongo",
+  "kg": "bana ya Kongo",
+  "lu": "bena Kongo"
+ },
+ "Un personnel": {
+  "ln": "Basali mingi",
+  "kg": "Bansadi mingi",
+  "lu": "Bena mudimu ba bungi"
+ },
+ "essentiellement congolais": {
+  "ln": "bana Kongo",
+  "kg": "bana ya Kongo",
+  "lu": "bena Kongo"
+ },
+ "L’emploi :": {
+  "ln": "Mosala:",
+  "kg": "Kisalu:",
+  "lu": "Mudimu:"
+ },
+ "les Congolais d’abord": {
+  "ln": "bana Kongo liboso",
+  "kg": "bana ya Kongo ntete",
+  "lu": "bena Kongo kumpala"
+ },
+ "Jeune technicien": {
+  "ln": "Elenge teknisien",
+  "kg": "Leke teknisien",
+  "lu": "Nsonga teknisien"
+ },
+ "des emplois non qualifiés, en priorité pour la communauté locale": {
+  "ln": "ya misala oyo esengi boyekoli ya sipesiale te, liboso mpo na bato ya esika yango",
+  "kg": "ya bisalu ya kukonda kulonguka ya sipesiale, ntete sambu na bantu ya kisika yina",
+  "lu": "ya midimu kayiyi ilomba dilonga dia pa buayo, kumpala bua bena muaba au"
+ },
+ "au moins des emplois qualifiés et des postes de direction, en 3 ans": {
+  "ln": "to koleka, ya misala ya mayele mpe ya bokambi, na mibu 3",
+  "kg": "to kuluta, ya bisalu ya mayele mpi ya lutwadisu, na bamvula 3",
+  "lu": "anyi kupita, ya midimu ya meji ne ya bulombodi, mu bidimu 3"
+ },
+ "Apprendre, maîtriser,": {
+  "ln": "Koyekola, koyeba malamu,",
+  "kg": "Kulonguka, kuzaba mbote,",
+  "lu": "Kulonga, kumanya bimpe,"
+ },
+ "utiliser chez nous": {
+  "ln": "kosalela awa na biso",
+  "kg": "kusadila awa na beto",
+  "lu": "kukuata nabi mudimu kuetu"
+ },
+ "Le transfert des connaissances, jusqu’à l’intelligence artificielle.": {
+  "ln": "Kopesa mayele, kino na intelligence artificielle.",
+  "kg": "Kupesa mayele, tii na intelligence artificielle.",
+  "lu": "Kupetesha meji, too ne ku intelligence artificielle."
+ },
+ "Laborantine": {
+  "ln": "Mosali ya laboratware",
+  "kg": "Nsadi ya laboratware",
+  "lu": "Muena mudimu wa mu laboratware"
+ },
+ "Un plan de transfert": {
+  "ln": "Mwango ya kopesa mayele",
+  "kg": "Mwango ya kupesa mayele",
+  "lu": "Ndongoluelu wa kupetesha meji"
+ },
+ "pour les entreprises étrangères des secteurs stratégiques": {
+  "ln": "mpo na bakompanyi ya bapaya, na biteni ya ntina mingi",
+  "kg": "sambu na bakompani ya bansi ya nkaka, na bitini ya mfunu mingi",
+  "lu": "bua bakompanyi ba ku matunga makuabu, mu bitupa bia mushinga"
+ },
+ "Un volet formation": {
+  "ln": "Eteni ya boyekoli",
+  "kg": "Kitini ya kulonguka",
+  "lu": "Tshitupa tshia dilonga"
+ },
+ "dans les contrats importants, publics et privés": {
+  "ln": "na bakontra ya minene, ya Leta mpe ya bato",
+  "kg": "na bakontra ya nene, ya Leta mpi ya bantu",
+  "lu": "mu makontra manene, a Mbulamatadi ne a bantu"
+ },
+ "L’intelligence artificielle": {
+  "ln": "Intelligence artificielle",
+  "kg": "Intelligence artificielle",
+  "lu": "Intelligence artificielle"
+ },
+ "exemple de savoir-faire à maîtriser au Congo": {
+  "ln": "ndakisa ya mayele ya koyeba na Kongo",
+  "kg": "mbandu ya mayele ya kuzaba na Kongo",
+  "lu": "tshilejilu tshia meji a kumanya mu Kongo"
+ },
+ "Le capital s’ouvre": {
+  "ln": "Mbongo efungwami",
+  "kg": "Mbongo me kangukila",
+  "lu": "Makuta mmunzuluka"
+ },
+ "aux Congolais": {
+  "ln": "na bana Kongo",
+  "kg": "bana ya Kongo",
+  "lu": "kudi bena Kongo"
+ },
+ "La part minimale dépend du secteur.": {
+  "ln": "Eteni ya moke, na mosala na mosala.",
+  "kg": "Kitini ya fioti, na konso kisalu.",
+  "lu": "Tshitupa tshikese, bilondeshile mudimu."
+ },
+ "Transporteur": {
+  "ln": "Mokumbi motuka",
+  "kg": "Ntambusi ya kaminyo",
+  "lu": "Muendeshi wa mashinyi"
+ },
+ "Hydrocarbures": {
+  "ln": "Petrole na gaz",
+  "kg": "Petrole ti gaz",
+  "lu": "Petrole ne gaz"
+ },
+ "Industrie, BTP, santé, transport aérien": {
+  "ln": "Izini, botongi, kolongono, mpepo",
+  "kg": "Izini, kutunga, mavimpi, avion",
+  "lu": "Izini, dibaka, makanda, ndeke"
+ },
+ "Agroalimentaire, commerce, transport terrestre": {
+  "ln": "Bilei, mombongo, mituka",
+  "kg": "Madia, mumbongo, bakaminyo",
+  "lu": "Biakudia, mushinga, mashinyi"
+ },
+ "Énergie, eau, tourisme, matériaux": {
+  "ln": "Mwinda, mai, botamboli, biloko ya kotonga",
+  "kg": "Mwinda, masa, kutambula, bima ya kutunga",
+  "lu": "Mwinya, mayi, luendu, bintu bia kuibaka"
+ },
+ "Exploitation agricole, artisanat": {
+  "ln": "Bilanga, misala ya maboko",
+  "kg": "Bilanga, bisalu ya maboko",
+  "lu": "Budimi, midimu ya bianza"
+ },
+ "Forêt, pêche, élevage, médias": {
+  "ln": "Zamba, mbisi, bibwele, bapanzi-sango",
+  "kg": "Mfinda, mbisi, bitwisi, nsangu",
+  "lu": "Mitshi, mishipa, nyama, ngumu"
+ },
+ "Petit commerce": {
+  "ln": "Mombongo ya moke",
+  "kg": "Mumbongo ya fioti",
+  "lu": "Mushinga mukese"
+ },
+ "pour les travailleurs congolais de l’entreprise": {
+  "ln": "mpo na basali ya Kongo ya kompanyi",
+  "kg": "sambu na bansadi ya Kongo ya kompani",
+  "lu": "bua bena mudimu ba Kongo ba kompanyi"
+ },
+ "Que faire": {
+  "ln": "Tosala nini",
+  "kg": "Beto sala nki",
+  "lu": "Tuenze tshinyi"
+ },
+ "dès maintenant ?": {
+  "ln": "banda sikoyo?",
+  "kg": "banda ntangu yai?",
+  "lu": "kubangila mpindieu?"
+ },
+ "Cinq actions pour mettre mon entreprise en règle.": {
+  "ln": "Misala mitano mpo kompanyi na ngai etosa mobeko.",
+  "kg": "Mambu tanu sambu kompani na mono kulemfuka na nsiku.",
+  "lu": "Malu atanu bua kompanyi wanyi atumikile mukenji."
+ },
+ "Préparer": {
+  "ln": "Kobongisa",
+  "kg": "Kubongisa",
+  "lu": "Kulongolola"
+ },
+ "le premier plan sur trois ans (art. 10)": {
+  "ln": "mwango ya liboso ya mibu misato (art. 10)",
+  "kg": "mwango ya ntete ya bamvula tatu (art. 10)",
+  "lu": "ndongoluelu wa kumpala wa bidimu bisatu (art. 10)"
+ },
+ "Auditer": {
+  "ln": "Kotala",
+  "kg": "Kutala",
+  "lu": "Kukonkonona"
+ },
+ "les effectifs (art. 15)": {
+  "ln": "motango ya basali (art. 15)",
+  "kg": "ntalu ya bansadi (art. 15)",
+  "lu": "bungi bua bena mudimu (art. 15)"
+ },
+ "Cartographier": {
+  "ln": "Kokoma liste",
+  "kg": "Kusonika liste",
+  "lu": "Kufunda liste"
+ },
+ "les achats et les importations (art. 13)": {
+  "ln": "bosombi mpe biloko ya mikili mosusu (art. 13)",
+  "kg": "kusumba mpi bima ya bansi ya nkaka (art. 13)",
+  "lu": "disumba ne bintu bia ku matunga (art. 13)"
+ },
+ "Organiser": {
+  "ln": "Kopesa mayele",
+  "kg": "Kupesa mayele",
+  "lu": "Kupetesha meji"
+ },
+ "le transfert de technologies (art. 16 et 17)": {
+  "ln": "ya tekinoloji (art. 16 na 17)",
+  "kg": "ya teknoloji (art. 16 ti 17)",
+  "lu": "a teknoloji (art. 16 ne 17)"
+ },
+ "Anticiper": {
+  "ln": "Komibongisa",
+  "kg": "Kudibongisa",
+  "lu": "Kudilongolola"
+ },
+ "l’ouverture du capital (art. 22)": {
+  "ln": "mpo na kofungola mbongo (art. 22)",
+  "kg": "sambu na kukangula mbongo (art. 22)",
+  "lu": "bua kunzulula makuta (art. 22)"
+ },
+ "Le Contenu local": {
+  "ln": "Contenu local",
+  "kg": "Contenu local",
+  "lu": "Contenu local"
+ },
+ "en un coup d’œil": {
+  "ln": "na mokuse",
+  "kg": "na nkufi",
+  "lu": "mu tshikoso"
+ },
+ "C’est quoi ? Cinq leviers nationaux à renforcer": {
+  "ln": "Ezali nini? Makambo mitano ya mboka",
+  "kg": "Yo kele nki? Mambu tanu ya nsi",
+  "lu": "Ntshinyi? Malu atanu a mu ditunga"
+ },
+ "Les six principales obligations": {
+  "ln": "Mikumba motoba ya ntina",
+  "kg": "Mikumba sambanu ya mfunu",
+  "lu": "Malu asambombo a kukumbaja"
+ },
+ "1. Planifier": {
+  "ln": "1. Mwango",
+  "kg": "1. Mwango",
+  "lu": "1. Ndongoluelu"
+ },
+ "3 ans": {
+  "ln": "mibu 3",
+  "kg": "bamvula 3",
+  "lu": "bidimu 3"
+ },
+ "la durée du plan de chaque entreprise": {
+  "ln": "ntango ya mwango ya kompanyi nyonso",
+  "kg": "ntangu ya mwango ya konso kompani",
+  "lu": "matuku a ndongoluelu wa kompanyi yonso"
+ },
+ "2. Acheter congolais": {
+  "ln": "2. Kosomba ya Kongo",
+  "kg": "2. Kusumba ya Kongo",
+  "lu": "2. Kusumba bia Kongo"
+ },
+ "D’abord ici": {
+  "ln": "Awa liboso",
+  "kg": "Awa ntete",
+  "lu": "Muaba eu kumpala"
+ },
+ "3. Zone exclusive": {
+  "ln": "3. Eteni ebombami",
+  "kg": "3. Kitini ya kubumba",
+  "lu": "3. Tshitupa tshilama"
+ },
+ "25 % puis 51 %": {
+  "ln": "25 %, na nsima 51 %",
+  "kg": "25 %, na nima 51 %",
+  "lu": "25 %, pashishe 51 %"
+ },
+ "la part des marchés publics réservée aux entreprises congolaises": {
+  "ln": "ya mombongo ya Leta mpo na bakompanyi ya Kongo",
+  "kg": "ya bamarché ya Leta sambu na bakompani ya Kongo",
+  "lu": "ya marchés publics bua bakompanyi ba Kongo"
+ },
+ "4. Employer": {
+  "ln": "4. Mosala",
+  "kg": "4. Kisalu",
+  "lu": "4. Mudimu"
+ },
+ "au moins des emplois qualifiés et de direction, en 3 ans ; 100 % des non qualifiés": {
+  "ln": "to koleka, ya misala ya mayele mpe ya bokambi, na mibu 3; 100 % ya misala mosusu",
+  "kg": "to kuluta, ya bisalu ya mayele mpi ya lutwadisu, na bamvula 3; 100 % ya bisalu ya nkaka",
+  "lu": "anyi kupita, ya midimu ya meji ne ya bulombodi, mu bidimu 3; 100 % ya midimu mikuabu"
+ },
+ "5. Transférer": {
+  "ln": "5. Kopesa mayele",
+  "kg": "5. Kupesa mayele",
+  "lu": "5. Kupetesha meji"
+ },
+ "Technologies": {
+  "ln": "Tekinoloji",
+  "kg": "Teknoloji",
+  "lu": "Teknoloji"
+ },
+ "Un plan de transfert pour les entreprises étrangères des secteurs stratégiques. Exemple : l’intelligence artificielle.": {
+  "ln": "Mwango ya kopesa mayele mpo na bakompanyi ya bapaya, na biteni ya ntina. Ndakisa: intelligence artificielle.",
+  "kg": "Mwango ya kupesa mayele sambu na bakompani ya bansi ya nkaka, na bitini ya mfunu. Mbandu: intelligence artificielle.",
+  "lu": "Ndongoluelu wa kupetesha meji bua bakompanyi ba ku matunga makuabu, mu bitupa bia mushinga. Tshilejilu: intelligence artificielle."
+ },
+ "6. Ouvrir le capital": {
+  "ln": "6. Kofungola mbongo",
+  "kg": "6. Kukangula mbongo",
+  "lu": "6. Kunzulula makuta"
+ },
+ "aux travailleurs congolais, en plus de la part fixée par secteur": {
+  "ln": "mpo na basali ya Kongo, likolo ya eteni ya mosala na mosala",
+  "kg": "sambu na bansadi ya Kongo, na zulu ya kitini ya konso kisalu",
+  "lu": "bua bena mudimu ba Kongo, pa mutu pa tshitupa tshia mudimu"
+ },
+ "Qui veille ?": {
+  "ln": "Nani atalaka?",
+  "kg": "Nani ke tala?",
+  "lu": "Nganyi udi ukontolola?"
+ },
+ "L’ARMP pour le secteur public, l’ARSP pour le secteur privé (articles 4 et 5).": {
+  "ln": "ARMP mpo na Leta, ARSP mpo na bakompanyi ya bato (article 4 na 5).",
+  "kg": "ARMP sambu na Leta, ARSP sambu na bakompani ya bantu (article 4 ti 5).",
+  "lu": "ARMP bua Mbulamatadi, ARSP bua bakompanyi ba bantu (article 4 ne 5)."
+ },
+ "L’État accompagne": {
+  "ln": "Leta asalisaka",
+  "kg": "Leta ke sadisaka",
+  "lu": "Mbulamatadi udi wambuluisha"
+ },
+ "Mentorat, banques d’investissement, Fonds national, aide à la formalisation, allègements fiscaux (articles 19, 20, 25 à 28).": {
+  "ln": "Lisungi ya bakompanyi ya minene, babanki ya investissement, Fonds ya mboka, lisalisi mpo na mibeko, bokiti ya mpako (article 19, 20, 25 kino 28).",
+  "kg": "Lusadisu ya bakompani ya nene, babanki ya investissement, Fonds ya nsi, lusadisu sambu na bansiku, kukulumusa mpaku (article 19, 20, 25 tii 28).",
+  "lu": "Diambuluisha dia bakompanyi banene, babanki ba investissement, Fonds wa ditunga, diambuluisha bua mikenji, dikepesha mpaku (article 19, 20, 25 too ne ku 28)."
+ },
+ "En cas de manquement": {
+  "ln": "Soki moto atosi te",
+  "kg": "Kana muntu me lemfuka ve",
+  "lu": "Muntu yeye kayi mutumikile"
+ },
+ "Mise en demeure, puis sanctions jusqu’à 2 milliards de francs congolais (articles 31 et 36).": {
+  "ln": "Likebisi na mokanda, na nsima bitumbu kino miliare 2 ya falanga ya Kongo (article 31 na 36).",
+  "kg": "Lukebisu na mukanda, na nima bitumbu tii bamiliare 2 ya bafalanga ya Kongo (article 31 ti 36).",
+  "lu": "Didimuija ku mukanda, pashishe manyoka too ne ku miliyare 2 ya falanga wa Kongo (article 31 ne 36)."
+ },
+ "Biens, services, main-d’œuvre, technologie et capital congolais": {
+  "ln": "Biloko, misala, basali, tekinoloji mpe mbongo ya Kongo",
+  "kg": "Bima, bisalu, bansadi, teknoloji mpi mbongo ya Kongo",
+  "lu": "Bintu, midimu, bena mudimu, teknoloji ne makuta a Kongo"
+ },
+ "Élevage et pêche": {
+  "ln": "Bibwele mpe mbisi",
+  "kg": "Bitwisi mpi mbisi",
+  "lu": "Nyama ne mishipa"
+ },
+ "Forêt et bois": {
+  "ln": "Zamba mpe mabaya",
+  "kg": "Mfinda mpi mabaya",
+  "lu": "Mitshi ne mabaya"
+ },
+ "Agroalimentaire": {
+  "ln": "Bilei",
+  "kg": "Madia",
+  "lu": "Biakudia"
+ },
+ "Énergie et eau": {
+  "ln": "Mwinda mpe mai",
+  "kg": "Mwinda mpi masa",
+  "lu": "Mwinya ne mayi"
+ },
+ "Artisanat": {
+  "ln": "Misala ya maboko",
+  "kg": "Bisalu ya maboko",
+  "lu": "Midimu ya bianza"
+ },
+ "Industrie": {
+  "ln": "Izini",
+  "kg": "Izini",
+  "lu": "Izini"
+ },
+ "BTP, matériaux": {
+  "ln": "Botongi",
+  "kg": "Kutunga",
+  "lu": "Dibaka"
+ },
+ "Transport": {
+  "ln": "Mituka",
+  "kg": "Bakaminyo",
+  "lu": "Mashinyi"
+ },
+ "Commerce": {
+  "ln": "Mombongo",
+  "kg": "Mumbongo",
+  "lu": "Mushinga"
+ },
+ "Tourisme": {
+  "ln": "Botamboli",
+  "kg": "Kutambula",
+  "lu": "Luendu"
+ },
+ "Santé": {
+  "ln": "Kolongono",
+  "kg": "Mavimpi",
+  "lu": "Makanda"
+ },
+ "Médias": {
+  "ln": "Bapanzi-sango",
+  "kg": "Nsangu",
+  "lu": "Ngumu"
+ }
+}
