@@ -102,8 +102,10 @@ date(t,a){ const k=mot('p13','trente'), cx=W/2, cy=V?735:322, z=V?1.12:1, n=['ka
    +n.map((m,i)=>{const h=Math.max(0,Math.sin((t-V0('p13')-3+i*.18)*5))*(t>mot('p13',V3?'appliquons':'preparez')?16:0); return acteur(m,[[a,{luzolo:'doigt',mputu:'pouce',kalala:'montre',bahati:'tablette',lokwa:'pouce'}[m]||'pose']],t,{x:xs[i],y:H+22-h,h:hs[i],t0:a+.1+i*.1,parle:m==='kalala'})}).join('') },
 fin(t,a){ if(!V3) return finAncienne(t,a); const k=V0('f1'), k2=V0('f2'), cx=W/2, u=io(pr(t,k2-.75,.7)), e=TAB?290:360, yc=V?945:640;   // le logo du Contenu local d'abord, puis celui de l'ARMP
   LOGO=V?[[l4,a+.15,cx,240,760],[l3,k2-.4,cx,1130,480]]:[[l4,a+.15,cx-e*u,lp(110,150,u),lp(560,470,u)],[l3,k2-.3,cx+e,215,TAB?420:480]];
+  const seul=new URLSearchParams(location.search).get('cut')==='film'; if(seul) LOGO=V?[[l3,k2-.4,cx,1130,480]]:[[l3,k2-.3,cx,290,TAB?400:430]];   // film de Paki : le texte « Contenu local » à la place du logo
   return `<rect width="${W}" height="${H}" fill="url(#fc)"/><g opacity=".5"><path d="M${cx-60} ${H*.42}h120L${cx+(V?420:560)} ${H}h-130z" fill="#cddcf2"/><path d="M${cx-250} ${H*.66}h120L${cx-(V?330:430)} ${H}h-130z" fill="#cddcf2"/></g>`
-   +(V?'':`<rect x="${cx-1.5}" y="190" width="3" height="${f(290*pr(t,k2-.3,.4))}" fill="#a9bfe0"/>`)
+   +(V||seul?'':`<rect x="${cx-1.5}" y="190" width="3" height="${f(290*pr(t,k2-.3,.4))}" fill="#a9bfe0"/>`)
+   +(seul?mon(t,a+.15,txt(cx,V?640:lp(330,105,u),V?104:112,'Contenu local',{w:900,fam:'Cinzel',a:'c',c:B}),20):'')
    +mon(t,Math.max(a+.6,k+1),txt(cx,yc,V?46:47,'Pour l’*émergence* de la classe moyenne,|créons des *champions nationaux*.',{w:600,a:'c',lh:1.35}),20)
    +mon(t,k2+.1,txt(cx,V?1425:812,V?50:48,'armp-rdc.cd',{w:800,a:'c',c:B})+txt(cx,V?1497:882,V?28:27,'armpdg@armp-rdc.cd · +243 891 350 000',{w:600,a:'c'}),20) }
 };
