@@ -1,4 +1,4 @@
-# Version « histoire » (L'atelier de Mputu) : voix off, temps des scènes, légendes, musique traditionnelle.
+# Version « histoire » (L'atelier de Ketto) : voix off, temps des scènes, légendes, musique traditionnelle.
 import json, os, subprocess, numpy as np, soundfile as sf
 import vo2
 from vo2 import tts, speakable, process, SR, HERE, B, FRP
@@ -6,18 +6,18 @@ from vo2 import tts, speakable, process, SR, HERE, B, FRP
 IMG = 'story/img/'
 TEXTS = [
  'À Kinshasa, comme partout au Congo, des talents se lèvent chaque matin.',
- 'Voici Mputu. Avec ses apprentis, elle fabrique des pupitres dans son atelier.',
+ 'Voici Ketto. Avec ses apprentis, elle fabrique des pupitres dans son atelier.',
  'Son rêve : grandir, créer des emplois et équiper les écoles du pays.',
  'Sous la vision de Son Excellence Monsieur le Président de la République, Chef de l’État, matérialisée par Son Excellence Madame la Première Ministre, Chef du Gouvernement, la RDC s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le Contenu local.',
- 'Avec cette loi, le rêve de Mputu devient possible.',
- 'L’atelier de Mputu se formalise pour saisir les nouvelles opportunités.',
+ 'Avec cette loi, le rêve de Ketto devient possible.',
+ 'L’atelier de Ketto se formalise pour saisir les nouvelles opportunités.',
  'Car désormais, les autorités contractantes intègrent le Contenu local dans la commande publique.',
  'Entreprises nationales et étrangères bâtissent des partenariats durables et partagent leur savoir-faire.',
  'Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.',
  'Depuis le 30 décembre 2026, la loi est en vigueur. Faisons de cette réforme une réalité !',
  'Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises, la régulation du Contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.',
- 'À l’image de Mputu, faisons grandir nos talents et nos entreprises.',
- 'Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.',
+ 'À l’image de Ketto, faisons grandir nos talents et nos entreprises.',
+ 'Le Contenu local : pour l’émergence de la classe moyenne, créons des champions nationaux.',
  'Un message de l’ARMP.']
 # scènes : une par phrase (la dernière phrase = apparition du logo dans la scène finale)
 SCENES = [
@@ -36,19 +36,19 @@ SCENES = [
  ['fin', 0, 'st_end', {}]]
 TX = {
  'st1': {'kicker': 'Kinshasa · République démocratique du Congo', 'title': 'Des talents qui se lèvent chaque matin'},
- 'st2': {'kicker': 'Mputu, menuisière', 'title': 'Un atelier, des apprentis, des pupitres'},
+ 'st2': {'kicker': 'Ketto, menuisière', 'title': 'Un atelier, des apprentis, des pupitres'},
  'st3': {'kicker': 'Son ambition', 'title': 'Créer des emplois et <span class="hl">équiper les écoles</span>'},
  'st_pat': {'kicker': 'Sous la vision du Président de la République, Chef de l’État', 'l1': 'Loi n° 26/018 du 30 juin 2026', 'l2': 'sur le Contenu local',
             'n1': 'Félix-Antoine TSHISEKEDI TSHILOMBO', 'r1': 'Président de la République, Chef de l’État',
             'n2': 'Judith SUMINWA TULUKA', 'r2': 'Première Ministre, Chef du Gouvernement'},
  'st_coo': {'kicker': 'Sous la coordination technique', 'title': 'Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises'},
- 'st4': {'kicker': 'Loi n° 26/018 du 30 juin 2026', 'title': 'Le <span class="hl">Contenu local</span>, une chance pour Mputu'},
+ 'st4': {'kicker': 'Loi n° 26/018 du 30 juin 2026', 'title': 'Le <span class="hl">Contenu local</span>, une chance pour Ketto'},
  'st5': {'kicker': 'Entrepreneurs congolais', 'title': 'Se formaliser pour <span class="hl">saisir les opportunités</span>'},
  'st_cmd': {'kicker': 'Commande publique', 'title': 'Les autorités contractantes intègrent le <span class="hl">Contenu local</span>',
             'lead': 'La commande publique au service de l’économie nationale.'},
  'st_part': {'kicker': 'Entreprises nationales et étrangères', 'title': 'Des <span class="hl">partenariats durables</span>',
              'lead': 'Transfert de savoir-faire et création de valeur en RDC.'},
- 'st_end': {'s2': 'Pour l’<span class="r">émergence</span> de la classe moyenne,<br>créons des <span class="r">champions locaux</span>.'},
+ 'st_end': {'s2': 'Pour l’<span class="r">émergence</span> de la classe moyenne,<br>créons des <span class="r">champions nationaux</span>.'},
  'st_fin': {'kicker': 'Ensemble', 'title': 'Faisons grandir nos <span class="hl">talents</span> et nos <span class="hl">entreprises</span>'},
 }
 CLONE = os.environ.get('VOIX_CLONE')  # dossier NN.wav de la voix clonée ; sinon synthèse Kokoro

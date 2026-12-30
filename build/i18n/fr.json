@@ -61,7 +61,7 @@
   },
   "fin": {
    "s1": "Le Contenu local",
-   "s2": "Pour l’<span class=\"r\">émergence</span> de la classe moyenne,<br>créons des <span class=\"r\">champions locaux</span>.",
+   "s2": "Pour l’<span class=\"r\">émergence</span> de la classe moyenne,<br>créons des <span class=\"r\">champions nationaux</span>.",
    "msg": "Un message de l’Autorité de Régulation des Marchés Publics",
    "site": "armp-rdc.cd",
    "contact": "armpdg@armp-rdc.cd · +243 891 350 000<span>Immeuble Crown Tower, 4<sup style=\"font-size:.6em\">e</sup> niveau · Kinshasa-Gombe</span>"
@@ -177,7 +177,7 @@
    "title": "Des talents qui se lèvent chaque matin"
   },
   "st2": {
-   "kicker": "Mputu, menuisière",
+   "kicker": "Ketto, menuisière",
    "title": "Un atelier, des apprentis, des pupitres"
   },
   "st3": {
@@ -186,7 +186,7 @@
   },
   "st4": {
    "kicker": "Loi n° 26/018 du 30 juin 2026",
-   "title": "Le <span class=\"hl\">Contenu local</span>, une chance pour Mputu"
+   "title": "Le <span class=\"hl\">Contenu local</span>, une chance pour Ketto"
   },
   "st5": {
    "kicker": "Entrepreneurs congolais",
@@ -207,7 +207,7 @@
    "title": "Faisons grandir nos <span class=\"hl\">talents</span> et nos <span class=\"hl\">entreprises</span>"
   },
   "st_end": {
-   "s2": "Pour l’<span class=\"r\">émergence</span> de la classe moyenne,<br>créons des <span class=\"r\">champions locaux</span>."
+   "s2": "Pour l’<span class=\"r\">émergence</span> de la classe moyenne,<br>créons des <span class=\"r\">champions nationaux</span>."
   },
   "st_pat": {
    "kicker": "Sous la vision du Président de la République, Chef de l’État",
@@ -237,7 +237,7 @@
    "À compter du 30 décembre 2026, préparons-nous à faire de cette réforme une réalité.",
    "Dans le secteur public, l’ARMP assure la régulation du Contenu local ; dans le secteur privé, c’est l’ARSP.",
    "Ensemble, construisons une économie congolaise plus forte, plus inclusive et plus compétitive.",
-   "Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.",
+   "Le Contenu local : pour l’émergence de la classe moyenne, créons des champions nationaux.",
    "Un message de l’Autorité de Régulation des Marchés Publics — ARMP."
   ],
   "tv30": [
@@ -247,12 +247,12 @@
    "Autorités contractantes, intégrez le Contenu local dans la commande publique.",
    "Investisseurs, grandissez avec le Congo.",
    "Dès le 30 décembre 2026, informez-vous auprès de l’ARMP et de l’ARSP.",
-   "Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux. Un message de l’ARMP."
+   "Le Contenu local : pour l’émergence de la classe moyenne, créons des champions nationaux. Un message de l’ARMP."
   ],
   "caps15": [
    "Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous : formalisez vos activités, développez vos compétences, renforcez votre compétitivité.",
    "Loi sur le Contenu local : entrée en vigueur le 30 décembre 2026.",
-   "Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux."
+   "Le Contenu local : pour l’émergence de la classe moyenne, créons des champions nationaux."
   ]
  },
  "subtimes": {
@@ -525,12 +525,12 @@
    "Autorités contractantes, intégrez le Contenu local dans la commande publique.",
    "Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.",
    "La loi est en vigueur : informez-vous auprès de l’ARMP et de l’ARSP.",
-   "Pour l’émergence de la classe moyenne, créons des champions locaux."
+   "Pour l’émergence de la classe moyenne, créons des champions nationaux."
   ],
   "caps15": [
    "Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous.",
    "La loi est entrée en vigueur le 30 décembre 2026.",
-   "Pour l’émergence de la classe moyenne, créons des champions locaux."
+   "Pour l’émergence de la classe moyenne, créons des champions nationaux."
   ],
   "main90": [
    "Le Congo est riche de ses ressources, de ses talents et de ses entreprises.",
@@ -550,18 +550,18 @@
    "et du Développement des Petites et Moyennes Entreprises,",
    "la régulation du Contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.",
    "Ensemble, construisons une économie plus forte, plus inclusive et plus compétitive.",
-   "Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.",
+   "Le Contenu local : pour l’émergence de la classe moyenne, créons des champions nationaux.",
    "Un message de l’ARMP."
   ],
   "story90": [
    "À Kinshasa, comme partout au Congo, des talents se lèvent chaque matin.",
-   "Voici Mputu. Avec ses apprentis, elle fabrique des pupitres dans son atelier.",
+   "Voici Ketto. Avec ses apprentis, elle fabrique des pupitres dans son atelier.",
    "Son rêve : grandir, créer des emplois et équiper les écoles du pays.",
    "Sous la vision de Son Excellence Monsieur le Président de la République, Chef de l’État,",
    "matérialisée par Son Excellence Madame la Première Ministre, Chef du Gouvernement,",
    "la RDC s’est dotée de la Loi n° 26/018 du 30 juin 2026 sur le Contenu local.",
-   "Avec cette loi, le rêve de Mputu devient possible.",
-   "L’atelier de Mputu se formalise pour saisir les nouvelles opportunités.",
+   "Avec cette loi, le rêve de Ketto devient possible.",
+   "L’atelier de Ketto se formalise pour saisir les nouvelles opportunités.",
    "Car désormais, les autorités contractantes intègrent le Contenu local dans la commande publique.",
    "Entreprises nationales et étrangères bâtissent des partenariats durables et partagent leur savoir-faire.",
    "Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.",
@@ -569,8 +569,8 @@
    "Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat",
    "et du Développement des Petites et Moyennes Entreprises,",
    "la régulation du Contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.",
-   "À l’image de Mputu, faisons grandir nos talents et nos entreprises.",
-   "Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.",
+   "À l’image de Ketto, faisons grandir nos talents et nos entreprises.",
+   "Le Contenu local : pour l’émergence de la classe moyenne, créons des champions nationaux.",
    "Un message de l’ARMP."
   ]
  },

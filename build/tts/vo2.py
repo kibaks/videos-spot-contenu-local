@@ -25,7 +25,7 @@ TEXTS = {
   'Depuis le 30 décembre 2026, la loi est en vigueur. Faisons de cette réforme une réalité !',
   'Sous la coordination technique de Son Excellence Monsieur le Ministre de l’Entrepreneuriat et du Développement des Petites et Moyennes Entreprises, la régulation du Contenu local est confiée à l’ARMP dans le secteur public, et à l’ARSP dans le secteur privé.',
   'Ensemble, construisons une économie plus forte, plus inclusive et plus compétitive.',
-  'Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.',
+  'Le Contenu local : pour l’émergence de la classe moyenne, créons des champions nationaux.',
   'Un message de l’ARMP.'],
  'tv30': [
   'Sous la vision du Président de la République, Chef de l’État, la République démocratique du Congo s’est dotée de la Loi sur le Contenu local.',
@@ -33,11 +33,11 @@ TEXTS = {
   'Autorités contractantes, intégrez le Contenu local dans la commande publique.',
   'Investisseurs, contribuez à l’émergence des petites et moyennes entreprises congolaises.',
   'La loi est en vigueur : informez-vous auprès de l’ARMP et de l’ARSP.',
-  'Pour l’émergence de la classe moyenne, créons des champions locaux.'],
+  'Pour l’émergence de la classe moyenne, créons des champions nationaux.'],
  'caps15': [
   'Entrepreneurs congolais, de nouvelles opportunités s’offrent à vous.',
   'La loi est entrée en vigueur le 30 décembre 2026.',
-  'Pour l’émergence de la classe moyenne, créons des champions locaux.'],
+  'Pour l’émergence de la classe moyenne, créons des champions nationaux.'],
 }
 CFG = {'main90': dict(fixed=True, lead=0.8, pause=0.7, tail=3.0, lens=[1.15, 1.12, 1.09, 1.06]),
        'tv30':   dict(fixed=True, lead=0.5, pause=0.45, tail=2.2, lens=[1.1, 1.06, 1.03, 1.0]),
@@ -63,7 +63,7 @@ def speakable(t):
                  ('1er janvier 2027', 'premier janvier deux mille vingt-sept'), (' — ', ', '), ('’', "'"), (' ;', ','),
                  ("L'ARMP", "l'arèmpé"), ("l'ARMP", "l'arèmpé"), ("L'ARSP", "l'arèsspé"), ("l'ARSP", "l'arèsspé"),  # « larèmpé » d'un trait, A devant, R lié au M (validé à l'écoute)
                  ('ARMP', 'A R M P'), ('ARSP', 'A R S P'), ('RDC', 'R D C'),
-                 ('Kinshasa', 'Kinnchassa'), ('Mputu', 'Mpoutou')]:  # prononciations vérifiées sur la transcription phonétique
+                 ('Kinshasa', 'Kinnchassa'), ('Ketto', 'Kéto')]:  # prononciations vérifiées sur la transcription phonétique
         t = t.replace(a, b)
     return t
 

@@ -9,7 +9,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); D = os.environ['PED']; SR = 4
 INST = os.path.join(HERE, '../tts/voix_clone_inst')
 T = json.load(open(f'{D}/textes.json', encoding='utf8')); TX = {k: t for k, t, _ in T}
 PRISE = json.load(open(f'{D}/prises.json')) if os.path.exists(f'{D}/prises.json') else {}   # prise retenue par phrase (0 par défaut)
-TX.update(f1='Le Contenu local : pour l’émergence de la classe moyenne, créons des champions locaux.', f2='Un message de l’ARMP.')
+TX.update(f1='Le Contenu local : pour l’émergence de la classe moyenne, créons des champions nationaux.', f2='Un message de l’ARMP.')
 # LG=ln|sw|kg|lu : même montage dans une autre langue ; textes dans <PED>/lang/textes.json, voix dans <PED>/lang/vc ou <PED>/lang/sw
 LG = os.environ.get('LG', ''); S_ = '_' + LG if LG else ''; TEMPS = os.path.join(HERE, f'levres_temps{S_}.json')
 if LG:
@@ -30,6 +30,7 @@ if os.environ.get('FILM') == 'v3':
 def chemin(k):
     if LG: return next(p for p in (f'{D}/lang/vc/{LG}_{k}.wav', f'{D}/lang/{LG}/{k}_{PRISE.get(LG + k, 0)}.wav') if os.path.exists(p))
     return f'{INST}/main90_{ {"f1": 11, "f2": 12}[k]}.wav' if k[0] == 'f' else f'{D}/voix/{k}_{PRISE.get(k, 0)}.wav'
+DUREE = json.load(open(f'{D}/duree.json')) if os.path.exists(f'{D}/duree.json') else {}
 FIN = {k: w[-1][1][-1] for k, w in json.load(open(TEMPS)).items()} if LG and os.path.exists(TEMPS) else {}
 def voix(k):
     x, r = sf.read(chemin(k), dtype='float32'); x = x if x.ndim == 1 else x.mean(1)
@@ -39,7 +40,9 @@ def voix(k):
         if FIN.get(k) and sys.argv[1] != 'lettres': b = min(b, a + int((FIN[k] + .3) * r))
     elif k in M and M[k]: b = min(b, int((M[k][-1][2] + .3) * r))      # coupe les bruits parasites après le dernier mot
     y = x[a:b].copy(); n = int(.03 * r); y[-n:] *= np.linspace(1, 0, n); y = np.interp(np.arange(0, len(y), r / SR), np.arange(len(y)), y).astype(np.float32)
-    act = np.abs(y) > .02; return y * (.085 / np.sqrt((y[act] ** 2).mean())), a / r
+    act = np.abs(y) > .02; y = y * (.085 / np.sqrt((y[act] ** 2).mean()))
+    if k in DUREE: n = int(round(DUREE[k] * SR)); y = y[:n] if len(y) >= n else np.concatenate([y, np.zeros(n - len(y), y.dtype)])   # phrase remplacée : même créneau que l'ancienne
+    return y, a / r
 norm = lambda s: re.sub(r'[^a-z0-9 ]', '', ''.join(c for c in unicodedata.normalize('NFD', s.lower().replace('’', "'").replace("'", ' ').replace('-', ' ')) if not unicodedata.combining(c)))
 
 if sys.argv[1] == 'mots':

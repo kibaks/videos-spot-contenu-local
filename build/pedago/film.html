@@ -104,7 +104,7 @@ fin(t,a){ if(!V3) return finAncienne(t,a); const k=V0('f1'), k2=V0('f2'), cx=W/2
   LOGO=V?[[l4,a+.15,cx,240,760],[l3,k2-.4,cx,1130,480]]:[[l4,a+.15,cx-e*u,lp(110,150,u),lp(560,470,u)],[l3,k2-.3,cx+e,215,TAB?420:480]];
   return `<rect width="${W}" height="${H}" fill="url(#fc)"/><g opacity=".5"><path d="M${cx-60} ${H*.42}h120L${cx+(V?420:560)} ${H}h-130z" fill="#cddcf2"/><path d="M${cx-250} ${H*.66}h120L${cx-(V?330:430)} ${H}h-130z" fill="#cddcf2"/></g>`
    +(V?'':`<rect x="${cx-1.5}" y="190" width="3" height="${f(290*pr(t,k2-.3,.4))}" fill="#a9bfe0"/>`)
-   +mon(t,Math.max(a+.6,k+1),txt(cx,yc,V?46:47,'Pour l’*émergence* de la classe moyenne,|créons des *champions locaux*.',{w:600,a:'c',lh:1.35}),20)
+   +mon(t,Math.max(a+.6,k+1),txt(cx,yc,V?46:47,'Pour l’*émergence* de la classe moyenne,|créons des *champions nationaux*.',{w:600,a:'c',lh:1.35}),20)
    +mon(t,k2+.1,txt(cx,V?1425:812,V?50:48,'armp-rdc.cd',{w:800,a:'c',c:B})+txt(cx,V?1497:882,V?28:27,'armpdg@armp-rdc.cd · +243 891 350 000',{w:600,a:'c'}),20) }
 };
 let LOGO=[];
