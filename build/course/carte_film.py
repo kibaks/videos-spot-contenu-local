@@ -2,23 +2,23 @@
 import json,math,re,sys,subprocess
 from PIL import Image,ImageDraw,ImageFilter
 import numpy as np,cv2
-W,H,FPS,DUR=1920,1080,24,8.0; rng=np.random.default_rng(7)
+import os; VT=bool(os.environ.get('VERT')); W,H,FPS,DUR=(1080,1920,24,8.0) if VT else (1920,1080,24,8.0); MY=770 if VT else H/2; SW,SH=(1900,3100) if VT else (2600,1500); rng=np.random.default_rng(7)
 d=json.load(open('assets/rdc.json'))['d']; R=max([[tuple(map(float,p)) for p in re.findall(r'(-?[\d.]+),(-?[\d.]+)',s)] for s in re.split('[Mm]',d) if s],key=len); xs=[p[0] for p in R]; ys=[p[1] for p in R]
-K=900/(max(ys)-min(ys)); P=[((x-(max(xs)+min(xs))/2)*K,(y-(max(ys)+min(ys))/2)*K) for x,y in R]   # monde centré, 1 unité = 1 px à l'échelle 1
-m=Image.new('L',(1200,1100)); ImageDraw.Draw(m).polygon([(x+600,y+550) for x,y in P],fill=255); M=np.asarray(m); T=[]; st=10.2
-for y in np.arange(-520,520,st*.9):
-    for x in np.arange(-590,590,st):
+K=(985 if VT else 900)/(max(ys)-min(ys)); P=[((x-(max(xs)+min(xs))/2)*K,(y-(max(ys)+min(ys))/2)*K) for x,y in R]   # monde centré, 1 unité = 1 px à l'échelle 1
+m=Image.new('L',(1300,1200)); ImageDraw.Draw(m).polygon([(x+650,y+600) for x,y in P],fill=255); M=np.asarray(m); T=[]; st=10.2
+for y in np.arange(-560,560,st*.9):
+    for x in np.arange(-640,640,st):
         X=x+rng.normal(0,2.1); Y=y+rng.normal(0,2.1)
-        if 0<=int(X+600)<1200 and 0<=int(Y+550)<1100 and M[int(Y+550),int(X+600)]: T.append((X,Y))
+        if 0<=int(X+650)<1300 and 0<=int(Y+600)<1200 and M[int(Y+600),int(X+650)]: T.append((X,Y))
 T=np.array(T); C0=np.array([20.,-40.]); r=np.hypot(*(T-C0).T); T=T[r>64]; r=r[r>64]; N=len(T)
 a=np.arctan2(T[:,1]-C0[1],T[:,0]-C0[0])+rng.normal(0,.28,N); DEP=T+np.stack([np.cos(a),np.sin(a)],1)*(rng.uniform(760,1500,N))[:,None]; t0=rng.uniform(-2.6,1.2,N)+r/900; dur=rng.uniform(3.2,4.2,N)   # arrivées étalées, de tous les côtés
 COL=[(250,248,240),(66,122,214),(250,208,56),(255,132,48),(70,170,96),(224,58,56),(156,84,184),(128,132,146),(176,214,240),(48,84,170),(204,150,92),(246,150,164)]; ci=rng.integers(len(COL),size=N); ph=rng.random(N); peau=rng.integers(3,size=N)
-g=lambda a,b: np.asarray(Image.fromarray((rng.random((b,a))*255).astype('uint8')).resize((2600,1500),3),float)/255
+g=lambda a,b,_v=VT: np.asarray(Image.fromarray((rng.random((a,b) if _v else (b,a))*255).astype('uint8')).resize((SW,SH),3),float)/255
 sol=.80+.22*g(12,7)+.14*g(60,35)+.10*g(320,185)+.08*g(1300,750); SOL=Image.fromarray(np.clip(np.array([158,86,50.])[None,None]*sol[...,None]+np.array([10,4,0]),0,255).astype('uint8')); D=ImageDraw.Draw(SOL,'RGBA')
 for _ in range(1500):   # herbes sèches et petits cailloux
-    x,y=rng.uniform(0,2600),rng.uniform(0,1500); q=rng.uniform(1,3.4); D.ellipse((x,y,x+q*1.5,y+q),fill=(96,70,36,90) if rng.random()<.6 else (196,136,92,90))
+    x,y=rng.uniform(0,SW),rng.uniform(0,SH); q=rng.uniform(1,3.4); D.ellipse((x,y,x+q*1.5,y+q),fill=(96,70,36,90) if rng.random()<.6 else (196,136,92,90))
 for _ in range(46):    # arbustes, loin de la carte
-    ang=rng.uniform(0,6.28); x=1300+math.cos(ang)*rng.uniform(980,1290); y=750+math.sin(ang)*rng.uniform(640,745); q=rng.uniform(12,30); D.ellipse((x-q+q*.9,y-q*.7+q*.5,x+q*1.9,y+q*1.3),fill=(50,24,14,120))
+    ang=rng.uniform(0,6.28); x,y=(SW/2+math.cos(ang)*rng.uniform(400,900),SH/2+(rng.uniform(-900,-590) if math.sin(ang)<0 else rng.uniform(640,1150))) if VT else (1300+math.cos(ang)*rng.uniform(980,1290),750+math.sin(ang)*rng.uniform(640,745)); q=rng.uniform(12,30); D.ellipse((x-q+q*.9,y-q*.7+q*.5,x+q*1.9,y+q*1.3),fill=(50,24,14,120))
     for _ in range(26): u,v=rng.normal(0,q*.45,2); w=q*rng.uniform(.2,.45); k=int(rng.uniform(-14,22)); D.ellipse((x+u-w,y+v-w,x+u+w,y+v+w),fill=(62+k,78+k,34+k//2,255))
 cache={}
 def perso(c,o,f,s,p):   # une personne vue d'en haut : ombre longue, épaules, bras et jambes qui alternent, tête
@@ -40,8 +40,8 @@ def drapeau(t,L):   # tissu vu de haut : bord fixé au mât, plis qui courent ve
     pli=np.cos(ph+yy/h*1.1)*am+.35*np.cos(ph*2.1+yy/h*2.6)*am; lum=.93+.30*pli-.10*u; o=np.clip(S*lum[...,None]+np.maximum(0,pli-.75)[...,None]*70,0,255); return Image.fromarray(np.dstack([o,A*255]).astype('uint8'))
 VI=np.linspace(-1,1,W)[None]**2*.55+np.linspace(-1,1,H)[:,None]**2*.45; VI=(1-.34*VI)[...,None]; LU=(1+.13*(np.linspace(1,-1,W)[None]*.5+np.linspace(1,-1,H)[:,None]*.5))[...,None]*np.array([1.05,1.0,.93]); sm=lambda x:np.clip(x,0,1)**2*(3-2*np.clip(x,0,1))
 def image(t):
-    z=1.75-.75*float(sm(np.array(t/5.4))); s=round(20*z*.98/1)/1.; dr=(math.sin(t*.7)*5,math.cos(t*.55)*4); ox,oy=W/2+dr[0]*z-20*(z-1),H/2+dr[1]*z+40*(z-1)
-    im=SOL.transform((W,H),Image.AFFINE,(1/z,0,1300-ox/z,0,1/z,750-oy/z),Image.BICUBIC); F=np.asarray(im,np.float32).copy()
+    z=1.75-.75*float(sm(np.array(t/5.4))); s=round(20*z*.98/1)/1.; dr=(math.sin(t*.7)*5,math.cos(t*.55)*4); ox,oy=W/2+dr[0]*z-20*(z-1),MY+dr[1]*z+40*(z-1)
+    im=SOL.transform((W,H),Image.AFFINE,(1/z,0,SW/2-ox/z,0,1/z,SH/2-oy/z),Image.BICUBIC); F=np.asarray(im,np.float32).copy()
     u=(t-t0)/dur; e=1-(1-np.clip(u,0,1))**1.7; X=DEP+(T-DEP)*e[:,None]; v=T-DEP; o=np.round(np.arctan2(v[:,1],v[:,0])/(math.pi/8)).astype(int)%16; fin=u>=1; o2=np.round(np.arctan2(C0[1]-T[:,1],C0[0]-T[:,0])/(math.pi/8)).astype(int)%16; o=np.where(fin,o2,o); f=np.where(fin,4,((t*2.9+ph)*4).astype(int)%4)
     sx=X[:,0]*z+ox; sy=X[:,1]*z+oy; ok=(sx>-40)&(sx<W+40)&(sy>-40)&(sy<H+40)
     def pose(c,oo,ff,p,px,py):
