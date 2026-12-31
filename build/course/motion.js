@@ -1,0 +1,6 @@
+// node build/course/motion.js <sortie.mov | images dossier t1 t2 …> [début fin] : calque transparent du motion design (serveur web à la racine, port 8765)
+const { chromium } = require('playwright'), { spawn } = require('child_process'), FPS = 24, [, , O, ...a] = process.argv;
+(async () => { const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1920, height: 1080 } }); p.on('pageerror', e => console.error('ERREUR', e.message)); await p.goto('http://localhost:8765/build/course/motion.html'); await p.evaluate('pret'); const s = p.locator('#s');
+  if (O === 'images') { await p.evaluate(() => document.body.style.background = '#55503f'); for (const t of a.slice(1)) { await p.evaluate(t => seek(t), +t); await s.screenshot({ path: `${a[0]}/mo_${t}.png` }); } }
+  else { const [d, f] = a.map(Number), ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', FPS, '-c:v', 'png', '-i', '-', '-c:v', 'qtrle', '-pix_fmt', 'argb', O], { stdio: ['pipe', 'inherit', 'inherit'] }); for (let i = Math.round(d * FPS); i < Math.round(f * FPS); i++) { await p.evaluate(t => seek(t), i / FPS); const x = await p.screenshot({ omitBackground: true }); if (!ff.stdin.write(x)) await new Promise(r => ff.stdin.once('drain', r)); } ff.stdin.end(); await new Promise(r => ff.on('close', r)); console.log('fait', O); }
+  await b.close(); })();
