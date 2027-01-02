@@ -1,0 +1,21 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Bonne année 2027, version sobre</title><style>
+@font-face{font-family:P;font-weight:500;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-500-normal.woff2)}@font-face{font-family:P;font-weight:600;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}@font-face{font-family:P;font-weight:800;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2)}@font-face{font-family:Cinzel;font-weight:900;src:url(../node_modules/@fontsource/cinzel/files/cinzel-latin-900-normal.woff2)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}#s{position:relative;overflow:hidden;color:#fff;font:500 24px/1.4 P;background:radial-gradient(circle at 35% 25%,#2a63b5 0,#1d4d93 50%,#0f2c5c 100%)}#s>*{position:absolute}.c{font-family:Cinzel;font-weight:900;white-space:nowrap;line-height:1}.or{color:#f2bd35}.bas{left:0;right:0;bottom:0;background:#0a2048;display:flex;justify-content:space-between;align-items:center;white-space:nowrap}
+</style><body><div id="s"></div><script>
+// Affiche de vœux sobre : ?f=post|story|ecran|a2. Fond et « A » de la vidéo pédagogique ; « Contenu local » en texte, sans logo.
+const f=new URLSearchParams(location.search).get('f')||'post',V={ // m marge ; y : haut, Bonne année, 2027, filet, loi, référence, slogan
+ post:{w:1000,h:1250,m:72,lo:100,y:[62,292,392,712,752,906,1034],b:84,k:1,a:[560,250,1250]},
+ a2:{w:1000,h:1414,m:72,lo:106,y:[66,346,450,780,824,982,1176],b:88,k:1.03,a:[560,290,1414]},
+ story:{w:1000,h:1778,m:76,lo:112,y:[190,520,628,966,1016,1180,1366],b:84,bb:150,k:1.06,a:[560,420,1778]},
+ ecran:{w:1778,h:1000,m:96,lo:104,y:[64,290,386,0,330,486,650],b:84,k:1,a:[1010,70,1000],x:930}}[f],S=document.getElementById('s'),{w:W,h:H,m,y,k}=V,x2=V.x||m;
+S.style.width=W+'px';S.style.height=H+'px';const [ax,ay,ab]=V.a,u=(ab-ay)/1000,P=p=>p.map(([x,z])=>(ax+x*u*.82).toFixed(1)+','+(ay+z*u).toFixed(1)).join(' ');
+S.innerHTML=`<svg width="${W}" height="${H}" style="left:0;top:0"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fb4ea" stop-opacity=".30"/><stop offset="1" stop-color="#8fb4ea" stop-opacity=".10"/></linearGradient></defs><polygon points="${P([[0,0],[255,0],[760,1000],[480,1000]])}" fill="url(#g)"/><polygon points="${P([[-170,470],[120,470],[-130,1000],[-420,1000]])}" fill="url(#g)"/></svg>
+<img src="../../assets/officiel/armp_blanc_charte.svg" style="left:${m}px;top:${y[0]}px;height:${V.lo}px"><div class="c" style="right:${m}px;top:${y[0]+V.lo/2-17*k}px;font-size:${34*k}px">Contenu local</div>
+<div class="c" style="left:${m}px;top:${y[1]}px;font-size:${88*k}px">Bonne année</div><div class="c or" style="left:${m-8}px;top:${y[2]}px;font-size:${290*k}px">2027</div>
+${V.x?`<div style="left:${V.x-60}px;top:${y[4]}px;width:5px;height:432px;background:#f2bd35;border-radius:3px"></div>`:`<div style="left:${m}px;top:${y[3]}px;width:150px;height:6px;background:#f2bd35;border-radius:3px"></div>`}
+<div style="left:${x2}px;top:${y[4]}px;font-weight:800;font-size:${54*k}px;line-height:1.16;letter-spacing:-.01em;white-space:nowrap">La loi sur le Contenu local<br>est entrée en vigueur.</div>
+<div style="left:${x2}px;top:${y[5]}px;font-size:${27*k}px;color:#d5e3f8;white-space:nowrap">Loi n° 26/018 du 30 juin 2026<br>En application depuis le 30 décembre 2026</div>
+<div style="left:${x2}px;top:${y[6]}px;font-weight:600;font-size:${32*k}px;line-height:1.36;white-space:nowrap">Pour l’émergence de la classe moyenne,<br>créons des <span class="or" style="font-weight:800">champions nationaux</span>.</div>
+<div class="bas" style="height:${V.b+(V.bb||0)}px;padding:0 ${m}px ${V.bb||0}px;font-size:${f==='ecran'?24:22}px"><span style="font-weight:800;font-size:1.2em">armp-rdc.cd</span><span>armpdg@armp-rdc.cd</span><span>+243 891 350 000</span></div>`;
+window.pret=(async()=>{await Promise.all(['500 20px P','600 20px P','800 20px P','900 20px Cinzel'].map(x=>document.fonts.load(x)));await Promise.all([...document.images].map(i=>i.decode()));return 1})();
+</script></body></html>
