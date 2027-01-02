@@ -21,7 +21,10 @@ const F = { post: [1000, 1250, 124, 84, 1.6, [500, 530], [[165, 210, 835, 318], 
     const H2 = O[1] - 150, pos = L ? [[.05, .2], [.13, .62], [.24, .12], [.3, .5], [.7, .14], [.77, .5], [.88, .16], [.95, .6]] : [[.05, .22], [.12, .62], [.24, .1], [.42, .16], [.63, .09], [.8, .2], [.93, .12], [.95, .66]];
     const pt = ([a, q]) => [a * W, th + (H2 - th) * q];
     // version épurée : quelques confettis en haut seulement, le bas reste nu
-    return { fond: plan(1.8, ({ conf }) => { for (const i of [1, 3, 6]) conf(...pt(pos[i]), 9); }),
-      net: plan(0, ({ conf }) => { for (const i of [0, 2, 4, 5, 7]) conf(...pt(pos[i]), 10); }),
-      devant: plan(0, () => {}), avant: plan(0, () => {}) }; }, F[f]);
+    const B = [[.03, .5], [.2, .34], [.36, .05], [.55, .1], [.74, .2], [.905, .6], [.97, .36], [.03, .9], [.975, .95]], bd = [[.03, 1.75], [.97, 1.7], [.05, 2.1], [.955, 2.15]];
+    // dosage léger : confettis en haut et un peu sur les côtés, quatre boucles courtes ; le message reste dégagé
+    const bou = (serp, x, y, an, c, q = 15) => { const d = Math.hypot(x - O[0], y - O[1]), a = Math.atan2(y - O[1], x - O[0]); serp(a + an, d, d + dia * .13, q, q * .95, 2.2, c); };
+    return { fond: plan(1.8, ({ conf, serp }) => { for (const i of [1, 3, 6]) conf(...pt(pos[i]), 10); for (const i of [1, 4, 7]) conf(...pt(B[i]), 10); bou(serp, W * .86, th + (H2 - th) * .3, 0, 0, 12); }),
+      net: plan(0, ({ conf, serp }) => { for (const i of [0, 2, 4, 5, 7]) conf(...pt(pos[i]), 12); for (const i of [0, 2, 3, 5, 6, 8]) conf(...pt(B[i]), 12); for (const q of bd) conf(...pt(q), 11); bou(serp, W * .1, th + (H2 - th) * .36, 0, 1); bou(serp, W * .93, th + (H2 - th) * .72, .1, 2, 13); }),
+      devant: plan(0, ({ conf, serp }) => { bou(serp, W * .06, O[1] + (L ? 150 : 150), -.05, 0); conf(W * .95, O[1] + 165, 17); conf(W * .09, th + (H2 - th) * .95, 16); }), avant: plan(0, () => {}) }; }, F[f]);
     for (const k in r) fs.writeFileSync(`${out}/epure_${f}_${k}.webp`, Buffer.from(r[k].split(',')[1], 'base64')); } await b.close(); })();
