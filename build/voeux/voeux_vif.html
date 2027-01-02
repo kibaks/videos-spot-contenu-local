@@ -1,0 +1,23 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><title>Bonne année 2027, version ruban</title><style>
+@font-face{font-family:P;font-weight:500;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-500-normal.woff2)}@font-face{font-family:P;font-weight:600;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-600-normal.woff2)}@font-face{font-family:P;font-weight:800;src:url(../node_modules/@fontsource/poppins/files/poppins-latin-800-normal.woff2)}@font-face{font-family:Cinzel;font-weight:900;src:url(../node_modules/@fontsource/cinzel/files/cinzel-latin-900-normal.woff2)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}#s{position:relative;overflow:hidden;color:#fff;font:500 24px/1.4 P}#s>*{position:absolute;white-space:nowrap}.c{font-family:Cinzel;font-weight:900;line-height:1}.or{color:#f2bd35}.m{text-align:center}
+.tete{left:0;right:0;background:#fff;color:#0a47c9;display:flex;align-items:center;justify-content:space-between}.bas{left:0;right:0;bottom:0;background:#031f78;display:flex;justify-content:space-between;align-items:center}
+</style><body><div id="s"></div><script>
+// Affiche de vœux, version ruban : ?f=post|story|ecran|a2. Palette du logo de l'ARMP (bleu, rouge, or, blanc), fond et « A » de la vidéo pédagogique.
+const f=new URLSearchParams(location.search).get('f')||'post',V={ // cx centre des textes ; n [centre x, centre y, largeur des chiffres] ; y : Bonne année, loi, référence, slogan
+ post:{w:1000,h:1250,t:0,th:124,cx:500,n:[500,512,880],y:[204,772,912,1044],k:1,b:84},
+ a2:{w:1000,h:1414,t:0,th:130,cx:500,n:[500,592,890],y:[256,880,1026,1186],k:1.04,b:88},
+ story:{w:1000,h:1778,t:0,th:270,cx:500,n:[500,780,900],y:[424,1090,1244,1400],k:1.07,b:84,bb:150},
+ ecran:{w:1778,h:1000,t:0,th:118,cx:889,n:[889,436,860],y:[164,668,0,820],k:.98,b:78,e:1}}[f],S=document.getElementById('s'),{w:W,h:H,k,cx,y,n}=V,q=f==='story';S.style.width=W+'px';S.style.height=H+'px';
+S.style.background=`radial-gradient(circle at ${n[0]}px ${n[1]}px,#1f7bff 0,#0a50e0 ${W*.5}px,#0330a4 ${Math.max(W,H)*.86}px)`;
+const u=(H-V.th)/1000*1.02,ox=cx-130*u,P=p=>p.map(([a,b])=>(ox+a*u*.9).toFixed(1)+','+(V.th+b*u).toFixed(1)).join(' '),iw=n[2]/.45;
+S.innerHTML=`<svg width="${W}" height="${H}" style="left:0;top:0"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9dbdec" stop-opacity=".26"/><stop offset="1" stop-color="#9dbdec" stop-opacity=".08"/></linearGradient></defs><polygon points="${P([[0,0],[255,0],[760,1000],[480,1000]])}" fill="url(#g)"/><polygon points="${P([[-170,470],[120,470],[-130,1000],[-420,1000]])}" fill="url(#g)"/><ellipse cx="${n[0]}" cy="${n[1]+n[2]*.155}" rx="${n[2]*.5}" ry="${n[2]*.03}" fill="#021a66" opacity=".55" style="filter:blur(${n[2]*.02}px)"/></svg>
+<img src="../../assets/voeux/2027_ruban_or.webp" style="left:${n[0]-iw/2}px;top:${n[1]-iw/4}px;width:${iw}px">
+<div class="tete" style="top:${V.t}px;height:${V.th}px;padding:${q?140:0}px 56px 0"><img src="../../assets/officiel/armp_officiel_primature.svg" style="height:${q?112:V.th*.86}px"><span class="c" style="font-size:${40*k}px">Contenu local</span></div>
+<div class="c m" style="left:${cx-500}px;width:1000px;top:${y[0]}px;font-size:${86*k}px">Bonne année</div>
+<div class="m" style="left:${cx-(V.e?800:500)}px;width:${V.e?1600:1000}px;top:${y[1]}px;font-weight:800;font-size:${56*k}px;line-height:1.16;letter-spacing:-.01em">La loi sur le Contenu local${V.e?' ':'<br>'}<span class="or">est entrée en vigueur</span></div>
+<div class="m" style="left:${cx-500}px;width:1000px;top:${V.e?y[1]+72:y[2]}px;font-size:${26*k}px;color:#eaf2ff">Loi n° 26/018 du 30 juin 2026${V.e?', en':'<br>En'} application depuis le 30 décembre 2026</div>
+<div class="m" style="left:${cx-(V.e?700:500)}px;width:${V.e?1400:1000}px;top:${y[3]}px;font-weight:600;font-size:${32*k}px;line-height:1.36">Pour l’émergence de la classe moyenne,${V.e?' ':'<br>'}créons des <b class="or" style="font-weight:800">champions nationaux</b>.</div>
+<div class="bas" style="height:${V.b+(V.bb||0)}px;padding:0 56px ${V.bb||0}px;font-size:${V.e?24:22}px"><span style="font-weight:800;font-size:1.2em">armp-rdc.cd</span><span>armpdg@armp-rdc.cd</span><span>+243 891 350 000</span></div>`;
+window.pret=(async()=>{await Promise.all(['500 20px P','600 20px P','800 20px P','900 20px Cinzel'].map(x=>document.fonts.load(x)));await Promise.all([...document.images].map(i=>i.decode()));return 1})();
+</script></body></html>
